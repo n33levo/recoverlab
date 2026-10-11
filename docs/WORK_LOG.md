@@ -86,3 +86,54 @@
   Ruff lint, and Python format checks pass. All tests ran locally on Apple M1.
 - The initial coordinate error was in RecoverLab's intervention code, not the
   Rapier contribution. No existing PR or dependency source was changed.
+
+## Laptop-only completion and fault handling
+
+- The user confirmed there is no robot, force sensor, or recorded physical data.
+  Assessed RoboMimic and Diverse UMI; neither reviewed source establishes the
+  fracture/connectivity/load labels required here. Kept all evaluation explicitly
+  simulation-only and recorded the assessment in `VALIDATION_PLAN.md`.
+- Commit `6f9eb63` hardens the worker protocol: bounded requests/responses,
+  whole-request deadlines, chunked nonblocking I/O, stderr backpressure handling,
+  malformed-response cleanup, and idempotent close.
+- Corrected the stop response schema. Damage now locates live connected material
+  instead of stale pre-fracture body handles. Rust tests cover a subsequent cut
+  after each of the 120 possible original-cell interventions.
+- Added strict configuration validation, empty-memory fallback, immutable run
+  provenance, cached-data checksums, per-episode resume checkpoints, and archived
+  worker selection for replay. Bootstrap preserves existing build provenance.
+- Froze the three-seed study before running it. Completed all 360 episodes on 36
+  scenarios, 72 paired damage interventions, and 72 stress cases. Retained stops,
+  timeouts, and violations. No test settings were changed after outcomes appeared.
+- Three paired plans became force-violating; 15 became suboptimal. Exact-mask
+  gating improves by one success over ordinary retrieval at each budget but
+  remains below simulator planning. This does not overturn the earlier negative
+  result or establish novelty or a general recovery benefit.
+- Stress invariants pass in all cases, but task outcomes include 28 violations
+  and 14 timeouts. Default-timestep load estimates differ by about 11-16% from
+  the finest tested timestep; recorded this limitation without claiming calibration.
+
+## Measured data and protocol optimization
+
+- Profiling found model fitting read nested observations it never used. Commit
+  `b8e14c0` projects to features and targets before shuffled batching.
+- Refitting three models reproduces all 3,125 held-out predictions exactly and
+  all three calibration margins. Recorded this as model equivalence, not a new
+  closed-loop performance run.
+- In 40-round isolated measurements, training batch read-and-format falls from
+  about 1.70 ms to 0.25 ms. Preserved the opposing result that raw zero-copy row
+  slicing is faster than gathering when formatting is excluded.
+- Compared historical and current Python clients using the identical worker.
+  Compact observation median falls from 0.315 to 0.032 ms; geometry observation
+  from 4.872 to 0.270 ms. All responses agree. No whole-episode speedup is inferred.
+- Verified success, force violation, stopped, and timeout replays in desktop and
+  narrow Chrome viewports, including pixels, animation, Play/Pause, framing,
+  errors, and offline operation. Replayed the original frozen benchmark with
+  its archived binary and verified numeric force, pose, time, shape, and outcome.
+- Archived complete compact evidence in `results/validation-02/` and added tests
+  recomputing summaries, stress metrics, and benchmark medians. Large generated
+  data remains local and ignored. Only this repository was changed; no push or
+  PR was made.
+- Final verification: 75 Python tests and 4 Rust tests passed; strict Clippy,
+  Rust formatting, Ruff lint/format, and whitespace checks passed. Preserved
+  the command output with the evidence.

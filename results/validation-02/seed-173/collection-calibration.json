@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_id": "calibration-000",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 14
+  },
+  {
+    "scenario_id": "calibration-001",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 33
+  },
+  {
+    "scenario_id": "calibration-002",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 8
+  },
+  {
+    "scenario_id": "calibration-003",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 10
+  }
+]

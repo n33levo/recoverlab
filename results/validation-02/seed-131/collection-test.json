@@ -1,0 +1,74 @@
+[
+  {
+    "scenario_id": "test-000",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 7
+  },
+  {
+    "scenario_id": "test-001",
+    "outcome": "success",
+    "steps": 10,
+    "torn_cells": 33
+  },
+  {
+    "scenario_id": "test-002",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 36
+  },
+  {
+    "scenario_id": "test-003",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 19
+  },
+  {
+    "scenario_id": "test-004",
+    "outcome": "stopped",
+    "steps": 3,
+    "torn_cells": 0
+  },
+  {
+    "scenario_id": "test-005",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 32
+  },
+  {
+    "scenario_id": "test-006",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 10
+  },
+  {
+    "scenario_id": "test-007",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 37
+  },
+  {
+    "scenario_id": "test-008",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 30
+  },
+  {
+    "scenario_id": "test-009",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 23
+  },
+  {
+    "scenario_id": "test-010",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 44
+  },
+  {
+    "scenario_id": "test-011",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 38
+  }
+]

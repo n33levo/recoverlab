@@ -1,0 +1,680 @@
+{
+  "eligible_pairs": 24,
+  "identical_descriptors": 24,
+  "plans_became_unsafe": 0,
+  "plans_became_suboptimal": 1,
+  "rows": [
+    {
+      "scenario_id": "test-000",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.881474494934082,
+      "previous_plan_force_after": 8.004790306091309,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5078515086884205,
+        -0.4036195632133525,
+        -0.4012467939197333,
+        -0.3061860016578552,
+        -0.3019995329311943
+      ],
+      "costs_after": [
+        -0.5064135205822011,
+        -0.43074662523589147,
+        -0.38544675747551627,
+        -0.3328688793118549,
+        -0.30545734694635196
+      ]
+    },
+    {
+      "scenario_id": "test-000",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.881474494934082,
+      "previous_plan_force_after": 7.736545562744141,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5078515086884205,
+        -0.4036195632133525,
+        -0.4012467939197333,
+        -0.3061860016578552,
+        -0.3019995329311943
+      ],
+      "costs_after": [
+        -0.8096034743675783,
+        -0.7094035337192821,
+        -0.43993126761525997,
+        -0.6106582734791128,
+        -0.6420496981422795
+      ]
+    },
+    {
+      "scenario_id": "test-001",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.014402866363525,
+      "previous_plan_force_after": 7.052680969238281,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.2026209549611327,
+        -0.10016327404254143,
+        -0.10269191866444118,
+        0.007804944743578859,
+        0.004763722214011418
+      ],
+      "costs_after": [
+        -0.5021721074420051,
+        -0.4180233935934241,
+        -0.4062972490816425,
+        -0.3178240489371773,
+        -0.33445756234796603
+      ]
+    },
+    {
+      "scenario_id": "test-001",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.014402866363525,
+      "previous_plan_force_after": 7.084397792816162,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.2026209549611327,
+        -0.10016327404254143,
+        -0.10269191866444118,
+        0.007804944743578859,
+        0.004763722214011418
+      ],
+      "costs_after": [
+        -0.5017652717888469,
+        -0.4059321026480477,
+        -0.41719585479859983,
+        -0.33217715466549946,
+        -0.32407115024841043
+      ]
+    },
+    {
+      "scenario_id": "test-002",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 12.583399772644043,
+      "previous_plan_force_after": 12.155343055725098,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.20946620013893055,
+        -0.11954928428003538,
+        -0.12046823129100763,
+        -0.01494233810125907,
+        -0.016830796983400217
+      ],
+      "costs_after": [
+        -0.5127315253499274,
+        -0.45778115303099826,
+        -0.41922826497330534,
+        -0.3580797001809703,
+        -0.33531850474090624
+      ]
+    },
+    {
+      "scenario_id": "test-002",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 12.583399772644043,
+      "previous_plan_force_after": 12.11516284942627,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.20946620013893055,
+        -0.11954928428003538,
+        -0.12046823129100763,
+        -0.01494233810125907,
+        -0.016830796983400217
+      ],
+      "costs_after": [
+        -0.5129979926730757,
+        -0.41846883479091224,
+        -0.44649123953200076,
+        -0.3335865227565601,
+        -0.34891065734864457
+      ]
+    },
+    {
+      "scenario_id": "test-003",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 4.600025177001953,
+      "previous_plan_force_after": 4.3378777503967285,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5446805063828277,
+        -0.428650371644296,
+        -0.4481600880581201,
+        -0.340216866260577,
+        -0.3420988111594859
+      ],
+      "costs_after": [
+        -0.8479011543711927,
+        -0.7454044541068331,
+        -0.7590797093006216,
+        -0.6559381206900582,
+        101.73815833127556
+      ]
+    },
+    {
+      "scenario_id": "test-003",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 4.600025177001953,
+      "previous_plan_force_after": 4.472736835479736,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5446805063828277,
+        -0.428650371644296,
+        -0.4481600880581201,
+        -0.340216866260577,
+        -0.3420988111594859
+      ],
+      "costs_after": [
+        -0.5460230340374425,
+        -0.4300734716747037,
+        -0.4532259854051838,
+        -0.34592281002311465,
+        -0.35010501377629566
+      ]
+    },
+    {
+      "scenario_id": "test-004",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 3.9878013134002686,
+      "previous_plan_force_after": 3.382988691329956,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5655940607552329,
+        -0.47398648064421883,
+        -0.4513328658322811,
+        -0.5634411160969183,
+        -0.3538560900283204
+      ],
+      "costs_after": [
+        -0.5707143468661497,
+        -0.4632221429084127,
+        -0.44735007517042363,
+        -0.3621926167980958,
+        -0.3509540832263855
+      ]
+    },
+    {
+      "scenario_id": "test-004",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 3.9878013134002686,
+      "previous_plan_force_after": 3.875875234603882,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5655940607552329,
+        -0.47398648064421883,
+        -0.4513328658322811,
+        -0.5634411160969183,
+        -0.3538560900283204
+      ],
+      "costs_after": [
+        -0.8668936940774166,
+        -0.775300767502993,
+        -0.7666028626605068,
+        -0.5812038501648206,
+        -0.6734581820935376
+      ]
+    },
+    {
+      "scenario_id": "test-005",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.7238006591796875,
+      "previous_plan_force_after": 7.6473236083984375,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5228102049420448,
+        -0.4158658968193303,
+        -0.4228379132084045,
+        -0.3172780029128207,
+        -0.32701098406611895
+      ],
+      "costs_after": [
+        -0.8239301580560358,
+        -0.7383516552207011,
+        -0.7302456616940339,
+        -0.6405639892550896,
+        -0.6407336999073283
+      ]
+    },
+    {
+      "scenario_id": "test-005",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.7238006591796875,
+      "previous_plan_force_after": 4.386864185333252,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5228102049420448,
+        -0.4158658968193303,
+        -0.4228379132084045,
+        -0.3172780029128207,
+        -0.32701098406611895
+      ],
+      "costs_after": [
+        -0.5561128524090712,
+        -0.4014782167555197,
+        -0.449821614991991,
+        -0.315254077361478,
+        -0.3471481618589979
+      ]
+    },
+    {
+      "scenario_id": "test-006",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.677483081817627,
+      "previous_plan_force_after": 7.639355659484863,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.21483493339622578,
+        -0.1176001135599931,
+        -0.11909152917594237,
+        -0.010281863276085962,
+        -0.012705067453580118
+      ],
+      "costs_after": [
+        -0.5153868975474551,
+        -0.43665580109521906,
+        -0.41941838949428095,
+        -0.3401839713848508,
+        -0.34180610330611644
+      ]
+    },
+    {
+      "scenario_id": "test-006",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.677483081817627,
+      "previous_plan_force_after": 7.601598739624023,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.21483493339622578,
+        -0.1176001135599931,
+        -0.11909152917594237,
+        -0.010281863276085962,
+        -0.012705067453580118
+      ],
+      "costs_after": [
+        -0.515794362837429,
+        -0.41856639062407275,
+        -0.4233399016375775,
+        -0.33986492589203265,
+        -0.3384831222898167
+      ]
+    },
+    {
+      "scenario_id": "test-007",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "peel_left",
+        "pull"
+      ],
+      "previous_plan_force_before": 9.479808807373047,
+      "previous_plan_force_after": 4.87037467956543,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.22275650532359031,
+        -0.4176099959101042,
+        101.06075497033032,
+        -0.32036654974529827,
+        101.06075497033032
+      ],
+      "costs_after": [
+        101.03399885635203,
+        -0.7586833671199497,
+        -0.4164235548199965,
+        -0.6652787336926719,
+        -0.32954363044880963
+      ]
+    },
+    {
+      "scenario_id": "test-007",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "peel_left",
+        "pull"
+      ],
+      "previous_plan_force_before": 9.479808807373047,
+      "previous_plan_force_after": 10.953581809997559,
+      "became_unsafe": false,
+      "regret_after_damage": 0.11663868342167794,
+      "costs_before": [
+        -0.22275650532359031,
+        -0.4176099959101042,
+        101.06075497033032,
+        -0.32036654974529827,
+        101.06075497033032
+      ],
+      "costs_after": [
+        -0.5205729470857322,
+        -0.40393426366405427,
+        -0.43875376232776425,
+        -0.31333970511089443,
+        -0.33883358041646516
+      ]
+    },
+    {
+      "scenario_id": "test-008",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 2.5842080116271973,
+      "previous_plan_force_after": 4.092791557312012,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.8828267004476417,
+        -0.4720536643862487,
+        -0.7717989305683789,
+        -0.6741193349278928,
+        -0.6781153820172137
+      ],
+      "costs_after": [
+        -0.8732102555862481,
+        -0.47596151272871406,
+        -0.7758798691795955,
+        -0.6770293934283779,
+        -0.6737669588371705
+      ]
+    },
+    {
+      "scenario_id": "test-008",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 2.5842080116271973,
+      "previous_plan_force_after": 2.2581276893615723,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.8828267004476417,
+        -0.4720536643862487,
+        -0.7717989305683789,
+        -0.6741193349278928,
+        -0.6781153820172137
+      ],
+      "costs_after": [
+        -0.8850869353499863,
+        -0.775209952868897,
+        -0.7777315334185453,
+        -0.5702455397612053,
+        -0.6830791156639998
+      ]
+    },
+    {
+      "scenario_id": "test-009",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 6.667259216308594,
+      "previous_plan_force_after": 6.580862045288086,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.2400701833830686,
+        -0.1415398138670574,
+        -0.14232110830276598,
+        -0.03635032398921299,
+        -0.037743873556029164
+      ],
+      "costs_after": [
+        -0.540968129107314,
+        -0.44545950159128744,
+        -0.44382114603660966,
+        -0.34101024234667343,
+        -0.3587167784695292
+      ]
+    },
+    {
+      "scenario_id": "test-009",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 6.667259216308594,
+      "previous_plan_force_after": 6.562218189239502,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.2400701833830686,
+        -0.1415398138670574,
+        -0.14232110830276598,
+        -0.03635032398921299,
+        -0.037743873556029164
+      ],
+      "costs_after": [
+        -0.5411279494437092,
+        -0.4432643212510279,
+        -0.446044189771012,
+        -0.35765867494256676,
+        -0.35251085691268585
+      ]
+    },
+    {
+      "scenario_id": "test-010",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 6.7671661376953125,
+      "previous_plan_force_after": 6.868372440338135,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5251687569238718,
+        -0.42826127468836805,
+        -0.12072338955059705,
+        -0.32849899840953045,
+        -0.3186061875753896
+      ],
+      "costs_after": [
+        -0.5241214380802557,
+        -0.43495396138283804,
+        -0.4129140847786325,
+        -0.3378495819272004,
+        -0.3385102796789845
+      ]
+    },
+    {
+      "scenario_id": "test-010",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 6.7671661376953125,
+      "previous_plan_force_after": 6.782552719116211,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.5251687569238718,
+        -0.42826127468836805,
+        -0.12072338955059705,
+        -0.32849899840953045,
+        -0.3186061875753896
+      ],
+      "costs_after": [
+        -0.8251308557289885,
+        -0.7333537055611865,
+        -0.43852446837236403,
+        -0.6422304843237331,
+        -0.6422937449108098
+      ]
+    },
+    {
+      "scenario_id": "test-011",
+      "eligible": true,
+      "broken_side": 0,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.149318695068359,
+      "previous_plan_force_after": 6.998590469360352,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.19958481271752293,
+        -0.09955917826623663,
+        -0.10160089245010585,
+        0.007934318025827988,
+        0.004804845067526584
+      ],
+      "costs_after": [
+        -0.5018839929679612,
+        -0.4056992866819428,
+        -0.40795860944897466,
+        -0.2987456631641606,
+        -0.33647927624193297
+      ]
+    },
+    {
+      "scenario_id": "test-011",
+      "eligible": true,
+      "broken_side": 1,
+      "descriptor_equal": true,
+      "previous_best_actions": [
+        "pull",
+        "pull"
+      ],
+      "previous_plan_force_before": 7.149318695068359,
+      "previous_plan_force_after": 6.95109224319458,
+      "became_unsafe": false,
+      "regret_after_damage": 0.0,
+      "costs_before": [
+        -0.19958481271752293,
+        -0.09955917826623663,
+        -0.10160089245010585,
+        0.007934318025827988,
+        0.004804845067526584
+      ],
+      "costs_after": [
+        -0.5025398304279154,
+        -0.4073491822797041,
+        -0.4073911438903292,
+        -0.33386045286323085,
+        -0.32095565256611097
+      ]
+    }
+  ]
+}

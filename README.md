@@ -15,13 +15,21 @@ hardware, and research novelty are not established by this experiment.
 The working pipeline contains a Rust simulation worker, compact Arrow replay,
 a small supervised transition model, FAISS retrieval, five controllers, and
 an offline interactive replay. See [the experiment plan](docs/EXPERIMENT.md),
-[methods](docs/METHODS.md), [results](docs/RESULTS.md),
+[methods](docs/METHODS.md), [first results](docs/RESULTS.md),
+[validation results](docs/VALIDATION_RESULTS.md),
 [validation protocol](docs/VALIDATION_PLAN.md), and [work log](docs/WORK_LOG.md).
 
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
 ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for
 the filtered controller. The retained negative result guides the next experiment.
+
+The subsequent three-seed study completed 360 episodes on 36 test scenarios and
+72 software stress cases. At budget three, filtered retrieval succeeded on 33/36,
+ordinary retrieval on 32/36, and simulator planning on 35/36. This is a working,
+tested simulation baseline, not an established retrieval advantage or physical
+validation. Raw results and failure examples are retained in
+[`results/validation-02/`](results/validation-02/README.md).
 
 ## Run locally
 
@@ -53,9 +61,8 @@ Completed runs cannot be overwritten. `--resume` resumes incomplete collection
 and evaluation only when source, settings, worker, and dependency versions match.
 Cached collection checksums are verified; finished episode checkpoints are reused.
 Worker binaries are archived locally by hash so older runs remain replayable.
-Large Arrow files,
-models, HTML, and build products remain in ignored directories. Source commits,
-dependency locks, compact results, and verification records are retained in Git.
+Large Arrow files, models, HTML, and build products remain in ignored directories.
+Source commits, dependency locks, compact results, and verification records are retained in Git.
 No remote is configured.
 
 The browser check requires a local Google Chrome installation and checks both
@@ -68,8 +75,8 @@ stress cases, timestep sensitivity, and a replay-gather benchmark, runs with:
 .venv/bin/python scripts/run_validation.py --output runs/validation-suite
 ```
 
-Use `recoverlab validate --output runs/stress` for the stress checks alone. None
-of these commands operates physical hardware or establishes real-world safety.
+Use `.venv/bin/python -m recoverlab validate --output runs/stress` for stress checks
+alone. None of these commands operates physical hardware or establishes real-world safety.
 
 ## Verify
 

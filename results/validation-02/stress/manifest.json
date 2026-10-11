@@ -1,0 +1,49 @@
+{
+  "config": {
+    "seeds": [
+      71,
+      113,
+      211
+    ],
+    "cases_per_seed": 24
+  },
+  "worker_sha256": "fcfe450e9f9b499b0498ecdbd743fd2a2f2be7490fbd9bec18e20172d86810e2",
+  "source_sha256": "c651930a3fbf596ddc6b1baec1ac21eb37da9d6f62096cf45515cd1f7761ed78",
+  "git_commit": "6f9eb63eb2dd9b77947f3ff9fe45ddf1a5a53c74",
+  "git_dirty": false,
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.13",
+  "versions": {
+    "datasets": "5.1.1.dev0",
+    "numpy": "2.5.4",
+    "pyarrow": "26.0.0",
+    "scikit-learn": "1.9.1"
+  },
+  "faiss": {
+    "version": "1.15.1",
+    "compile_options": "OPTIMIZE DD ARM_NEON "
+  },
+  "sources": {
+    "rapier": {
+      "repository": "n33levo/rapier",
+      "revision": "064479a957b701c0ed1b906a92cbef1a8261f222",
+      "sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455",
+      "archive_sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455"
+    },
+    "datasets": {
+      "repository": "n33levo/datasets",
+      "revision": "bf62b636cd1ef26a35d11d2ff37c87ae8ebe81bc",
+      "sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d",
+      "archive_sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d"
+    },
+    "faiss": {
+      "repository": "n33levo/faiss",
+      "revision": "d34988ea59a005033405163e91767e75732146f7",
+      "sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+      "archive_sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+      "extension_sha256": "ef099e06e614bd3a7c5cfa55adc15062c2de45413ac856305212888fbd816fcd",
+      "build": "local source build"
+    }
+  }
+}
