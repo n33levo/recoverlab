@@ -25,10 +25,13 @@ PROFILES = [
 ]
 
 
-def fetch_reference(directory):
+def fetch_reference(directory, *, profiles=None):
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
-    paths = [f"forces/{name}_resultant_force_xyz.csv" for name, *_ in PROFILES]
+    paths = [
+        f"forces/{name}_resultant_force_xyz.csv"
+        for name, *_ in (PROFILES if profiles is None else profiles)
+    ]
     paths += ["motions/cylinder_node_xyz.npz"]
     receipts = []
     for path in paths:

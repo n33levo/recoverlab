@@ -1,0 +1,7 @@
+{
+  "decision_period_s": 0.005,
+  "window_mm": 2.0,
+  "max_travel_mm": 50.0,
+  "calibration_multiplier": 1.1,
+  "calibration_floor_n": 0.5
+}

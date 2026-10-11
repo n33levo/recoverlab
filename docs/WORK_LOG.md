@@ -327,3 +327,25 @@
   checks pass for all five images, GIF frames/animation, labels, local links,
   offline operation, and overflow. Media checksums and QA receipts are retained.
   All changes and evidence stay local in RecoverLab, without a Git remote.
+
+## Second application: cutting recipe verification
+
+- Selected material-recipe validity monitoring rather than inferring unrecorded
+  jams, gripper actions, or successful physical interventions from cutting logs.
+  Published DiSECt data provides matched geometries with different material
+  properties, supporting a clearly labeled constructed mismatch task.
+- Imported six additional sphere force profiles in a separate checksum-verified
+  cache. Evaluation uses fourteen force recordings across cylinder/cucumber and
+  sphere/apple recipes. The original nine-profile import remains unchanged.
+- Added travel-aligned nominal force memory with speed interpolation, explicit
+  unsupported-range abstention, a causal trailing 2 mm error score, and latched
+  inspection requests. Compare time-aligned memory and high-force alarms.
+- Frozen whole-recording splits and thresholds before evaluation. Actual material
+  labels are evaluator metadata only. Four mismatched curves are reused across
+  folds; they are not twelve independent trials. Dataset license/attribution and
+  simulation-only limitations are retained in `RECIPE_MONITOR_PROTOCOL.md`.
+- Source verification: 156 Python tests, Ruff, formatting, and whitespace checks
+  pass, including future-force/label poisoning, exact window integration, missing
+  startup history, abstention, immutable outputs, checksum tampering, full Arrow
+  pipeline execution, and compatibility with the original reference downloader.
+  No benchmark outcome is assumed before the frozen run.
