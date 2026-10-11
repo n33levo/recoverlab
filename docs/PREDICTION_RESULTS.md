@@ -152,6 +152,13 @@ physical metric units, and exact known-command agreement with the worker.
 Evidence tests recompute errors from retained prediction/target pairs and stop
 scores from SHA-verified original CSV bytes. Existing suites still pass.
 
+Final checks: 95 Python tests and 4 Rust tests pass. Strict Clippy, Rust format,
+Ruff lint/format, source/evidence/model checksums, and whitespace checks pass.
+The new gallery passes desktop 1440x900 and narrow 390x844 checks: all five images
+load with labels, all ten GIF frames are present and nonblank, animation changes
+visible pixels, links resolve, and there are no errors, external requests, or
+horizontal overflow. The original eleven-image/six-GIF gallery also passes again.
+
 ```sh
 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -m recoverlab evaluate-prediction runs/validation-02 --output runs/prediction-new
 .venv/bin/python scripts/render_prediction_results.py runs/prediction-new --output .scratch/prediction-new

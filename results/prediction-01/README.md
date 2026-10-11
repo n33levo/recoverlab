@@ -15,6 +15,9 @@ See [results and limits](../../docs/PREDICTION_RESULTS.md). Numeric source:
   Their SHA-256 matches the pinned Git LFS receipts. The upstream data README
   retains the publisher's attribution and license.
 - `verification/`: final suite output. `run.log`: captured evaluation output.
+- `render-manifest.json`: separate clean renderer provenance and numeric source.
+- `render-SHA256SUMS`: checksums relative to `.scratch/prediction-03/`.
+- `model-SHA256SUMS`: checksums relative to the repository root for local fitted models.
 - `SHA256SUMS`: checksums relative to the repository root.
 
 Full fitted models remain in `runs/prediction-01/`. Media is in

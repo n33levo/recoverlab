@@ -208,3 +208,8 @@
 - Scientific visuals label actual geometry separately from model pose, mark
   unmodeled blade events, expose empty cohorts, and show force limits in range.
   Rendering changes do not alter the frozen numeric evaluation.
+- Final suites: 95 Python tests, 4 Rust tests, strict Clippy, Rust format, Ruff,
+  and source/evidence/model/media checksums pass. The new five-image/one-GIF
+  gallery passes desktop/narrow checks, including every frame, visible animation,
+  labels, links, errors, and offline rendering. The original six-GIF gallery also
+  passes its regression check. All work stays local on `nsarkar/recoverlab`.
