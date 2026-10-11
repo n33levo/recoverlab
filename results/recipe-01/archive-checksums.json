@@ -1,0 +1,16 @@
+{
+  "README.md": "54ced1cdbdeba9df7cec5f31dc51dc73f39d372bd267106b5123340ccf32db7e",
+  "audit.json": "a989a033cc5dd1b7131a2fa954cfbdb458889ac56d17f48a471a2878664e0206",
+  "cases.json": "177f133091e4e8576e3966b5222d297cd6c37432409550aa55b1f90e633689a0",
+  "checksums.json": "ec94b38621e96bc3fb88461b016e3b01a7fa7191f2752f2240e7e7f54c8fdce9",
+  "diagnostics.json.gz": "77722d6dd11300a25883d1e8d5139e5da2b1d8355442adffe48594087adec931",
+  "folds.json": "422185b6503bfe2937b59347ba184012ad607017a480df36aac50cb9fe0a1a0c",
+  "manifest.json": "cd297ba6d416cb3e697077347220e31dd68caa0db2db62444976dc374ce02798",
+  "run.log": "e9130083d36c2e5c8d26ec391dd02e81275b7f8babb0ee2cd380ba39ca5dc871",
+  "summary.json": "a4a8a588196f57f02d2321cf1f4fd832d3539ed3aca9866bfe771d949acbf595",
+  "thresholds.json": "d1b8f172fa3524b0b457fb265adb60ea8cb5d7ae0c2f24090689435832dbc5f4",
+  "verification/recipe-01-audit.log": "a989a033cc5dd1b7131a2fa954cfbdb458889ac56d17f48a471a2878664e0206",
+  "verification/recipe-fetch-01.log": "71b3381d99bacd4753a7c6653ac431186bf1b387adcab75225d73b8380405cb3",
+  "verification/recipe-final-python.log": "b791536393c56d02cf7bae1996d729c1fc9bea1d5adc69bea3a448886da4fc13",
+  "verification/recipe-source-python.log": "e0792fc2a9456c0b3109402a269d3ede90dd743891a6552564fc50fcbd383bcf"
+}

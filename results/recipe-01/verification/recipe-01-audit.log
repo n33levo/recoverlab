@@ -1,0 +1,9 @@
+{
+  "source_force_recordings": 14,
+  "recomputed_diagnostic_rows": 9858,
+  "recomputed_cases": 54,
+  "causal_prefix_checks": 18,
+  "mismatches": 0,
+  "physical_trials": 0,
+  "counterfactual_physics": false
+}

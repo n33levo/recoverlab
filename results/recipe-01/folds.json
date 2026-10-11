@@ -1,0 +1,104 @@
+[
+  {
+    "id": "cylinder-v45",
+    "shape": "cylinder",
+    "expected_material": "cucumber",
+    "train": [
+      "cylinder_fine_vel35",
+      "cylinder_fine_vel55",
+      "cylinder_fine_vel65"
+    ],
+    "calibration": "cylinder_fine",
+    "test": [
+      "cylinder_fine_vel45",
+      "cylinder_fine_prismprops",
+      "cylinder_fine_sphereprops"
+    ],
+    "primary": false
+  },
+  {
+    "id": "cylinder-v50",
+    "shape": "cylinder",
+    "expected_material": "cucumber",
+    "train": [
+      "cylinder_fine_vel35",
+      "cylinder_fine_vel45",
+      "cylinder_fine_vel65"
+    ],
+    "calibration": "cylinder_fine_vel55",
+    "test": [
+      "cylinder_fine",
+      "cylinder_fine_prismprops",
+      "cylinder_fine_sphereprops"
+    ],
+    "primary": true
+  },
+  {
+    "id": "cylinder-v55",
+    "shape": "cylinder",
+    "expected_material": "cucumber",
+    "train": [
+      "cylinder_fine_vel35",
+      "cylinder_fine",
+      "cylinder_fine_vel65"
+    ],
+    "calibration": "cylinder_fine_vel45",
+    "test": [
+      "cylinder_fine_vel55",
+      "cylinder_fine_prismprops",
+      "cylinder_fine_sphereprops"
+    ],
+    "primary": false
+  },
+  {
+    "id": "sphere-v45",
+    "shape": "sphere",
+    "expected_material": "apple",
+    "train": [
+      "sphere_fine_vel35",
+      "sphere_fine_vel55",
+      "sphere_fine_vel65"
+    ],
+    "calibration": "sphere_fine",
+    "test": [
+      "sphere_fine_vel45",
+      "sphere_fine_prismprops",
+      "sphere_fine_cylinderprops"
+    ],
+    "primary": false
+  },
+  {
+    "id": "sphere-v50",
+    "shape": "sphere",
+    "expected_material": "apple",
+    "train": [
+      "sphere_fine_vel35",
+      "sphere_fine_vel45",
+      "sphere_fine_vel65"
+    ],
+    "calibration": "sphere_fine_vel55",
+    "test": [
+      "sphere_fine",
+      "sphere_fine_prismprops",
+      "sphere_fine_cylinderprops"
+    ],
+    "primary": true
+  },
+  {
+    "id": "sphere-v55",
+    "shape": "sphere",
+    "expected_material": "apple",
+    "train": [
+      "sphere_fine_vel35",
+      "sphere_fine",
+      "sphere_fine_vel65"
+    ],
+    "calibration": "sphere_fine_vel45",
+    "test": [
+      "sphere_fine_vel55",
+      "sphere_fine_prismprops",
+      "sphere_fine_cylinderprops"
+    ],
+    "primary": false
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "primary": {
+    "travel_memory": {
+      "normal_cases": 2,
+      "mismatch_cases": 4,
+      "false_alarms": 1,
+      "detected_mismatches": 4,
+      "missed_mismatches": 0,
+      "unsupported_rows": 0,
+      "unique_recordings": 6
+    },
+    "time_memory": {
+      "normal_cases": 2,
+      "mismatch_cases": 4,
+      "false_alarms": 0,
+      "detected_mismatches": 2,
+      "missed_mismatches": 2,
+      "unsupported_rows": 0,
+      "unique_recordings": 6
+    },
+    "high_force": {
+      "normal_cases": 2,
+      "mismatch_cases": 4,
+      "false_alarms": 0,
+      "detected_mismatches": 1,
+      "missed_mismatches": 3,
+      "unsupported_rows": 0,
+      "unique_recordings": 6
+    }
+  },
+  "all_folds": {
+    "travel_memory": {
+      "normal_cases": 6,
+      "mismatch_cases": 12,
+      "false_alarms": 2,
+      "detected_mismatches": 12,
+      "missed_mismatches": 0,
+      "unsupported_rows": 0,
+      "unique_recordings": 10,
+      "mean_update_ms": 0.022392368683284255,
+      "p95_update_ms": 0.026322552002966404
+    },
+    "time_memory": {
+      "normal_cases": 6,
+      "mismatch_cases": 12,
+      "false_alarms": 2,
+      "detected_mismatches": 6,
+      "missed_mismatches": 6,
+      "unsupported_rows": 0,
+      "unique_recordings": 10,
+      "mean_update_ms": 0.017981236824358808,
+      "p95_update_ms": 0.022124964743852615
+    },
+    "high_force": {
+      "normal_cases": 6,
+      "mismatch_cases": 12,
+      "false_alarms": 0,
+      "detected_mismatches": 3,
+      "missed_mismatches": 9,
+      "unsupported_rows": 0,
+      "unique_recordings": 10,
+      "mean_update_ms": 0.0001453414470936856,
+      "p95_update_ms": 0.0001671724021434784
+    }
+  }
+}

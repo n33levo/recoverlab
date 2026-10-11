@@ -33,7 +33,8 @@ material labels appear only in the evaluator.
 Compare nearest-speed time-aligned memory and a one-sided high-force alarm.
 The diagnostic score is trailing mean absolute residual over 2 mm of travel,
 integrated over observed samples only. Do not fill startup windows with zero.
-Evaluate every 5 ms through 50 mm of commanded travel. Calibrate each score on
+Evaluate logged samples at least 5 ms apart through 50 mm of commanded travel.
+Calibrate each score on
 one entire held-out nominal recording: maximum complete-window score times 1.1
 plus 0.5 N. High-force threshold uses the maximum training/calibration force with
 the same slack. These are empirical settings, not confidence or safety bounds.

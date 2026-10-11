@@ -113,7 +113,7 @@ def figures(cases, summary, output):
     )
     axes[2].invert_yaxis()
     for i, v in enumerate(values):
-        axes[2].text(v + max(values) * 0.02, i, f"{v:.3f}", va="center", fontsize=9)
+        axes[2].text(v + max(values) * 0.02, i, f"{v:.3g}", va="center", fontsize=9)
     figure.suptitle(
         "Primary same-speed comparison | not twelve independent mismatch trials", fontsize=13
     )

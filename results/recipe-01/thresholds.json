@@ -1,0 +1,32 @@
+{
+  "cylinder-v45": {
+    "travel_memory": 9.093372265654756,
+    "time_memory": 18.243325330528105,
+    "high_force": 76.02895327946341
+  },
+  "cylinder-v50": {
+    "travel_memory": 6.48944811416791,
+    "time_memory": 16.635709356762643,
+    "high_force": 76.02895327946341
+  },
+  "cylinder-v55": {
+    "travel_memory": 7.577976195110342,
+    "time_memory": 16.427634065933887,
+    "high_force": 73.79125844081976
+  },
+  "sphere-v45": {
+    "travel_memory": 9.081455628030021,
+    "time_memory": 13.7965807393626,
+    "high_force": 95.21947340851638
+  },
+  "sphere-v50": {
+    "travel_memory": 8.076649801725292,
+    "time_memory": 19.876743945719593,
+    "high_force": 95.14993436428682
+  },
+  "sphere-v55": {
+    "travel_memory": 8.749883148398595,
+    "time_memory": 14.952622607190511,
+    "high_force": 95.21947340851638
+  }
+}

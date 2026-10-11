@@ -349,3 +349,20 @@
   startup history, abstention, immutable outputs, checksum tampering, full Arrow
   pipeline execution, and compatibility with the original reference downloader.
   No benchmark outcome is assumed before the frozen run.
+- Frozen run `recipe-01`: travel-aligned memory detects 4/4 distinct primary
+  mismatch cuts, versus time memory's 2/4 and high-force alarm's 1/4. It falsely
+  flags 1/2 nominal controls; preserve the tradeoff rather than retuning thresholds.
+  Supplementary folds reuse the four mismatch cuts and are not independent trials.
+- Independent audit recomputes thresholds and all 9,858 diagnostic rows / 54
+  method cases from source CSVs, checks eighteen causal prefixes, and verifies
+  JSON/Arrow equality with zero mismatches. No physical or counterfactual trial.
+- Clean-source data replay selects the first nominal and mismatch primary cuts
+  regardless of outcome, including the nominal false alarm. Two labeled PNG/PDF
+  figures and twenty GIF frames are captured in `.scratch/recipe-01/`. Desktop
+  and narrow browser checks pass for labels, frames, animation, links, overflow,
+  and offline operation. All source, results, and commits remain local.
+- Final verification: 157 Python tests pass, including compact-evidence outcome
+  and alarm reconstruction. The published dataset's nominal false alarm remains
+  explicit; this is an inspection prototype, not a production-qualified detector.
+  Refined only visual timing precision so sub-microsecond baseline updates are
+  not rounded to an apparent zero. Numerical results and thresholds are unchanged.

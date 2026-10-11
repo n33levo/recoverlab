@@ -45,6 +45,13 @@ Forecast gains are modest; model-only force violations and unsolved tasks remain
 recorded. The preferred configuration is guarded original-model shared verification,
 not unguarded anchored control.
 
+The [second application](docs/RECIPE_MONITOR_RESULTS.md) is cutting-recipe
+inspection on fourteen published DiSECt force recordings. Travel-aligned force
+memory detects all four same-speed material-mismatch cases, but falsely flags
+one of two nominal controls. Causal diagnostics, whole-recording calibration,
+explicit abstention, all outcomes, and a labeled recorded-data replay are included.
+This is inspection evidence, not robot-control or physical-safety validation.
+
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
 ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for

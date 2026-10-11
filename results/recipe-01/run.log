@@ -1,0 +1,85 @@
+recipe cylinder-v45 cylinder_fine_vel45: {'travel_memory': None, 'time_memory': 0.69849997759, 'high_force': None}
+recipe cylinder-v45 cylinder_fine_prismprops: {'travel_memory': 0.67100000381, 'time_memory': 0.99549901485, 'high_force': None}
+recipe cylinder-v45 cylinder_fine_sphereprops: {'travel_memory': 0.78649997711, 'time_memory': None, 'high_force': 0.96799898148}
+recipe cylinder-v50 cylinder_fine: {'travel_memory': 0.86899900436, 'time_memory': None, 'high_force': None}
+recipe cylinder-v50 cylinder_fine_prismprops: {'travel_memory': 0.58849900961, 'time_memory': None, 'high_force': None}
+recipe cylinder-v50 cylinder_fine_sphereprops: {'travel_memory': 0.75349897146, 'time_memory': 0.86900001764, 'high_force': 0.96799898148}
+recipe cylinder-v55 cylinder_fine_vel55: {'travel_memory': 0.79749900103, 'time_memory': None, 'high_force': None}
+recipe cylinder-v55 cylinder_fine_prismprops: {'travel_memory': 0.76450002193, 'time_memory': None, 'high_force': None}
+recipe cylinder-v55 cylinder_fine_sphereprops: {'travel_memory': 0.80849897861, 'time_memory': 0.86900001764, 'high_force': 0.86349898577}
+recipe sphere-v45 sphere_fine_vel45: {'travel_memory': None, 'time_memory': 0.50050002337, 'high_force': None}
+recipe sphere-v45 sphere_fine_prismprops: {'travel_memory': 0.97899997234, 'time_memory': 0.78100001812, 'high_force': None}
+recipe sphere-v45 sphere_fine_cylinderprops: {'travel_memory': 0.65450000763, 'time_memory': None, 'high_force': None}
+recipe sphere-v50 sphere_fine: {'travel_memory': None, 'time_memory': None, 'high_force': None}
+recipe sphere-v50 sphere_fine_prismprops: {'travel_memory': 0.73150002956, 'time_memory': None, 'high_force': None}
+recipe sphere-v50 sphere_fine_cylinderprops: {'travel_memory': 0.66549998522, 'time_memory': 0.74250000715, 'high_force': None}
+recipe sphere-v55 sphere_fine_vel55: {'travel_memory': None, 'time_memory': None, 'high_force': None}
+recipe sphere-v55 sphere_fine_prismprops: {'travel_memory': 0.87449997663, 'time_memory': 0.99000000954, 'high_force': None}
+recipe sphere-v55 sphere_fine_cylinderprops: {'travel_memory': 0.67100000381, 'time_memory': None, 'high_force': None}
+Saving the dataset (0/1 shards):   0%|          | 0/9858 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 9858/9858 [00:00<00:00, 616702.69 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 9858/9858 [00:00<00:00, 612291.74 examples/s]
+{
+  "primary": {
+    "travel_memory": {
+      "normal_cases": 2,
+      "mismatch_cases": 4,
+      "false_alarms": 1,
+      "detected_mismatches": 4,
+      "missed_mismatches": 0,
+      "unsupported_rows": 0,
+      "unique_recordings": 6
+    },
+    "time_memory": {
+      "normal_cases": 2,
+      "mismatch_cases": 4,
+      "false_alarms": 0,
+      "detected_mismatches": 2,
+      "missed_mismatches": 2,
+      "unsupported_rows": 0,
+      "unique_recordings": 6
+    },
+    "high_force": {
+      "normal_cases": 2,
+      "mismatch_cases": 4,
+      "false_alarms": 0,
+      "detected_mismatches": 1,
+      "missed_mismatches": 3,
+      "unsupported_rows": 0,
+      "unique_recordings": 6
+    }
+  },
+  "all_folds": {
+    "travel_memory": {
+      "normal_cases": 6,
+      "mismatch_cases": 12,
+      "false_alarms": 2,
+      "detected_mismatches": 12,
+      "missed_mismatches": 0,
+      "unsupported_rows": 0,
+      "unique_recordings": 10,
+      "mean_update_ms": 0.022392368683284255,
+      "p95_update_ms": 0.026322552002966404
+    },
+    "time_memory": {
+      "normal_cases": 6,
+      "mismatch_cases": 12,
+      "false_alarms": 2,
+      "detected_mismatches": 6,
+      "missed_mismatches": 6,
+      "unsupported_rows": 0,
+      "unique_recordings": 10,
+      "mean_update_ms": 0.017981236824358808,
+      "p95_update_ms": 0.022124964743852615
+    },
+    "high_force": {
+      "normal_cases": 6,
+      "mismatch_cases": 12,
+      "false_alarms": 0,
+      "detected_mismatches": 3,
+      "missed_mismatches": 9,
+      "unsupported_rows": 0,
+      "unique_recordings": 10,
+      "mean_update_ms": 0.0001453414470936856,
+      "p95_update_ms": 0.0001671724021434784
+    }
+  }
+}
