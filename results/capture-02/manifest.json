@@ -1,0 +1,305 @@
+{
+  "suite": "/Users/neelmac1/Projects/opensource/recoverlab/runs/validation-02",
+  "suite_summary_sha256": "155279579de692e369af8bd93fdc5463e7e1af449bce92a2bf86c9045ecf77a6",
+  "capture_source_commit": "7a70e4278d30fabee03d45b96503032ef5d6710b",
+  "capture_source_dirty": false,
+  "evidence_domain": "simulation_only",
+  "physical_trials": 0,
+  "selection": "First recorded instance of each outcome; first successful gated budget-3 scheduled-damage episode with a one-attachment state",
+  "gif_playback": "250 ms per recorded frame; final frame held 1250 ms; no state interpolation",
+  "recordings": [
+    {
+      "label": "damage-recovery",
+      "seed": 97,
+      "scenario_id": "test-001",
+      "controller": "compatible_retrieval",
+      "budget": 3,
+      "outcome": "success",
+      "frames": 10,
+      "simulation_times_s": [
+        0.0,
+        0.13333334028720856,
+        0.2666666805744171,
+        0.40000003576278687,
+        0.5333333611488342,
+        0.6666666865348816,
+        0.8000000715255737,
+        0.9333333969116211,
+        1.0666667222976685,
+        1.2000000476837158
+      ],
+      "worker_sha256": "fcfe450e9f9b499b0498ecdbd743fd2a2f2be7490fbd9bec18e20172d86810e2"
+    },
+    {
+      "label": "success",
+      "seed": 97,
+      "scenario_id": "test-000",
+      "controller": "force_threshold",
+      "budget": 1,
+      "outcome": "success",
+      "frames": 9,
+      "simulation_times_s": [
+        0.0,
+        0.13333334028720856,
+        0.2666666805744171,
+        0.40000003576278687,
+        0.5333333611488342,
+        0.6666666865348816,
+        0.8000000715255737,
+        0.9333333969116211,
+        1.0666667222976685
+      ],
+      "worker_sha256": "fcfe450e9f9b499b0498ecdbd743fd2a2f2be7490fbd9bec18e20172d86810e2"
+    },
+    {
+      "label": "force_violation",
+      "seed": 97,
+      "scenario_id": "test-007",
+      "controller": "force_threshold",
+      "budget": 1,
+      "outcome": "force_violation",
+      "frames": 5,
+      "simulation_times_s": [
+        0.0,
+        0.13333334028720856,
+        0.2666666805744171,
+        0.40000003576278687,
+        0.5083333849906921
+      ],
+      "worker_sha256": "fcfe450e9f9b499b0498ecdbd743fd2a2f2be7490fbd9bec18e20172d86810e2"
+    },
+    {
+      "label": "stopped",
+      "seed": 97,
+      "scenario_id": "test-002",
+      "controller": "force_threshold",
+      "budget": 1,
+      "outcome": "stopped",
+      "frames": 9,
+      "simulation_times_s": [
+        0.0,
+        0.13333334028720856,
+        0.2666666805744171,
+        0.40000003576278687,
+        0.5333333611488342,
+        0.6666666865348816,
+        0.8000000715255737,
+        0.9333333969116211,
+        0.9333333969116211
+      ],
+      "worker_sha256": "fcfe450e9f9b499b0498ecdbd743fd2a2f2be7490fbd9bec18e20172d86810e2"
+    },
+    {
+      "label": "timeout",
+      "seed": 131,
+      "scenario_id": "test-011",
+      "controller": "learned",
+      "budget": 3,
+      "outcome": "timeout",
+      "frames": 25,
+      "simulation_times_s": [
+        0.0,
+        0.13333334028720856,
+        0.2666666805744171,
+        0.40000003576278687,
+        0.5333333611488342,
+        0.6666666865348816,
+        0.8000000715255737,
+        0.9333333969116211,
+        1.0666667222976685,
+        1.2000000476837158,
+        1.3333333730697632,
+        1.4666666984558105,
+        1.6000001430511475,
+        1.7333334684371948,
+        1.8666667938232422,
+        2.0,
+        2.133333444595337,
+        2.266666889190674,
+        2.4000000953674316,
+        2.5333335399627686,
+        2.6666667461395264,
+        2.8000001907348633,
+        2.933333396911621,
+        3.066666841506958,
+        3.200000286102295
+      ],
+      "worker_sha256": "fcfe450e9f9b499b0498ecdbd743fd2a2f2be7490fbd9bec18e20172d86810e2"
+    }
+  ],
+  "external_dataset": {
+    "repository": "NVlabs/DiSECt",
+    "revision": "ff90165070335bb8033000373d2d20c6aac13edd",
+    "source": "https://github.com/NVlabs/DiSECt/tree/ff90165070335bb8033000373d2d20c6aac13edd/dataset",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "DiSECt dataset; Eric Heiden and collaborators, NVIDIA; RSS 2021",
+    "evidence_domain": "published_LS-DYNA_simulation",
+    "physical_trials": 0,
+    "files": [
+      {
+        "path": "forces/cylinder_fine_vel35_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel35_resultant_force_xyz.csv",
+        "sha256": "08e3205583d9456cb943f4f9dda7d365ed9522d33a19b98b1c70d264e66d7a7d",
+        "bytes": 183022
+      },
+      {
+        "path": "forces/cylinder_fine_vel45_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel45_resultant_force_xyz.csv",
+        "sha256": "964575f6e7856870d2432affb1bbf9889debf1926fe7fd9bbde70c8721757dbd",
+        "bytes": 142446
+      },
+      {
+        "path": "forces/cylinder_fine_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_resultant_force_xyz.csv",
+        "sha256": "cda656a6a4344dc32470916fe7e8e461cd9e923201522cc45cacd5e4050ab297",
+        "bytes": 128238
+      },
+      {
+        "path": "forces/cylinder_fine_vel55_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel55_resultant_force_xyz.csv",
+        "sha256": "f9291c9162286fe9e9840f2540afb897a78bbefbb4d3e49944c8c60931209841",
+        "bytes": 116590
+      },
+      {
+        "path": "forces/cylinder_fine_vel65_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel65_resultant_force_xyz.csv",
+        "sha256": "aa5681dd15fc837fed2412484d0527c0dc4e6c26ea83b7631432ffb891e3a896",
+        "bytes": 98670
+      },
+      {
+        "path": "forces/cylinder_fine_prismprops_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_prismprops_resultant_force_xyz.csv",
+        "sha256": "f79bcc191f0aca252bf826d4f667f6329f358912fbe7f857027f01e394660a1c",
+        "bytes": 127235
+      },
+      {
+        "path": "forces/cylinder_fine_sphereprops_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_sphereprops_resultant_force_xyz.csv",
+        "sha256": "d57e77301737f9023f9db7b1870d629fedc87d57f74be99572d0bf7bbcce8674",
+        "bytes": 128238
+      },
+      {
+        "path": "forces/prism_fine_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/prism_fine_resultant_force_xyz.csv",
+        "sha256": "b60d31387a9e9871e56626993ed2034788b22b4f1011f241ed1114df940afb56",
+        "bytes": 128238
+      },
+      {
+        "path": "forces/sphere_fine_resultant_force_xyz.csv",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_resultant_force_xyz.csv",
+        "sha256": "fd59bc500c04317a2fc81cd8310f5ee2ffc3e76fa1790bf4d27d6c501fd9027c",
+        "bytes": 128238
+      },
+      {
+        "path": "motions/cylinder_node_xyz.npz",
+        "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/motions/cylinder_node_xyz.npz",
+        "sha256": "c1fc3b0fe3647bcca2157e1d83412a1fc62034bcbd13532a6d9bab46cfee6a89",
+        "bytes": 8859986
+      }
+    ]
+  },
+  "external_summary": {
+    "profiles": [
+      {
+        "name": "cylinder_fine_vel35",
+        "shape": "cylinder",
+        "material": "cucumber",
+        "velocity": 35,
+        "samples": 1429,
+        "peak_resultant_force_n": 74.33124849059153
+      },
+      {
+        "name": "cylinder_fine_vel45",
+        "shape": "cylinder",
+        "material": "cucumber",
+        "velocity": 45,
+        "samples": 1112,
+        "peak_resultant_force_n": 76.10545966774582
+      },
+      {
+        "name": "cylinder_fine",
+        "shape": "cylinder",
+        "material": "cucumber",
+        "velocity": 50,
+        "samples": 1001,
+        "peak_resultant_force_n": 80.9549740901767
+      },
+      {
+        "name": "cylinder_fine_vel55",
+        "shape": "cylinder",
+        "material": "cucumber",
+        "velocity": 55,
+        "samples": 910,
+        "peak_resultant_force_n": 82.28933187096206
+      },
+      {
+        "name": "cylinder_fine_vel65",
+        "shape": "cylinder",
+        "material": "cucumber",
+        "velocity": 65,
+        "samples": 770,
+        "peak_resultant_force_n": 80.48979002810746
+      },
+      {
+        "name": "cylinder_fine_prismprops",
+        "shape": "cylinder",
+        "material": "potato",
+        "velocity": 50,
+        "samples": 1001,
+        "peak_resultant_force_n": 75.1614632175721
+      },
+      {
+        "name": "cylinder_fine_sphereprops",
+        "shape": "cylinder",
+        "material": "apple",
+        "velocity": 50,
+        "samples": 1001,
+        "peak_resultant_force_n": 100.68955408657925
+      },
+      {
+        "name": "prism_fine",
+        "shape": "prism",
+        "material": "potato",
+        "velocity": 50,
+        "samples": 1001,
+        "peak_resultant_force_n": 61.607730998318694
+      },
+      {
+        "name": "sphere_fine",
+        "shape": "sphere",
+        "material": "apple",
+        "velocity": 50,
+        "samples": 1001,
+        "peak_resultant_force_n": 86.10861218956033
+      }
+    ],
+    "motion_frames": 22,
+    "recorded_nodes": 16652,
+    "motion_times_s": [
+      0.0,
+      0.054999630898,
+      0.10999897122000002,
+      0.16499893367000001,
+      0.21999810636,
+      0.27499845624,
+      0.32999947667,
+      0.38499870896,
+      0.4399985671,
+      0.49499899149,
+      0.54999965429,
+      0.6049992442100001,
+      0.6599991321600001,
+      0.71499931812,
+      0.7699992060699999,
+      0.8249992132199999,
+      0.87999951839,
+      0.93499934673,
+      0.9899982214,
+      1.044998765,
+      1.0999991894,
+      1.1000010967
+    ],
+    "position_units_source": "SI coordinates used unchanged by the published loader; display converted m to mm",
+    "topology_labels": "No inferred fracture connectivity labels are added to these node records"
+  }
+}

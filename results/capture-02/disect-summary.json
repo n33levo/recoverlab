@@ -1,0 +1,104 @@
+{
+  "profiles": [
+    {
+      "name": "cylinder_fine_vel35",
+      "shape": "cylinder",
+      "material": "cucumber",
+      "velocity": 35,
+      "samples": 1429,
+      "peak_resultant_force_n": 74.33124849059153
+    },
+    {
+      "name": "cylinder_fine_vel45",
+      "shape": "cylinder",
+      "material": "cucumber",
+      "velocity": 45,
+      "samples": 1112,
+      "peak_resultant_force_n": 76.10545966774582
+    },
+    {
+      "name": "cylinder_fine",
+      "shape": "cylinder",
+      "material": "cucumber",
+      "velocity": 50,
+      "samples": 1001,
+      "peak_resultant_force_n": 80.9549740901767
+    },
+    {
+      "name": "cylinder_fine_vel55",
+      "shape": "cylinder",
+      "material": "cucumber",
+      "velocity": 55,
+      "samples": 910,
+      "peak_resultant_force_n": 82.28933187096206
+    },
+    {
+      "name": "cylinder_fine_vel65",
+      "shape": "cylinder",
+      "material": "cucumber",
+      "velocity": 65,
+      "samples": 770,
+      "peak_resultant_force_n": 80.48979002810746
+    },
+    {
+      "name": "cylinder_fine_prismprops",
+      "shape": "cylinder",
+      "material": "potato",
+      "velocity": 50,
+      "samples": 1001,
+      "peak_resultant_force_n": 75.1614632175721
+    },
+    {
+      "name": "cylinder_fine_sphereprops",
+      "shape": "cylinder",
+      "material": "apple",
+      "velocity": 50,
+      "samples": 1001,
+      "peak_resultant_force_n": 100.68955408657925
+    },
+    {
+      "name": "prism_fine",
+      "shape": "prism",
+      "material": "potato",
+      "velocity": 50,
+      "samples": 1001,
+      "peak_resultant_force_n": 61.607730998318694
+    },
+    {
+      "name": "sphere_fine",
+      "shape": "sphere",
+      "material": "apple",
+      "velocity": 50,
+      "samples": 1001,
+      "peak_resultant_force_n": 86.10861218956033
+    }
+  ],
+  "motion_frames": 22,
+  "recorded_nodes": 16652,
+  "motion_times_s": [
+    0.0,
+    0.054999630898,
+    0.10999897122000002,
+    0.16499893367000001,
+    0.21999810636,
+    0.27499845624,
+    0.32999947667,
+    0.38499870896,
+    0.4399985671,
+    0.49499899149,
+    0.54999965429,
+    0.6049992442100001,
+    0.6599991321600001,
+    0.71499931812,
+    0.7699992060699999,
+    0.8249992132199999,
+    0.87999951839,
+    0.93499934673,
+    0.9899982214,
+    1.044998765,
+    1.0999991894,
+    1.1000010967
+  ],
+  "position_units_source": "SI coordinates used unchanged by the published loader; display converted m to mm",
+  "topology_labels": "No inferred fracture connectivity labels are added to these node records"
+}

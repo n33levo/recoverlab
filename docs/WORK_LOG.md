@@ -165,3 +165,13 @@
 - Final software suite: 79 Python tests pass, including external schema/clock
   checks, corrupted-cache rejection, pickle refusal, replay mismatch rejection,
   and frame-preserving GIF export from a real simulated damage sequence.
+- Generated `.scratch/gallery-02/` from clean source `7a70e42`. Six GIFs, five
+  PNG/PDF benchmark/reference figures, and five copied interactive replays are
+  retained with complete chosen records and source inputs. Every generated file
+  passed checksum verification; external files retain their pinned LFS hashes.
+- Browser checks passed at desktop 1440x900 and narrow 390x844: eleven labeled
+  images load, six GIFs retain all frames, animation changes visible pixels,
+  local links exist, and there are no errors, external requests, or horizontal
+  overflow. Inspected screenshots and final figures for label/legend placement.
+- Preserved compact receipts in `results/capture-02/` and the media in local
+  `.scratch/`. Physical trials remain zero. No remote or PR was created.
