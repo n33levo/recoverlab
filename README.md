@@ -19,6 +19,10 @@ an offline interactive replay. See [the experiment plan](docs/EXPERIMENT.md),
 [validation results](docs/VALIDATION_RESULTS.md),
 [validation protocol](docs/VALIDATION_PLAN.md), and [work log](docs/WORK_LOG.md).
 
+For labeled GIFs, benchmark figures, and the published DiSECt cutting-data
+reference, see [data selection and visual records](docs/DATA_AND_VISUALS.md).
+Generated captures live in the local `.scratch/` directory.
+
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
 ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for

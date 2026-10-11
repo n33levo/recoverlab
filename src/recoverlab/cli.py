@@ -27,6 +27,9 @@ def main():
     benchmark.add_argument("dataset", type=Path)
     benchmark.add_argument("--output", type=Path, required=True)
     benchmark.add_argument("--training-only", action="store_true")
+    capture_parser = commands.add_parser("capture")
+    capture_parser.add_argument("suite", type=Path)
+    capture_parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     os.environ.setdefault("OMP_NUM_THREADS", "1")
     os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
@@ -48,6 +51,10 @@ def main():
         from .validation import validate
 
         print(json.dumps(validate(json.loads(args.config.read_text()), args.output), indent=2))
+    elif args.command == "capture":
+        from .capture import capture
+
+        print(capture(args.suite, args.output))
     else:
         from .benchmarks import benchmark_replay
 

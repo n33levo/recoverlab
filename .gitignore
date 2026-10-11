@@ -1,6 +1,7 @@
 .venv/
 .deps/
 .cache/
+.scratch/
 target/
 __pycache__/
 *.py[cod]

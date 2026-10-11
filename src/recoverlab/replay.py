@@ -68,21 +68,10 @@ def traces(observation):
     return [body, component, gripper]
 
 
-def render(run, scenario_id, controller, budget=3):
+def replay_observations(run, episode):
     run = Path(run)
     manifest = json.loads((run / "manifest.json").read_text())
     worker = worker_for_run(manifest)
-    episodes = json.loads((run / "episodes.json").read_text())
-    matches = [
-        e
-        for e in episodes
-        if e["scenario_id"] == scenario_id
-        and e["controller"] == controller
-        and e.get("budget", 3) == budget
-    ]
-    if len(matches) != 1:
-        raise ValueError("Select one recorded scenario and controller")
-    episode = matches[0]
     observations = []
     with Simulator(worker) as sim:
         sim.reset(episode["scenario"])
@@ -99,6 +88,23 @@ def render(run, scenario_id, controller, budget=3):
             for field in ("force", "max_force", "position", "angle", "simulation_time"):
                 np.testing.assert_allclose(observation[field], expected[field], atol=1e-6)
             observations.append(observation)
+    return observations
+
+
+def render(run, scenario_id, controller, budget=3):
+    run = Path(run)
+    episodes = json.loads((run / "episodes.json").read_text())
+    matches = [
+        e
+        for e in episodes
+        if e["scenario_id"] == scenario_id
+        and e["controller"] == controller
+        and e.get("budget", 3) == budget
+    ]
+    if len(matches) != 1:
+        raise ValueError("Select one recorded scenario and controller")
+    episode = matches[0]
+    observations = replay_observations(run, episode)
     figure = make_subplots(
         rows=2,
         cols=1,

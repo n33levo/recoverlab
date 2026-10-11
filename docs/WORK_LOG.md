@@ -137,3 +137,31 @@
 - Final verification: 75 Python tests and 4 Rust tests passed; strict Clippy,
   Rust formatting, Ruff lint/format, and whitespace checks passed. Preserved
   the command output with the evidence.
+
+## Published simulation data and labeled captures
+
+- Created an ignored `.scratch/` folder inside RecoverLab. Added a reproducible
+  capture command for figures, GIFs, raw selected episode records, source inputs,
+  checksums, and an offline gallery.
+- Reviewed DiSECt, DoughNet, TopoCut, RoboMimic, and Diverse UMI against the
+  actual required measurements, access, units, laptop cost, and dataset terms.
+  Recorded the choice and limits in `DATA_AND_VISUALS.md`.
+- Imported nine complete DiSECt LS-DYNA force profiles and its cylinder motion
+  archive from pinned revision `ff90165070335bb8033000373d2d20c6aac13edd`.
+  Checked SHA-256/size against Git LFS pointers. Preserved the dataset's source
+  and CC BY-NC 4.0 attribution. No external Python code is executed.
+- These published records provide cutting-force and motion analysis. Their
+  force definition and tasks differ from the attachment-load/extraction targets,
+  so the RecoverLab model is not trained on incompatible labels.
+- Selected five recorded episodes by explicit criteria, including all four
+  outcomes and a cut-then-peel successful extraction. Shared the checked replay
+  path with the capture code rather than reconstructing an illustrative motion.
+- GIF labels show controller, seed, scenario, budget, outcome, action, time,
+  units, attachment state, and playback sampling. Kept actual sampled states;
+  no motion interpolation. Figures include failure counts and timestep limits.
+- Visual inspection caught a legend covering a count; moved it outside the plot.
+  The gallery uses full-width figures for readable labels and links to original
+  PNG/PDF/GIF files and source records.
+- Final software suite: 79 Python tests pass, including external schema/clock
+  checks, corrupted-cache rejection, pickle refusal, replay mismatch rejection,
+  and frame-preserving GIF export from a real simulated damage sequence.
