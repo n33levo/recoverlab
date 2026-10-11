@@ -8,6 +8,7 @@ cloudpickle==3.1.2
 contourpy==1.4.0
 cycler==0.12.1
 dill==0.4.1
+et-xmlfile==2.0.0
 filelock==4.1.0
 fonttools==4.66.1
 frozenlist==1.8.0
@@ -27,6 +28,7 @@ multidict==7.1.0
 multiprocess==0.70.19
 narwhals==2.27.1
 numpy==2.5.4
+openpyxl==3.1.5
 packaging==26.3
 pandas==3.0.6
 pillow==12.3.0

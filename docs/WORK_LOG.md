@@ -427,3 +427,24 @@
   01 results and its failed final-test log. Before corrected run 02, freeze a
   protocol amendment excluding only the incompatible trace from all matched
   splits, without changing model parameters/calibration or fabricating data.
+- Corrected source `db48c03` / `external-monitor-02`: preserve all 523 source cuts
+  in the inventory, exclude only the incompatible push-cut Tomato trace, and
+  evaluate 522 compatible cuts through 1,359 recipe queries. No algorithm settings
+  changed. Travel-memory AUROC 0.721 remains below LOF's 0.839; retrospective
+  sensitivity at test FPR <= 5% is 32.4% versus 44.4%. Prospective travel-memory
+  detection is 296/837, with 48/522 false alarms and the same Carrot/Tomato misses.
+- Corrected independent audit refits all six method families, reconstructs
+  8,262 method cases / 121,805 query windows, verifies ROC and 1,000 paired
+  whole-knife resamples, and checks twenty-one causal prefixes/future poisoning.
+  Zero mismatches; excluded trace and missing source combination remain explicit.
+  Original data/results/capture and failed source-assumption test log are retained.
+- Corrected clean-source capture `.scratch/external-monitor-02/`: three PNG/PDF
+  figures, twenty recorded physical-trace GIF frames, desktop/narrow browser QA
+  and all media hashes pass. Lock only the new workbook parser and its XML
+  dependency so the existing locked bootstrap also installs them; no unrelated
+  package refresh. All work remains local inside RecoverLab.
+- Final verification: 175 Python tests pass in 52.23 seconds. Ruff, formatting,
+  whitespace and both capture hash manifests pass. The lock resolver dry run
+  passes without changing the environment; no fresh full bootstrap or Rust build
+  was needed/rerun. Original and corrected numerical evidence, source-quality
+  correction, missed detections and false alarms remain recorded. No remote.

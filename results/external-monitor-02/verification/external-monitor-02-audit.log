@@ -1,0 +1,36 @@
+audit knife: knife-0-Bread
+audit knife: knife-0-Potato
+audit knife: knife-0-Tomato
+audit knife: knife-0-Carrot
+audit knife: knife-0-Cheese
+audit knife: knife-1-Bread
+audit knife: knife-1-Potato
+audit knife: knife-1-Tomato
+audit knife: knife-1-Carrot
+audit knife: knife-1-Cheese
+audit knife: knife-2-Bread
+audit knife: knife-2-Potato
+audit knife: knife-2-Tomato
+audit knife: knife-2-Carrot
+audit knife: knife-2-Cheese
+audit disect: cylinder-v45
+audit disect: cylinder-v50
+audit disect: cylinder-v55
+audit disect: sphere-v45
+audit disect: sphere-v50
+audit disect: sphere-v55
+{
+  "recomputed_method_cases": 8262,
+  "recomputed_query_windows": 121805,
+  "prefix_and_future_poisoning_checks": 21,
+  "independent_roc_and_bootstrap": true,
+  "mismatches": 0,
+  "own_physical_trials": 0,
+  "counterfactual_interventions": false,
+  "physical_source_recordings": 522,
+  "physical_import_inventory": 523,
+  "excluded_physical_recordings": [
+    "MAT-8-01/Tomato/4"
+  ],
+  "simulation_source_recordings": 14
+}

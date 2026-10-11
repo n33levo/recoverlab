@@ -117,3 +117,52 @@ def test_retained_audit_and_visual_receipts_match_frozen_source():
         assert result["browser_gif_changed_pixels"] and result["local_links_exist"]
         assert not result["horizontal_overflow"] and not result["page_errors"]
         assert not result["network_requests"]
+
+
+def test_corrected_cohort_retains_quality_exclusion_and_all_negative_outcomes(monkeypatch):
+    directory = ROOT / "results/external-monitor-02"
+    manifest = json.loads((directory / "manifest.json").read_text())
+    assert manifest["git_commit"].startswith("db48c03") and not manifest["git_dirty"]
+    assert manifest["config"] == load("config.json")
+    inventory = manifest["datasets"]["knife"]["inventory"]
+    assert len(inventory) == 523
+    excluded = [r for r in inventory if r["rejection"]]
+    assert len(excluded) == 1
+    assert excluded[0]["recording"] == "MAT-8-01/Tomato/4"
+    assert excluded[0]["rejection"] == "recipe_motion_mismatch"
+    assert excluded[0]["logged_motion_family"] == "push"
+    with gzip.open(directory / "cases.json.gz", "rt") as stream:
+        cases = json.load(stream)
+    assert len(cases) == 8262
+    assert not any(c["recording"] == excluded[0]["recording"] for c in cases)
+    summary = json.loads((directory / "summary.json").read_text())
+    monkeypatch.syspath_prepend(str(ROOT / "scripts"))
+    from audit_external_monitor import verify_metrics
+
+    for dataset in summary:
+        for method in METHODS:
+            rows = [c for c in cases if c["dataset"] == dataset and c["method"] == method]
+            verify_metrics(
+                rows, summary[dataset]["methods"][method], manifest["config"]["matched_fpr"]
+            )
+    travel = summary["knife"]["methods"]["travel_memory"]
+    assert travel["unique_recordings"] == travel["normal_queries"] == 522
+    assert travel["mismatch_queries"] == 837 and travel["detections"] == 296
+    assert travel["false_alarms"] == 48 and travel["misses"] == 541
+    assert summary["knife"]["methods"]["lof"]["auroc"] > travel["auroc"]
+    for recipe in ("Carrot", "Tomato"):
+        assert summary["knife"]["by_recipe"][recipe]["travel_memory"]["detections"] == 0
+    audit = json.loads((directory / "audit.json").read_text())
+    assert audit["mismatches"] == 0 and audit["recomputed_query_windows"] == 121805
+    assert audit["excluded_physical_recordings"] == [excluded[0]["recording"]]
+    render = json.loads((directory / "verification/render-manifest.json").read_text())
+    assert render["source_commit"] == manifest["git_commit"] and not render["render_dirty"]
+    for name, digest in json.loads((directory / "checksums.json").read_text()).items():
+        if (directory / name).is_file():
+            assert binary_digest(directory / name) == digest
+
+
+def test_locked_bootstrap_includes_workbook_reader():
+    pins = (ROOT / "requirements.lock").read_text().splitlines()
+    assert "openpyxl==3.1.5" in pins
+    assert "et-xmlfile==2.0.0" in pins

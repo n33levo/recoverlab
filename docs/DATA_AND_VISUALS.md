@@ -151,3 +151,20 @@ checks, and media hashes are retained in `results/recipe-01/verification/`.
 DiSECt / Eric Heiden and collaborators, NVIDIA / RSS 2021, CC BY-NC 4.0.
 The task is a constructed recipe-inspection experiment on published simulation;
 no physical trial, counterfactual stopping result, or production validation.
+
+## Independent physical cutting comparison
+
+The [external comparison](EXTERNAL_MONITOR_RESULTS.md) imports Seattle Ultrasonics'
+Quantified Knife Project workbook: 523 raw cut traces from 21 knives. It supplies
+logged time, tool pose and scale signal, unlike video-only manipulation datasets.
+Keep original scale units; do not invent a Newton conversion. Record missing
+knife/food combinations and timestamp reconstruction. An offline motion check
+excludes one incompatible Tomato push-cut trace; all source traces and the original
+exploratory run remain retained. The corrected cohort contains 522 cuts.
+
+Three figures and a twenty-frame measured-signal GIF live in
+`.scratch/external-monitor-02/index.html`. They compare frozen inspection alarms,
+retrospective matched-FPR sensitivity, ROC and whole-knife uncertainty. Both browser
+sizes and all media hashes pass. No generated robot motion or counterfactual
+intervention. LOF leads the physical comparison; travel memory's remaining misses
+and false alarms are included. This is not external world-model validation.

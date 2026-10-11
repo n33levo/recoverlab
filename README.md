@@ -56,7 +56,7 @@ The [independent-data comparison](docs/EXTERNAL_MONITOR_RESULTS.md) adds
 523 independently collected physical cutting traces, whole-knife holdouts,
 Isolation Forest, novelty LOF and One-Class SVM comparisons, and matched-false-alarm
 diagnostics. This tests force-response inspection, not world-model or robot-policy
-superiority. LOF leads the physical comparison (AUROC 0.840 versus travel memory's
+superiority. LOF leads the 522-cut matched-motion comparison (AUROC 0.839 versus travel memory's
 0.721); the latter's small simulation advantage does not establish external
 dominance. The workbook reader needs `openpyxl==3.1.5` (the `benchmark` extra).
 

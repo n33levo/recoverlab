@@ -1,0 +1,233 @@
+[
+  {
+    "dataset": "knife",
+    "fold": "knife-0-Bread",
+    "fit_model_seconds": {
+      "isolation_forest": 0.10005650017410517,
+      "lof": 0.01855375012382865,
+      "one_class_svm": 0.012024458963423967
+    },
+    "fit_features_and_calibration_seconds": 1.1479376247152686,
+    "test_batch_seconds": 2.1749948752112687
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-0-Potato",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09947233321145177,
+      "lof": 0.019156791735440493,
+      "one_class_svm": 0.012196207884699106
+    },
+    "fit_features_and_calibration_seconds": 1.1296958751045167,
+    "test_batch_seconds": 2.0304836248978972
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-0-Tomato",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09878654172644019,
+      "lof": 0.020652999635785818,
+      "one_class_svm": 0.013288958929479122
+    },
+    "fit_features_and_calibration_seconds": 1.1587005001492798,
+    "test_batch_seconds": 2.051348624750972
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-0-Carrot",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09914870792999864,
+      "lof": 0.019737208262085915,
+      "one_class_svm": 0.010686458088457584
+    },
+    "fit_features_and_calibration_seconds": 1.1162373749539256,
+    "test_batch_seconds": 1.366253917105496
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-0-Cheese",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09990320820361376,
+      "lof": 0.01846929220482707,
+      "one_class_svm": 0.011094625107944012
+    },
+    "fit_features_and_calibration_seconds": 1.0650195418857038,
+    "test_batch_seconds": 1.4170022080652416
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-1-Bread",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09953112527728081,
+      "lof": 0.017007249873131514,
+      "one_class_svm": 0.011338915675878525
+    },
+    "fit_features_and_calibration_seconds": 1.095065209083259,
+    "test_batch_seconds": 2.0805546659976244
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-1-Potato",
+    "fit_model_seconds": {
+      "isolation_forest": 0.10099787497892976,
+      "lof": 0.019998750183731318,
+      "one_class_svm": 0.012100167106837034
+    },
+    "fit_features_and_calibration_seconds": 1.164243542123586,
+    "test_batch_seconds": 2.216871665790677
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-1-Tomato",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09960016561672091,
+      "lof": 0.019883125089108944,
+      "one_class_svm": 0.011860250029712915
+    },
+    "fit_features_and_calibration_seconds": 1.1273144581355155,
+    "test_batch_seconds": 2.039392708800733
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-1-Carrot",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09883304219692945,
+      "lof": 0.02017241669818759,
+      "one_class_svm": 0.01323558297008276
+    },
+    "fit_features_and_calibration_seconds": 1.2183887092396617,
+    "test_batch_seconds": 1.340306957717985
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-1-Cheese",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09888762515038252,
+      "lof": 0.017534040845930576,
+      "one_class_svm": 0.009811082854866982
+    },
+    "fit_features_and_calibration_seconds": 1.0737598747946322,
+    "test_batch_seconds": 1.311908167321235
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-2-Bread",
+    "fit_model_seconds": {
+      "isolation_forest": 0.10045050038024783,
+      "lof": 0.01658804202452302,
+      "one_class_svm": 0.01079420791938901
+    },
+    "fit_features_and_calibration_seconds": 1.0991342919878662,
+    "test_batch_seconds": 1.996188750024885
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-2-Potato",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09951012535020709,
+      "lof": 0.018251707777380943,
+      "one_class_svm": 0.011940457858145237
+    },
+    "fit_features_and_calibration_seconds": 1.1448058746755123,
+    "test_batch_seconds": 2.0387865002267063
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-2-Tomato",
+    "fit_model_seconds": {
+      "isolation_forest": 0.10034854197874665,
+      "lof": 0.019752249587327242,
+      "one_class_svm": 0.012321832589805126
+    },
+    "fit_features_and_calibration_seconds": 1.1882092501036823,
+    "test_batch_seconds": 2.0060246670618653
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-2-Carrot",
+    "fit_model_seconds": {
+      "isolation_forest": 0.10039300005882978,
+      "lof": 0.02062362479045987,
+      "one_class_svm": 0.013017416931688786
+    },
+    "fit_features_and_calibration_seconds": 1.166774207726121,
+    "test_batch_seconds": 1.3471966250799596
+  },
+  {
+    "dataset": "knife",
+    "fold": "knife-2-Cheese",
+    "fit_model_seconds": {
+      "isolation_forest": 0.10686354199424386,
+      "lof": 0.018010916654020548,
+      "one_class_svm": 0.011532749980688095
+    },
+    "fit_features_and_calibration_seconds": 1.1513369581662118,
+    "test_batch_seconds": 1.3816937077790499
+  },
+  {
+    "dataset": "disect",
+    "fold": "cylinder-v45",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09502116730436683,
+      "lof": 0.0018204166553914547,
+      "one_class_svm": 0.0007043327204883099
+    },
+    "fit_features_and_calibration_seconds": 0.14761237474158406,
+    "test_batch_seconds": 0.05621762527152896
+  },
+  {
+    "dataset": "disect",
+    "fold": "cylinder-v50",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09530566679313779,
+      "lof": 0.001937291119247675,
+      "one_class_svm": 0.0007265838794410229
+    },
+    "fit_features_and_calibration_seconds": 0.14973520813509822,
+    "test_batch_seconds": 0.056914207991212606
+  },
+  {
+    "dataset": "disect",
+    "fold": "cylinder-v55",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09630524972453713,
+      "lof": 0.0019321250729262829,
+      "one_class_svm": 0.0007652090862393379
+    },
+    "fit_features_and_calibration_seconds": 0.15082387486472726,
+    "test_batch_seconds": 0.055162917356938124
+  },
+  {
+    "dataset": "disect",
+    "fold": "sphere-v45",
+    "fit_model_seconds": {
+      "isolation_forest": 0.0967097501270473,
+      "lof": 0.0019369171932339668,
+      "one_class_svm": 0.0006702919490635395
+    },
+    "fit_features_and_calibration_seconds": 0.14949870808050036,
+    "test_batch_seconds": 0.05753366695716977
+  },
+  {
+    "dataset": "disect",
+    "fold": "sphere-v50",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09696824988350272,
+      "lof": 0.002028082963079214,
+      "one_class_svm": 0.0007800827734172344
+    },
+    "fit_features_and_calibration_seconds": 0.15230150008574128,
+    "test_batch_seconds": 0.05762283271178603
+  },
+  {
+    "dataset": "disect",
+    "fold": "sphere-v55",
+    "fit_model_seconds": {
+      "isolation_forest": 0.09556420892477036,
+      "lof": 0.0018932088278234005,
+      "one_class_svm": 0.0007163332775235176
+    },
+    "fit_features_and_calibration_seconds": 0.15029133297502995,
+    "test_batch_seconds": 0.05494066700339317
+  }
+]

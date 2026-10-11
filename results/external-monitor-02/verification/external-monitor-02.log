@@ -1,0 +1,243 @@
+knife: knife-0-Bread
+knife: knife-0-Potato
+knife: knife-0-Tomato
+knife: knife-0-Carrot
+knife: knife-0-Cheese
+knife: knife-1-Bread
+knife: knife-1-Potato
+knife: knife-1-Tomato
+knife: knife-1-Carrot
+knife: knife-1-Cheese
+knife: knife-2-Bread
+knife: knife-2-Potato
+knife: knife-2-Tomato
+knife: knife-2-Carrot
+knife: knife-2-Cheese
+disect: cylinder-v45
+disect: cylinder-v50
+disect: cylinder-v55
+disect: sphere-v45
+disect: sphere-v50
+disect: sphere-v55
+{
+  "disect": {
+    "travel_memory": {
+      "query_exposures": 18,
+      "unique_recordings": 10,
+      "groups": 2,
+      "normal_queries": 6,
+      "mismatch_queries": 12,
+      "false_alarms": 3,
+      "detections": 12,
+      "misses": 0,
+      "abstained_queries": 0,
+      "auroc": 0.9722222222222223,
+      "retrospective_tpr_at_fpr_cap": 0.9166666666666666,
+      "fpr_cap": 0.05,
+      "supported_windows": 3068,
+      "descending_updates": 3286,
+      "unsupported_updates": 74,
+      "warming_updates": 144
+    },
+    "time_memory": {
+      "query_exposures": 18,
+      "unique_recordings": 10,
+      "groups": 2,
+      "normal_queries": 6,
+      "mismatch_queries": 12,
+      "false_alarms": 3,
+      "detections": 8,
+      "misses": 4,
+      "abstained_queries": 0,
+      "auroc": 0.5138888888888888,
+      "retrospective_tpr_at_fpr_cap": 0.0,
+      "fpr_cap": 0.05,
+      "supported_windows": 3068,
+      "descending_updates": 3286,
+      "unsupported_updates": 74,
+      "warming_updates": 144
+    },
+    "high_force": {
+      "query_exposures": 18,
+      "unique_recordings": 10,
+      "groups": 2,
+      "normal_queries": 6,
+      "mismatch_queries": 12,
+      "false_alarms": 5,
+      "detections": 8,
+      "misses": 4,
+      "abstained_queries": 0,
+      "auroc": 0.5416666666666667,
+      "retrospective_tpr_at_fpr_cap": 0.4166666666666667,
+      "fpr_cap": 0.05,
+      "supported_windows": 3068,
+      "descending_updates": 3286,
+      "unsupported_updates": 74,
+      "warming_updates": 144
+    },
+    "isolation_forest": {
+      "query_exposures": 18,
+      "unique_recordings": 10,
+      "groups": 2,
+      "normal_queries": 6,
+      "mismatch_queries": 12,
+      "false_alarms": 4,
+      "detections": 10,
+      "misses": 2,
+      "abstained_queries": 0,
+      "auroc": 0.6111111111111112,
+      "retrospective_tpr_at_fpr_cap": 0.3333333333333333,
+      "fpr_cap": 0.05,
+      "supported_windows": 3068,
+      "descending_updates": 3286,
+      "unsupported_updates": 74,
+      "warming_updates": 144
+    },
+    "lof": {
+      "query_exposures": 18,
+      "unique_recordings": 10,
+      "groups": 2,
+      "normal_queries": 6,
+      "mismatch_queries": 12,
+      "false_alarms": 3,
+      "detections": 8,
+      "misses": 4,
+      "abstained_queries": 0,
+      "auroc": 0.5555555555555556,
+      "retrospective_tpr_at_fpr_cap": 0.0,
+      "fpr_cap": 0.05,
+      "supported_windows": 3068,
+      "descending_updates": 3286,
+      "unsupported_updates": 74,
+      "warming_updates": 144
+    },
+    "one_class_svm": {
+      "query_exposures": 18,
+      "unique_recordings": 10,
+      "groups": 2,
+      "normal_queries": 6,
+      "mismatch_queries": 12,
+      "false_alarms": 4,
+      "detections": 10,
+      "misses": 2,
+      "abstained_queries": 0,
+      "auroc": 0.75,
+      "retrospective_tpr_at_fpr_cap": 0.6666666666666666,
+      "fpr_cap": 0.05,
+      "supported_windows": 3068,
+      "descending_updates": 3286,
+      "unsupported_updates": 74,
+      "warming_updates": 144
+    }
+  },
+  "knife": {
+    "travel_memory": {
+      "query_exposures": 1359,
+      "unique_recordings": 522,
+      "groups": 21,
+      "normal_queries": 522,
+      "mismatch_queries": 837,
+      "false_alarms": 48,
+      "detections": 296,
+      "misses": 541,
+      "abstained_queries": 0,
+      "auroc": 0.7207642693985543,
+      "retrospective_tpr_at_fpr_cap": 0.3237753882915173,
+      "fpr_cap": 0.05,
+      "supported_windows": 118737,
+      "descending_updates": 126330,
+      "unsupported_updates": 321,
+      "warming_updates": 7272
+    },
+    "time_memory": {
+      "query_exposures": 1359,
+      "unique_recordings": 522,
+      "groups": 21,
+      "normal_queries": 522,
+      "mismatch_queries": 837,
+      "false_alarms": 48,
+      "detections": 299,
+      "misses": 538,
+      "abstained_queries": 0,
+      "auroc": 0.7164132987269807,
+      "retrospective_tpr_at_fpr_cap": 0.32616487455197135,
+      "fpr_cap": 0.05,
+      "supported_windows": 118737,
+      "descending_updates": 126330,
+      "unsupported_updates": 321,
+      "warming_updates": 7272
+    },
+    "high_force": {
+      "query_exposures": 1359,
+      "unique_recordings": 522,
+      "groups": 21,
+      "normal_queries": 522,
+      "mismatch_queries": 837,
+      "false_alarms": 48,
+      "detections": 230,
+      "misses": 607,
+      "abstained_queries": 0,
+      "auroc": 0.525244098380917,
+      "retrospective_tpr_at_fpr_cap": 0.23655913978494625,
+      "fpr_cap": 0.05,
+      "supported_windows": 118737,
+      "descending_updates": 126330,
+      "unsupported_updates": 321,
+      "warming_updates": 7272
+    },
+    "isolation_forest": {
+      "query_exposures": 1359,
+      "unique_recordings": 522,
+      "groups": 21,
+      "normal_queries": 522,
+      "mismatch_queries": 837,
+      "false_alarms": 38,
+      "detections": 275,
+      "misses": 562,
+      "abstained_queries": 0,
+      "auroc": 0.6235346086415174,
+      "retrospective_tpr_at_fpr_cap": 0.2819593787335723,
+      "fpr_cap": 0.05,
+      "supported_windows": 118737,
+      "descending_updates": 126330,
+      "unsupported_updates": 321,
+      "warming_updates": 7272
+    },
+    "lof": {
+      "query_exposures": 1359,
+      "unique_recordings": 522,
+      "groups": 21,
+      "normal_queries": 522,
+      "mismatch_queries": 837,
+      "false_alarms": 50,
+      "detections": 471,
+      "misses": 366,
+      "abstained_queries": 0,
+      "auroc": 0.8390415505110844,
+      "retrospective_tpr_at_fpr_cap": 0.4444444444444444,
+      "fpr_cap": 0.05,
+      "supported_windows": 118737,
+      "descending_updates": 126330,
+      "unsupported_updates": 321,
+      "warming_updates": 7272
+    },
+    "one_class_svm": {
+      "query_exposures": 1359,
+      "unique_recordings": 522,
+      "groups": 21,
+      "normal_queries": 522,
+      "mismatch_queries": 837,
+      "false_alarms": 49,
+      "detections": 374,
+      "misses": 463,
+      "abstained_queries": 0,
+      "auroc": 0.6932371130245311,
+      "retrospective_tpr_at_fpr_cap": 0.32616487455197135,
+      "fpr_cap": 0.05,
+      "supported_windows": 118737,
+      "descending_updates": 126330,
+      "unsupported_updates": 321,
+      "warming_updates": 7272
+    }
+  }
+}

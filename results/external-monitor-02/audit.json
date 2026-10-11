@@ -1,0 +1,15 @@
+{
+  "recomputed_method_cases": 8262,
+  "recomputed_query_windows": 121805,
+  "prefix_and_future_poisoning_checks": 21,
+  "independent_roc_and_bootstrap": true,
+  "mismatches": 0,
+  "own_physical_trials": 0,
+  "counterfactual_interventions": false,
+  "physical_source_recordings": 522,
+  "physical_import_inventory": 523,
+  "excluded_physical_recordings": [
+    "MAT-8-01/Tomato/4"
+  ],
+  "simulation_source_recordings": 14
+}
