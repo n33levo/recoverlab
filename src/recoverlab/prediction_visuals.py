@@ -1,6 +1,7 @@
 """Labeled figures for recursive drift and logged cutting decisions."""
 
 import json
+import subprocess
 from collections import Counter
 from pathlib import Path
 
@@ -14,7 +15,7 @@ from matplotlib.collections import PolyCollection
 from .capture import save_animation, save_figure
 from .experiment import write_json
 from .replay import surface
-from .simulator import binary_digest
+from .simulator import ROOT, binary_digest
 
 METHODS = {
     "recursive_model": ("Recursive learned model", "#138d90"),
@@ -219,9 +220,10 @@ def drift_animation(example, destination):
             np.linalg.norm(np.asarray(actual[index]["position"]) - predicted[index]["position"])
             * 1000
         )
+        angle_error = abs(actual[index]["angle"] - predicted[index]["angle"]) * 180 / np.pi
         scene.set_title(
             f"Action {index} | actual t = {times[index]:.3f} s | position error = {error:.1f} mm\n"
-            f"Actual attachments: {actual[index]['connected']}",
+            f"Angle error = {angle_error:.1f} deg | actual attachments: {actual[index]['connected']}",
             fontsize=11,
         )
         scene.grid(alpha=0.15)
@@ -247,7 +249,11 @@ def drift_animation(example, destination):
         load.axvline(times[3], color="#138d90", linestyle=":", label="Scheduled blade intervention")
         load.set(
             xlim=(0, times[-1]),
-            ylim=(0, max(o["force"] for o in actual + predicted) * 1.2),
+            ylim=(
+                0,
+                max(episode["scenario"]["force_limit"], max(o["force"] for o in actual + predicted))
+                * 1.2,
+            ),
             xlabel="Actual recorded simulation time (s)",
             ylabel="Load estimate (N)",
         )
@@ -287,6 +293,12 @@ def render_prediction_results(run, output):
         {
             "source": str(run.resolve()),
             "source_manifest": json.loads((run / "manifest.json").read_text()),
+            "render_commit": subprocess.check_output(
+                ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True
+            ).strip(),
+            "render_dirty": bool(
+                subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT)
+            ),
             "gif_frames": frames,
             "cutting_decision_counts": counts,
             "physical_trials": 0,
