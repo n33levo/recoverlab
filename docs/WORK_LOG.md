@@ -213,3 +213,22 @@
   gallery passes desktop/narrow checks, including every frame, visible animation,
   labels, links, errors, and offline rendering. The original six-GIF gallery also
   passes its regression check. All work stays local on `nsarkar/recoverlab`.
+
+## Damage-branch world-model study
+
+- Reviewed primary work on topological manipulation, probabilistic dynamics,
+  conformal control, and geometric memory. These ideas are not themselves new;
+  wrote a narrower testable hypothesis and explicit novelty limits.
+- Added command-relative residual dynamics and a separate irreversible
+  attachment-mode model. Continuous predictions remain conditioned on binary
+  attachment states; probability-averaged states are evaluation summaries only.
+- Kept absorbing terminal outcomes separate when merging same-mask futures.
+  Added an adaptive physics verifier and a matched always-three verification
+  ablation. The all-eleven physics baseline has an explicitly larger budget.
+- Frozen seeds, material distributions, cut timing, model settings, calibration,
+  baselines, metrics, and failure criteria in `DAMAGE_MODEL_PROTOCOL.md` before
+  running held-out comparisons. Existing studies and the Rust worker are intact.
+- Initial full Python suite: 108 tests passed, including actual worker branches,
+  residual target round trips, no reconnection/fractional-state feedback, hidden
+  cut inputs, terminal absorption, verification triggers, immutable outputs,
+  request-size batching, and exclusion of unobserved external-cut fitting labels.

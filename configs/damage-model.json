@@ -1,0 +1,15 @@
+{
+  "seeds": [211, 257],
+  "counts": {"train": 16, "calibration": 8, "test": 12},
+  "lengths": {"train": [0.65, 0.75, 0.85], "calibration": [0.7, 0.8], "test": [0.6, 0.9]},
+  "force_limits": [10, 24],
+  "cut_steps": [2, 5, 7],
+  "horizons": [1, 2, 4, 8],
+  "trees": 64,
+  "min_samples_leaf": 3,
+  "max_depth": 16,
+  "calibration_quantile": 0.9,
+  "verification_budget": 3,
+  "verification_change_probability": 0.2,
+  "verification_force_ratio": 0.8
+}
