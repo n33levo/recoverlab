@@ -50,11 +50,15 @@ def test_workbook_reconstructs_clocks_preserves_units_and_rejects_ambiguity(tmp_
     workbook = Workbook()
     sheet = workbook.active
     sheet.title = "Food Cutting Raw Data"
-    sheet.append(["ID", "BladeID", "Sample", "Trial", "TimeElapsedMS", "PosZ", "Force"])
-    sheet.append([2, "knife", "Bread", 1, 200, 98, -10])
-    sheet.append([1, "knife", "Bread", 1, 100, 100, -5])
-    sheet.append([3, "knife", "Potato", 1, 100, 100, 5])
-    sheet.append([4, "knife", "Potato", 1, 100, 99, 6])
+    sheet.append(
+        ["ID", "BladeID", "Sample", "Trial", "TimeElapsedMS", "PosZ", "Force", "PosX", "Pitch"]
+    )
+    sheet.append([2, "knife", "Bread", 1, 200, 98, -10, 310, 160])
+    sheet.append([1, "knife", "Bread", 1, 100, 100, -5, 309, 159])
+    sheet.append([3, "knife", "Potato", 1, 100, 100, 5, 309, 159])
+    sheet.append([4, "knife", "Potato", 1, 100, 99, 6, 310, 160])
+    sheet.append([5, "knife", "Tomato", 1, 100, 100, 5, 319.9, 166.2])
+    sheet.append([6, "knife", "Tomato", 1, 200, 98, 6, 319.9, 166.2])
     path = tmp_path / "source.xlsx"
     workbook.save(path)
     records, inventory = read_knife_workbook(path)
@@ -66,6 +70,8 @@ def test_workbook_reconstructs_clocks_preserves_units_and_rejects_ambiguity(tmp_
     assert bread["source_rows"].tolist() == [1, 2]
     assert inventory[0]["reordered"]
     assert inventory[1]["rejection"] == "ambiguous_duplicate_timestamp"
+    assert inventory[2]["rejection"] == "recipe_motion_mismatch"
+    assert inventory[2]["logged_motion_family"] == "push"
 
 
 def test_acquisition_refuses_wrong_cached_blob_before_writing_receipts(tmp_path):

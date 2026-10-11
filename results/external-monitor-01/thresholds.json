@@ -1,0 +1,674 @@
+{
+  "knife/knife-0-Bread": {
+    "travel_memory": {
+      "threshold": 608.9851842999908,
+      "scale": 183.46396059095954,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 613.8682223091749,
+      "scale": 183.24618582777182,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 1534.0,
+      "scale": 268.00562589282356,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6921187498463377,
+      "scale": 0.05057415748249632,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 1.9911874017264466,
+      "scale": 0.24594249291420564,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -7.184821099286001,
+      "scale": 3.1800650130676127,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-0-Potato": {
+    "travel_memory": {
+      "threshold": 1143.22687663674,
+      "scale": 291.0089989891841,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 1070.7810428591858,
+      "scale": 282.72452730038356,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 2423.0,
+      "scale": 458.6037158192957,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6582313318334766,
+      "scale": 0.032567912958611014,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 2.2181629625592865,
+      "scale": 0.3096854963937657,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -5.0431557989353895,
+      "scale": 3.043442365024304,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-0-Tomato": {
+    "travel_memory": {
+      "threshold": 2932.403329486816,
+      "scale": 874.6385645978771,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 2932.9389907387326,
+      "scale": 872.128942991296,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 3642.0,
+      "scale": 818.6678846187399,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.7164704699146084,
+      "scale": 0.05092645184219415,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 2.48152911986537,
+      "scale": 0.30296927147431224,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -2.6722646730222284,
+      "scale": 3.477239942553102,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-0-Carrot": {
+    "travel_memory": {
+      "threshold": 2553.7950369993987,
+      "scale": 550.1352797355667,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 2540.8062362464116,
+      "scale": 551.6131940093028,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 3179.0,
+      "scale": 522.0591068264283,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6580683776448809,
+      "scale": 0.04391308002686859,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 2.504732453773412,
+      "scale": 0.5024936556877012,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -5.903110119848142,
+      "scale": 3.6931569204055306,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-0-Cheese": {
+    "travel_memory": {
+      "threshold": 797.2333686111883,
+      "scale": 188.4486127253233,
+      "supported_recordings": 32
+    },
+    "time_memory": {
+      "threshold": 797.9694944929445,
+      "scale": 189.02851331565637,
+      "supported_recordings": 32
+    },
+    "high_force": {
+      "threshold": 1742.0,
+      "scale": 187.46481961624158,
+      "supported_recordings": 32
+    },
+    "isolation_forest": {
+      "threshold": 0.7079832079599793,
+      "scale": 0.03056980733618306,
+      "supported_recordings": 32
+    },
+    "lof": {
+      "threshold": 4.28434951188587,
+      "scale": 0.9073734199845919,
+      "supported_recordings": 32
+    },
+    "one_class_svm": {
+      "threshold": -0.2891427198361338,
+      "scale": 3.983747276466815,
+      "supported_recordings": 32
+    }
+  },
+  "knife/knife-1-Bread": {
+    "travel_memory": {
+      "threshold": 470.79421485426644,
+      "scale": 134.33822566813654,
+      "supported_recordings": 34
+    },
+    "time_memory": {
+      "threshold": 483.5183640771551,
+      "scale": 138.73695620567474,
+      "supported_recordings": 34
+    },
+    "high_force": {
+      "threshold": 1167.0,
+      "scale": 178.1820829131826,
+      "supported_recordings": 34
+    },
+    "isolation_forest": {
+      "threshold": 0.6095836941181633,
+      "scale": 0.02434632932922806,
+      "supported_recordings": 34
+    },
+    "lof": {
+      "threshold": 1.6993663473348886,
+      "scale": 0.16453576386581398,
+      "supported_recordings": 34
+    },
+    "one_class_svm": {
+      "threshold": -12.330790964609486,
+      "scale": 1.8994411650469152,
+      "supported_recordings": 34
+    }
+  },
+  "knife/knife-1-Potato": {
+    "travel_memory": {
+      "threshold": 932.6331626788842,
+      "scale": 227.40833544002763,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 933.1413591166854,
+      "scale": 227.82020586675745,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 2105.0,
+      "scale": 413.1592132703857,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6781866538342153,
+      "scale": 0.029311133894727705,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 2.459126727555309,
+      "scale": 0.3777412902769895,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -6.524194583293321,
+      "scale": 2.949678872900461,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-1-Tomato": {
+    "travel_memory": {
+      "threshold": 2271.101395857305,
+      "scale": 503.6255141573244,
+      "supported_recordings": 36
+    },
+    "time_memory": {
+      "threshold": 2271.021707824797,
+      "scale": 503.02748732932633,
+      "supported_recordings": 36
+    },
+    "high_force": {
+      "threshold": 3080.0,
+      "scale": 636.8998912314378,
+      "supported_recordings": 36
+    },
+    "isolation_forest": {
+      "threshold": 0.6410840279648146,
+      "scale": 0.030972397435816545,
+      "supported_recordings": 36
+    },
+    "lof": {
+      "threshold": 3.005353809967883,
+      "scale": 0.5532203772881682,
+      "supported_recordings": 36
+    },
+    "one_class_svm": {
+      "threshold": -9.391680592837522,
+      "scale": 2.282474221702362,
+      "supported_recordings": 36
+    }
+  },
+  "knife/knife-1-Carrot": {
+    "travel_memory": {
+      "threshold": 1625.1289898023722,
+      "scale": 342.5775398380247,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 1628.5934688966302,
+      "scale": 342.89088423960897,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 2682.0,
+      "scale": 554.5812216696229,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6388489924307803,
+      "scale": 0.030309835086641274,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 2.0620857623259576,
+      "scale": 0.24382797659755204,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -0.4647183471675955,
+      "scale": 3.399637949103084,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-1-Cheese": {
+    "travel_memory": {
+      "threshold": 303.12909520547345,
+      "scale": 61.92197552308813,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 306.80204824613924,
+      "scale": 63.63576288769773,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 1308.0,
+      "scale": 83.80943398263585,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6569447100000343,
+      "scale": 0.03218413007720069,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 2.225750825470834,
+      "scale": 0.24403947209160154,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -7.118591754162859,
+      "scale": 2.2477839545472356,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-2-Bread": {
+    "travel_memory": {
+      "threshold": 434.4408272602677,
+      "scale": 123.56458907468149,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 428.92376641674724,
+      "scale": 123.03631651928903,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 1236.0,
+      "scale": 230.1409435053898,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6798151229036024,
+      "scale": 0.03993436966251782,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 7.5575047639276836,
+      "scale": 2.1071724183144864,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -0.0004462140703402895,
+      "scale": 5.517463895541349,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-2-Potato": {
+    "travel_memory": {
+      "threshold": 1061.6491323383107,
+      "scale": 274.8579409553573,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 1063.173177065648,
+      "scale": 270.141400219244,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 2321.0,
+      "scale": 480.0770465375791,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6852318430189704,
+      "scale": 0.033398624826463934,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 2.614088110534036,
+      "scale": 0.5613710375837031,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -2.473723412492811,
+      "scale": 4.76002179613823,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-2-Tomato": {
+    "travel_memory": {
+      "threshold": 2801.705296176356,
+      "scale": 530.5389726524868,
+      "supported_recordings": 36
+    },
+    "time_memory": {
+      "threshold": 2801.0644700879666,
+      "scale": 520.9308054440282,
+      "supported_recordings": 36
+    },
+    "high_force": {
+      "threshold": 3524.0,
+      "scale": 838.1948798673268,
+      "supported_recordings": 36
+    },
+    "isolation_forest": {
+      "threshold": 0.6922568256999926,
+      "scale": 0.04814529090791103,
+      "supported_recordings": 36
+    },
+    "lof": {
+      "threshold": 2.634610449026218,
+      "scale": 0.366389061710297,
+      "supported_recordings": 36
+    },
+    "one_class_svm": {
+      "threshold": -0.6330498479972562,
+      "scale": 3.7809797747239657,
+      "supported_recordings": 36
+    }
+  },
+  "knife/knife-2-Carrot": {
+    "travel_memory": {
+      "threshold": 1862.0015046849212,
+      "scale": 427.57706794583726,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 1852.5333585167423,
+      "scale": 405.2646729924792,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 2787.0,
+      "scale": 619.0013510914667,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6683527169345539,
+      "scale": 0.03189298871886414,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 55.55985834382469,
+      "scale": 18.970670050780587,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -0.0,
+      "scale": 4.382566978582769,
+      "supported_recordings": 35
+    }
+  },
+  "knife/knife-2-Cheese": {
+    "travel_memory": {
+      "threshold": 457.4111385863781,
+      "scale": 126.84845248454944,
+      "supported_recordings": 35
+    },
+    "time_memory": {
+      "threshold": 456.3611725848961,
+      "scale": 127.04042777397312,
+      "supported_recordings": 35
+    },
+    "high_force": {
+      "threshold": 1276.0,
+      "scale": 158.7549671406748,
+      "supported_recordings": 35
+    },
+    "isolation_forest": {
+      "threshold": 0.6708012810878133,
+      "scale": 0.032914640481202836,
+      "supported_recordings": 35
+    },
+    "lof": {
+      "threshold": 3.734702315458346,
+      "scale": 0.7421100164271025,
+      "supported_recordings": 35
+    },
+    "one_class_svm": {
+      "threshold": -2.6624353225019384,
+      "scale": 4.125919421096239,
+      "supported_recordings": 35
+    }
+  },
+  "disect/cylinder-v45": {
+    "travel_memory": {
+      "threshold": 8.715867926935768,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "time_memory": {
+      "threshold": 11.073135932239644,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "high_force": {
+      "threshold": 60.6857631835472,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "isolation_forest": {
+      "threshold": 0.5322319143756308,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "lof": {
+      "threshold": 1.4881862081066248,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "one_class_svm": {
+      "threshold": -7.038341441273003,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    }
+  },
+  "disect/cylinder-v50": {
+    "travel_memory": {
+      "threshold": 5.712951163979504,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "time_memory": {
+      "threshold": 14.668821418733593,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "high_force": {
+      "threshold": 68.66268479951218,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "isolation_forest": {
+      "threshold": 0.5905528408801377,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "lof": {
+      "threshold": 2.915331664588335,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "one_class_svm": {
+      "threshold": -6.504841902613015,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    }
+  },
+  "disect/cylinder-v55": {
+    "travel_memory": {
+      "threshold": 4.978975745301871,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "time_memory": {
+      "threshold": 9.384174472139344,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "high_force": {
+      "threshold": 63.834467660369945,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "isolation_forest": {
+      "threshold": 0.5545828837512043,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "lof": {
+      "threshold": 1.6092176300836454,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "one_class_svm": {
+      "threshold": -7.07565864163955,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    }
+  },
+  "disect/sphere-v45": {
+    "travel_memory": {
+      "threshold": 4.877431696415404,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "time_memory": {
+      "threshold": 12.087800672147818,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "high_force": {
+      "threshold": 77.73676405858343,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "isolation_forest": {
+      "threshold": 0.5571596136103202,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "lof": {
+      "threshold": 1.5080839492794134,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "one_class_svm": {
+      "threshold": -6.259074075188713,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    }
+  },
+  "disect/sphere-v50": {
+    "travel_memory": {
+      "threshold": 6.881434511014184,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "time_memory": {
+      "threshold": 17.61522176883599,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "high_force": {
+      "threshold": 81.11979569588146,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "isolation_forest": {
+      "threshold": 0.583884738471747,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "lof": {
+      "threshold": 2.8683099939053958,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "one_class_svm": {
+      "threshold": -6.008193414294233,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    }
+  },
+  "disect/sphere-v55": {
+    "travel_memory": {
+      "threshold": 7.522190447302233,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "time_memory": {
+      "threshold": 13.100634678288014,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "high_force": {
+      "threshold": 80.04115372200609,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "isolation_forest": {
+      "threshold": 0.5821747415856281,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "lof": {
+      "threshold": 2.0126971768202027,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    },
+    "one_class_svm": {
+      "threshold": -5.938825932463824,
+      "scale": 1e-12,
+      "supported_recordings": 1
+    }
+  }
+}

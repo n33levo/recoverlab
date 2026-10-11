@@ -87,15 +87,24 @@ def read_knife_workbook(path):
     try:
         rows = workbook["Food Cutting Raw Data"].values
         names = next(rows)
-        required = ("ID", "BladeID", "Sample", "Trial", "TimeElapsedMS", "PosZ", "Force")
+        required = (
+            "ID",
+            "BladeID",
+            "Sample",
+            "Trial",
+            "TimeElapsedMS",
+            "PosZ",
+            "Force",
+            "PosX",
+        )
         if not all(n in names for n in required):
             raise ValueError("Missing raw cutting columns")
         indices = [names.index(n) for n in required]
         for row in rows:
-            row_id, blade, food, trial, clock, z, force = (row[i] for i in indices)
+            row_id, blade, food, trial, clock, z, force, x = (row[i] for i in indices)
             if food not in FOOD_MOTIONS or not isinstance(blade, str) or type(trial) is not int:
                 raise ValueError("Unexpected cutting labels")
-            values = np.array([clock, z, force], dtype=float)
+            values = np.array([clock, z, force, x], dtype=float)
             if not np.isfinite(values).all() or clock < 0:
                 raise ValueError("Invalid physical cutting signal")
             grouped[blade, food, trial].append((row_id, *values))
@@ -107,11 +116,15 @@ def read_knife_workbook(path):
         original = np.array(rows)
         order = np.argsort(original[:, 1], kind="stable")
         values = original[order]
+        # Offline cohort metadata, not a future-dependent detector feature.
+        motion = "push" if np.ptp(values[:, 4]) < 1.0 else "slice"
         rejection = (
             "ambiguous_duplicate_timestamp"
             if np.any(np.diff(values[:, 1]) <= 0)
             else "too_short"
             if len(values) < 2
+            else "recipe_motion_mismatch"
+            if motion != FOOD_MOTIONS[food]
             else None
         )
         inventory.append(
@@ -120,6 +133,7 @@ def read_knife_workbook(path):
                 "knife": blade,
                 "recipe": food,
                 "trial": trial,
+                "logged_motion_family": motion,
                 "raw_rows": len(rows),
                 "reordered": bool(np.any(order != np.arange(len(rows)))),
                 "rejection": rejection,
@@ -131,7 +145,7 @@ def read_knife_workbook(path):
             "id": name,
             "group": blade,
             "recipe": food,
-            "family": FOOD_MOTIONS[food],
+            "family": motion,
             "time": (values[:, 1] - values[0, 1]) / 1000,
             "travel": values[0, 2] - values[:, 2],
             "force": values[:, 3],

@@ -52,11 +52,13 @@ one of two nominal controls. Causal diagnostics, whole-recording calibration,
 explicit abstention, all outcomes, and a labeled recorded-data replay are included.
 This is inspection evidence, not robot-control or physical-safety validation.
 
-The [external comparison protocol](docs/EXTERNAL_MONITOR_PROTOCOL.md) adds
+The [independent-data comparison](docs/EXTERNAL_MONITOR_RESULTS.md) adds
 523 independently collected physical cutting traces, whole-knife holdouts,
 Isolation Forest, novelty LOF and One-Class SVM comparisons, and matched-false-alarm
 diagnostics. This tests force-response inspection, not world-model or robot-policy
-superiority. The workbook reader needs `openpyxl==3.1.5` (the `benchmark` extra).
+superiority. LOF leads the physical comparison (AUROC 0.840 versus travel memory's
+0.721); the latter's small simulation advantage does not establish external
+dominance. The workbook reader needs `openpyxl==3.1.5` (the `benchmark` extra).
 
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:

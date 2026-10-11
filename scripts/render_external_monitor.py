@@ -242,6 +242,9 @@ def main():
     if args.output.exists():
         raise FileExistsError("Use a fresh capture directory")
     run_manifest = json.loads((args.run / "manifest.json").read_text())
+    inventory = run_manifest["datasets"]["knife"]["inventory"]
+    source_cuts = len(inventory)
+    matched_cuts = sum(r["rejection"] is None for r in inventory)
     for name, digest in json.loads((args.run / "checksums.json").read_text()).items():
         assert binary_digest(args.run / name) == digest
     with gzip.open(args.run / "cases.json.gz", "rt") as stream:
@@ -293,8 +296,10 @@ figure{{margin:24px 0;padding-top:16px;border-top:1px solid #ddd}}
 img{{display:block;width:100%;height:auto}}
 figcaption{{font-size:14px;overflow-wrap:anywhere}}a{{color:#167678}}
 </style></head><body><main><h1>External cutting-recipe evaluation</h1>
-<p>523 published physical cut recordings across 21 knives, plus a separate 14-record simulation
-comparison. Knife-level splits keep complete tools out of training and calibration.</p>
+<p>{source_cuts} published physical cuts across 21 knives; {matched_cuts} compatible traces
+enter the matched-motion comparison. The source inventory retains exclusions.
+A separate comparison uses 14 simulation recordings. Knife-level splits keep complete
+tools out of training and calibration.</p>
 <figure><a href="external-replay.gif"><img src="external-replay.gif"
 alt="Offline replay of nominal and mismatched physical cutting recipe signals"></a>
 <figcaption>First supported nominal and mismatch Bread-recipe cuts in fold 0, irrespective

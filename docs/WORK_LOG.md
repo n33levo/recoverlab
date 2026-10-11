@@ -396,3 +396,34 @@
   paired cluster bootstrap, immutable outputs and a synthetic complete run.
   Raw recordings stay in ignored local cache; no remote writes or new physical
   trials. Real-data comparisons and independently recomputed evidence follow.
+- Frozen `external-monitor-01` at source `2580191`: 523 physical cuts from 21
+  completely held-out knife groups, 1,362 correlated recipe queries, plus eighteen
+  separate DiSECt queries from ten test recordings. Six methods, 8,280 cases.
+  Physical travel-memory AUROC 0.721 is below LOF's 0.840. At retrospective test
+  FPR <= 5%, their sensitivities are 32.4% and 43.6%. Preserve the negative result:
+  no test-driven retuning, selective recipe reporting or controller promotion.
+- Physical prospective travel-memory detection is 297/839, with 48/523 false
+  alarms. It detects no Carrot- or Tomato-recipe mismatches at the frozen alarm
+  thresholds. Paired whole-knife AUROC difference versus LOF has a wholly
+  negative 95% interval. Nominal calibration does not attain the target 5% test
+  false-alarm rate. These are substantive limitations, not deployment evidence.
+- Independent audit refits all methods and regenerates thresholds, cases and
+  122,072 supported query windows. Separate rank-based ROC and 1,000 whole-knife
+  resamples match. Twenty-one prefix/future-poisoning checks pass; zero mismatches.
+  Source verification: 170 Python tests pass in 50.21 seconds, Ruff and formatting
+  pass. No Rust changes or new physical/control trials.
+- Clean-source capture: three labeled PNG/PDF figures and twenty real-trace GIF
+  frames in `.scratch/external-monitor-01/`. Every frame is nonblank; desktop and
+  narrow browser checks confirm four loaded/labeled images, animation, local
+  links, no overflow/errors/network access. Manual plot/GIF inspection and all
+  generated media hashes pass. Compact receipts/results remain local in Git;
+  raw physical data stays in ignored storage, with original source attribution.
+- Final source review found two metadata assumptions needing correction: no
+  `MIY-KAI-01` Cheese series, and a `MAT-8-01/Tomato/4` trace whose horizontal
+  motion matches push cutting, not its recipe's slicing motion. Absolute first
+  poses vary across tools, so derive this offline metadata from horizontal range.
+  Fix the overly strict archive-test completeness assertion; add motion-family
+  validation and a synthetic incompatible-motion regression. Preserve all run
+  01 results and its failed final-test log. Before corrected run 02, freeze a
+  protocol amendment excluding only the incompatible trace from all matched
+  splits, without changing model parameters/calibration or fabricating data.

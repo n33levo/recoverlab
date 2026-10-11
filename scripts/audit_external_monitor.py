@@ -241,6 +241,10 @@ def audit(run, knife_directory, disect_directory):
         "own_physical_trials": 0,
         "counterfactual_interventions": False,
         "physical_source_recordings": len(sources["knife"]["records"]),
+        "physical_import_inventory": len(sources["knife"]["inventory"]),
+        "excluded_physical_recordings": [
+            r["recording"] for r in sources["knife"]["inventory"] if r["rejection"]
+        ],
         "simulation_source_recordings": len(sources["disect"]["records"]),
     }
 

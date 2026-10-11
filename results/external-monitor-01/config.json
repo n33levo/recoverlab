@@ -1,0 +1,12 @@
+{
+  "seed": 1729,
+  "decision_period_s": 0.005,
+  "window_mm": 2.0,
+  "max_travel_mm": 50.0,
+  "calibration_quantile": 0.95,
+  "matched_fpr": 0.05,
+  "bootstrap_repetitions": 1000,
+  "isolation_trees": 200,
+  "lof_neighbors": 20,
+  "svm_nu": 0.05
+}

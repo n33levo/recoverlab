@@ -102,3 +102,28 @@ scikit-learn score equivalence, independent reconstruction of metrics and bootst
 and regeneration of detector scores from the original records. Capture labeled
 figures and logged-trace replay GIF in `.scratch/`; verify desktop/mobile rendering.
 No physical safety, learned world-model superiority, novel algorithm or SOTA claim.
+
+## Source-Quality Correction Before Run 02
+
+Final pose checks identify `MAT-8-01/Tomato/4` as a push-cut trace in a nominally
+slicing recipe. Assign offline motion-family metadata from the recorded `PosX`
+range: push if below 1 mm, slice otherwise. Push records vary by at most 0.125 mm;
+other slicing records vary by more than 10 mm. First-pose absolute coordinates
+alone are unreliable because tool poses vary. The full-record pose check is
+offline cohort curation, not an online motion classifier or detector input.
+No force value, detector outcome or test-derived alarm threshold enters the flag.
+The other 522 cuts match their assigned
+motion family. Exclude that single incompatible trace from matched-motion fitting,
+calibration and evaluation; retain it and its exclusion reason in the source
+inventory. It cannot be treated as a matched-motion nominal control.
+
+Also, `MIY-KAI-01` has no Cheese recordings. The assigned seven-knife partitions
+remain disjoint, but a Cheese training/calibration split can contain only six
+observed knives. Do not fabricate missing cuts or require seven nominal knives
+where the source lacks them.
+
+Keep run 01, its source, metrics and audit unchanged, marked as preceding these
+quality corrections. Run 02 uses the same seed, parameters, algorithm families,
+calibration rule and bootstrap. It is a correction on already examined data,
+not a new blind replication or additional independent evidence. Freeze this
+amendment before rerunning. No performance-motivated exclusion or tuning.
