@@ -205,7 +205,7 @@ def predicted_cost(observation):
     return cost({**observation, "outcome": outcome})
 
 
-def planning_decision(sim, observation, previous, planner, models, config):
+def planning_decision(sim, observation, previous, planner, models, config, *, evaluator=None):
     started = time.perf_counter()
     details = {"rollouts": 0, "planning_physics_steps": 0, "trigger": []}
     if planner not in PLANNERS:
@@ -249,7 +249,7 @@ def planning_decision(sim, observation, previous, planner, models, config):
             sequences = [row[0] for row in ranking[: config["verification_budget"]]]
             details["ranked_sequences"] = [list(row[0]) for row in ranking]
         if verify:
-            candidates = evaluate_sequences(sim, sequences)
+            candidates = (evaluate_sequences if evaluator is None else evaluator)(sim, sequences)
             details["rollouts"] = len(candidates)
             details["planning_physics_steps"] = sum(
                 t["physics_steps"] for c in candidates for t in c["transitions"]

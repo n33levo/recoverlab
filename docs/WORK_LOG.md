@@ -288,3 +288,18 @@
 - Pre-evaluation verification: 141 Python tests, six Rust tests, strict Clippy,
   both formatters, Ruff, and whitespace checks pass. These are implementation
   checks, not performance results. No benchmark win is assumed before measurement.
+- Completed the frozen 48-task comparison: exact shared search retained every
+  action/state path and all 5,016 candidate predictions while reducing solver
+  ticks 28.7% and mean decision latency 28.5%. Both full planners completed 47/48;
+  original progressive completed 48/48. Kept the full planner's stop as a failure.
+- Anchored forecasts modestly improved long-horizon pose/angle/load error versus
+  old damage branches, but simpler baselines still predict position better and
+  torn-cell error worsened. Anchored progressive introduced an unchecked force
+  violation; both model-only controllers still had four violations.
+- Independent audit reproduced all 6,480 forecast rows, replayed 288 episodes /
+  2,666 actions, compared all full-search candidates, and verified 1,733 executed
+  first steps with zero mismatches. Archived all positive and negative evidence.
+- Added an exact first-action guard when learned risk triggers are quiet, with
+  shared-prefix batching for ordinary verification. Unsafe choices trigger ranked
+  widening or refusal. Frozen a separate 24-task protocol (1103/1217) before
+  evaluating the guard; no model refit or threshold adjustment is involved.

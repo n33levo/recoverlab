@@ -2,15 +2,20 @@
 
 import argparse
 import gzip
+import hashlib
 import json
+import subprocess
 from pathlib import Path
 
+import joblib
+from datasets import Dataset
+
 from recoverlab.anchored_study import PLANNERS, PREDICTORS, summarize_results
-from recoverlab.damage_study import definitions
+from recoverlab.damage_study import definitions, drift
 from recoverlab.experiment import write_json
 from recoverlab.learning import cost
 from recoverlab.prediction_evaluation import phase
-from recoverlab.simulator import Simulator, binary_digest, worker_for_run
+from recoverlab.simulator import ROOT, Simulator, binary_digest, worker_for_run
 from recoverlab.world_model import state_errors
 
 
@@ -29,11 +34,32 @@ def comparable(candidate):
     }
 
 
-def audit(run):
-    manifest = json.loads((run / "manifest.json").read_text())
+def verify_source(manifest):
     assert not manifest["git_dirty"]
+    source = hashlib.sha256()
+    names = subprocess.check_output(
+        ["git", "ls-tree", "-r", "--name-only", manifest["git_commit"]], cwd=ROOT, text=True
+    ).splitlines()
+    for name in sorted(names):
+        if (name.startswith(("src/", "scripts/")) and name.endswith(".py")) or (
+            name.startswith("sim/") and name.endswith(".rs")
+        ):
+            source.update(name.encode())
+            source.update(
+                subprocess.check_output(
+                    ["git", "show", f"{manifest['git_commit']}:{name}"], cwd=ROOT
+                )
+            )
+    assert source.hexdigest() == manifest["source_sha256"]
+
+
+def audit(run, parent):
+    manifest = json.loads((run / "manifest.json").read_text())
+    verify_source(manifest)
     for name, digest in json.loads((run / "checksums.json").read_text()).items():
         assert binary_digest(run / name) == digest, name
+    for name, digest in manifest["parent_checksums"].items():
+        assert binary_digest(parent / name) == digest, name
     config = manifest["config"]
     settings = manifest["parent_manifest"]["config"]
     scenarios = json.loads((run / "scenarios.json").read_text())
@@ -62,6 +88,43 @@ def audit(run):
         assert row["errors"] == state_errors(row["prediction"], truth)
         assert row["common_start"] == (len(history) - row["start"] >= max(config["horizons"]))
         assert row["phase"] == phase(teacher["scenario"], history[row["start"]]["before"], truth)
+    expected_windows = {
+        (e["seed"], e["scenario_id"], start, h, method)
+        for e in episodes
+        if e["planner"] == "physics_eleven"
+        for start in range(len(e["history"]))
+        for h in config["horizons"]
+        if start + h <= len(e["history"])
+        for method in PREDICTORS
+    }
+    assert window_keys == expected_windows
+    for model_seed in sorted({m for _, m in config["seed_pairs"]}):
+        model = joblib.load(run / f"seed-{model_seed}/anchored_branches.joblib")
+        cal = Dataset.load_from_disk(str(parent / f"seed-{model_seed}/transitions-calibration"))
+        assert (
+            model.calibrate(cal, settings["calibration_quantile"])
+            == summary["calibration"][str(model_seed)]
+        )
+        models = {
+            name: joblib.load(parent / f"seed-{model_seed}/{name}.joblib")
+            for name in ("delta_model", "residual_model", "damage_branches")
+        }
+        for seed, fitted_seed in config["seed_pairs"]:
+            if fitted_seed != model_seed:
+                continue
+            teachers = [
+                e for e in episodes if e["seed"] == seed and e["planner"] == "physics_eleven"
+            ]
+            reproduced = drift(
+                models,
+                teachers,
+                config["horizons"],
+                branch_models={
+                    "damage_branches": models["damage_branches"],
+                    "anchored_branches": model,
+                },
+            )
+            assert reproduced == [r for r in windows if r["seed"] == seed]
     actions, first_steps, compared, shared_decisions = 0, 0, 0, 0
     with Simulator(worker_for_run(manifest)) as sim:
         for episode in episodes:
@@ -142,6 +205,7 @@ def audit(run):
         "replayed_episodes": len(episodes),
         "replayed_actions": actions,
         "checked_prediction_rows": len(windows),
+        "reproduced_prediction_rows": len(windows),
         "shared_decisions": shared_decisions,
         "compared_candidates": compared,
         "verified_first_steps": first_steps,
@@ -153,11 +217,12 @@ def audit(run):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
+    parser.add_argument("--parent", type=Path, default=Path("runs/damage-02"))
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError("Audit outputs are immutable")
-    result = audit(args.run)
+    result = audit(args.run, args.parent)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     write_json(args.output, result)
     print(json.dumps(result, indent=2))

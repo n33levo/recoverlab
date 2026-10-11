@@ -31,6 +31,8 @@ def main():
         "checksums.json",
     ):
         shutil.copy2(args.run / name, args.output / name)
+    if (args.run / "windows.json.gz").is_file():
+        shutil.copy2(args.run / "windows.json.gz", args.output / "windows.json.gz")
     shutil.copy2(args.audit, args.output / "audit.json")
     shutil.copy2(args.run.with_suffix(".log"), args.output / "run.log")
     for seed in manifest["config"].get("seeds", []):
@@ -39,14 +41,19 @@ def main():
         for source in sorted((args.run / f"seed-{seed}").glob("*.json.gz")):
             if not source.name.startswith("episode-"):
                 shutil.copy2(source, destination / source.name)
-    write_json(
-        args.output / "local-model-checksums.json",
-        {
-            name: digest
-            for name, digest in manifest.get("parent_checksums", original).items()
-            if name.endswith(".joblib")
-        },
-    )
+    model_hashes = {}
+    for name, digest in {**manifest.get("parent_checksums", {}), **original}.items():
+        if isinstance(digest, dict):
+            model_hashes.update(
+                {
+                    f"{name}/{path}": checksum
+                    for path, checksum in digest.items()
+                    if path.endswith(".joblib")
+                }
+            )
+        elif name.endswith(".joblib"):
+            model_hashes[name] = digest
+    write_json(args.output / "local-model-checksums.json", model_hashes)
     files = sorted(p for p in args.output.rglob("*") if p.is_file())
     write_json(
         args.output / "archive-checksums.json",

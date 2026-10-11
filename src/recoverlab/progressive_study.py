@@ -26,19 +26,24 @@ PLANNERS = (
 )
 
 
-def progressive_decision(sim, observation, previous, planner, models, config):
+def progressive_decision(sim, observation, previous, planner, models, config, *, evaluator=None):
     if planner != "progressive_verification":
         raise ValueError(f"Unknown progressive planner: {planner}")
     started = time.perf_counter()
-    action, details = planning_decision(
-        sim, observation, previous, "adaptive_verification", models, config
+    args = (sim, observation, previous, "adaptive_verification", models, config)
+    action, details = (
+        planning_decision(*args)
+        if evaluator is None
+        else planning_decision(*args, evaluator=evaluator)
     )
     details["widening_batches"] = 0
     if action == "stop" and details["rollouts"]:
         budget = config["verification_budget"]
         remaining = details["ranked_sequences"][budget:]
         for offset in range(0, len(remaining), budget):
-            candidates = evaluate_sequences(sim, remaining[offset : offset + budget])
+            candidates = (evaluate_sequences if evaluator is None else evaluator)(
+                sim, remaining[offset : offset + budget]
+            )
             details["widening_batches"] += 1
             details["rollouts"] += len(candidates)
             details["planning_physics_steps"] += sum(

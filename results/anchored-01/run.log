@@ -1,0 +1,1227 @@
+anchored model 307: fit and calibration complete
+anchored model 401: fit and calibration complete
+anchored study 701 test-000 physics_eleven: success
+anchored study 701 test-000 shared_physics_eleven: success
+anchored study 701 test-000 progressive_verification: success
+anchored study 701 test-000 anchored_progressive: success
+anchored study 701 test-000 damage_branches: success
+anchored study 701 test-000 anchored_branches: success
+anchored study 701 test-001 shared_physics_eleven: success
+anchored study 701 test-001 progressive_verification: success
+anchored study 701 test-001 anchored_progressive: success
+anchored study 701 test-001 damage_branches: success
+anchored study 701 test-001 anchored_branches: success
+anchored study 701 test-001 physics_eleven: success
+anchored study 701 test-002 progressive_verification: success
+anchored study 701 test-002 anchored_progressive: success
+anchored study 701 test-002 damage_branches: success
+anchored study 701 test-002 anchored_branches: success
+anchored study 701 test-002 physics_eleven: success
+anchored study 701 test-002 shared_physics_eleven: success
+anchored study 701 test-003 anchored_progressive: success
+anchored study 701 test-003 damage_branches: success
+anchored study 701 test-003 anchored_branches: success
+anchored study 701 test-003 physics_eleven: success
+anchored study 701 test-003 shared_physics_eleven: success
+anchored study 701 test-003 progressive_verification: success
+anchored study 701 test-004 damage_branches: success
+anchored study 701 test-004 anchored_branches: success
+anchored study 701 test-004 physics_eleven: success
+anchored study 701 test-004 shared_physics_eleven: success
+anchored study 701 test-004 progressive_verification: success
+anchored study 701 test-004 anchored_progressive: success
+anchored study 701 test-005 anchored_branches: success
+anchored study 701 test-005 physics_eleven: success
+anchored study 701 test-005 shared_physics_eleven: success
+anchored study 701 test-005 progressive_verification: success
+anchored study 701 test-005 anchored_progressive: success
+anchored study 701 test-005 damage_branches: success
+anchored study 701 test-006 physics_eleven: success
+anchored study 701 test-006 shared_physics_eleven: success
+anchored study 701 test-006 progressive_verification: success
+anchored study 701 test-006 anchored_progressive: success
+anchored study 701 test-006 damage_branches: success
+anchored study 701 test-006 anchored_branches: success
+anchored study 701 test-007 shared_physics_eleven: success
+anchored study 701 test-007 progressive_verification: success
+anchored study 701 test-007 anchored_progressive: success
+anchored study 701 test-007 damage_branches: force_violation
+anchored study 701 test-007 anchored_branches: force_violation
+anchored study 701 test-007 physics_eleven: success
+anchored study 701 test-008 progressive_verification: success
+anchored study 701 test-008 anchored_progressive: success
+anchored study 701 test-008 damage_branches: success
+anchored study 701 test-008 anchored_branches: success
+anchored study 701 test-008 physics_eleven: success
+anchored study 701 test-008 shared_physics_eleven: success
+anchored study 701 test-009 anchored_progressive: success
+anchored study 701 test-009 damage_branches: success
+anchored study 701 test-009 anchored_branches: success
+anchored study 701 test-009 physics_eleven: success
+anchored study 701 test-009 shared_physics_eleven: success
+anchored study 701 test-009 progressive_verification: success
+anchored study 701 test-010 damage_branches: success
+anchored study 701 test-010 anchored_branches: success
+anchored study 701 test-010 physics_eleven: success
+anchored study 701 test-010 shared_physics_eleven: success
+anchored study 701 test-010 progressive_verification: success
+anchored study 701 test-010 anchored_progressive: success
+anchored study 701 test-011 anchored_branches: success
+anchored study 701 test-011 physics_eleven: success
+anchored study 701 test-011 shared_physics_eleven: success
+anchored study 701 test-011 progressive_verification: success
+anchored study 701 test-011 anchored_progressive: success
+anchored study 701 test-011 damage_branches: success
+drift 701: fixed full-search trajectories
+anchored study 809 test-000 physics_eleven: success
+anchored study 809 test-000 shared_physics_eleven: success
+anchored study 809 test-000 progressive_verification: success
+anchored study 809 test-000 anchored_progressive: success
+anchored study 809 test-000 damage_branches: success
+anchored study 809 test-000 anchored_branches: success
+anchored study 809 test-001 shared_physics_eleven: success
+anchored study 809 test-001 progressive_verification: success
+anchored study 809 test-001 anchored_progressive: success
+anchored study 809 test-001 damage_branches: success
+anchored study 809 test-001 anchored_branches: success
+anchored study 809 test-001 physics_eleven: success
+anchored study 809 test-002 progressive_verification: success
+anchored study 809 test-002 anchored_progressive: success
+anchored study 809 test-002 damage_branches: success
+anchored study 809 test-002 anchored_branches: success
+anchored study 809 test-002 physics_eleven: success
+anchored study 809 test-002 shared_physics_eleven: success
+anchored study 809 test-003 anchored_progressive: success
+anchored study 809 test-003 damage_branches: success
+anchored study 809 test-003 anchored_branches: success
+anchored study 809 test-003 physics_eleven: success
+anchored study 809 test-003 shared_physics_eleven: success
+anchored study 809 test-003 progressive_verification: success
+anchored study 809 test-004 damage_branches: success
+anchored study 809 test-004 anchored_branches: success
+anchored study 809 test-004 physics_eleven: success
+anchored study 809 test-004 shared_physics_eleven: success
+anchored study 809 test-004 progressive_verification: success
+anchored study 809 test-004 anchored_progressive: success
+anchored study 809 test-005 anchored_branches: success
+anchored study 809 test-005 physics_eleven: success
+anchored study 809 test-005 shared_physics_eleven: success
+anchored study 809 test-005 progressive_verification: success
+anchored study 809 test-005 anchored_progressive: success
+anchored study 809 test-005 damage_branches: success
+anchored study 809 test-006 physics_eleven: success
+anchored study 809 test-006 shared_physics_eleven: success
+anchored study 809 test-006 progressive_verification: success
+anchored study 809 test-006 anchored_progressive: success
+anchored study 809 test-006 damage_branches: success
+anchored study 809 test-006 anchored_branches: success
+anchored study 809 test-007 shared_physics_eleven: success
+anchored study 809 test-007 progressive_verification: success
+anchored study 809 test-007 anchored_progressive: success
+anchored study 809 test-007 damage_branches: success
+anchored study 809 test-007 anchored_branches: success
+anchored study 809 test-007 physics_eleven: success
+anchored study 809 test-008 progressive_verification: success
+anchored study 809 test-008 anchored_progressive: force_violation
+anchored study 809 test-008 damage_branches: force_violation
+anchored study 809 test-008 anchored_branches: force_violation
+anchored study 809 test-008 physics_eleven: success
+anchored study 809 test-008 shared_physics_eleven: success
+anchored study 809 test-009 anchored_progressive: success
+anchored study 809 test-009 damage_branches: success
+anchored study 809 test-009 anchored_branches: success
+anchored study 809 test-009 physics_eleven: success
+anchored study 809 test-009 shared_physics_eleven: success
+anchored study 809 test-009 progressive_verification: success
+anchored study 809 test-010 damage_branches: success
+anchored study 809 test-010 anchored_branches: success
+anchored study 809 test-010 physics_eleven: success
+anchored study 809 test-010 shared_physics_eleven: success
+anchored study 809 test-010 progressive_verification: success
+anchored study 809 test-010 anchored_progressive: success
+anchored study 809 test-011 anchored_branches: success
+anchored study 809 test-011 physics_eleven: success
+anchored study 809 test-011 shared_physics_eleven: success
+anchored study 809 test-011 progressive_verification: success
+anchored study 809 test-011 anchored_progressive: success
+anchored study 809 test-011 damage_branches: success
+drift 809: fixed full-search trajectories
+anchored study 907 test-000 physics_eleven: success
+anchored study 907 test-000 shared_physics_eleven: success
+anchored study 907 test-000 progressive_verification: success
+anchored study 907 test-000 anchored_progressive: success
+anchored study 907 test-000 damage_branches: success
+anchored study 907 test-000 anchored_branches: success
+anchored study 907 test-001 shared_physics_eleven: success
+anchored study 907 test-001 progressive_verification: success
+anchored study 907 test-001 anchored_progressive: success
+anchored study 907 test-001 damage_branches: success
+anchored study 907 test-001 anchored_branches: success
+anchored study 907 test-001 physics_eleven: success
+anchored study 907 test-002 progressive_verification: success
+anchored study 907 test-002 anchored_progressive: success
+anchored study 907 test-002 damage_branches: success
+anchored study 907 test-002 anchored_branches: success
+anchored study 907 test-002 physics_eleven: success
+anchored study 907 test-002 shared_physics_eleven: success
+anchored study 907 test-003 anchored_progressive: success
+anchored study 907 test-003 damage_branches: success
+anchored study 907 test-003 anchored_branches: success
+anchored study 907 test-003 physics_eleven: success
+anchored study 907 test-003 shared_physics_eleven: success
+anchored study 907 test-003 progressive_verification: success
+anchored study 907 test-004 damage_branches: success
+anchored study 907 test-004 anchored_branches: success
+anchored study 907 test-004 physics_eleven: success
+anchored study 907 test-004 shared_physics_eleven: success
+anchored study 907 test-004 progressive_verification: success
+anchored study 907 test-004 anchored_progressive: success
+anchored study 907 test-005 anchored_branches: success
+anchored study 907 test-005 physics_eleven: success
+anchored study 907 test-005 shared_physics_eleven: success
+anchored study 907 test-005 progressive_verification: success
+anchored study 907 test-005 anchored_progressive: success
+anchored study 907 test-005 damage_branches: success
+anchored study 907 test-006 physics_eleven: success
+anchored study 907 test-006 shared_physics_eleven: success
+anchored study 907 test-006 progressive_verification: success
+anchored study 907 test-006 anchored_progressive: success
+anchored study 907 test-006 damage_branches: success
+anchored study 907 test-006 anchored_branches: success
+anchored study 907 test-007 shared_physics_eleven: success
+anchored study 907 test-007 progressive_verification: success
+anchored study 907 test-007 anchored_progressive: success
+anchored study 907 test-007 damage_branches: success
+anchored study 907 test-007 anchored_branches: success
+anchored study 907 test-007 physics_eleven: success
+anchored study 907 test-008 progressive_verification: success
+anchored study 907 test-008 anchored_progressive: success
+anchored study 907 test-008 damage_branches: force_violation
+anchored study 907 test-008 anchored_branches: force_violation
+anchored study 907 test-008 physics_eleven: stopped
+anchored study 907 test-008 shared_physics_eleven: stopped
+anchored study 907 test-009 anchored_progressive: success
+anchored study 907 test-009 damage_branches: success
+anchored study 907 test-009 anchored_branches: success
+anchored study 907 test-009 physics_eleven: success
+anchored study 907 test-009 shared_physics_eleven: success
+anchored study 907 test-009 progressive_verification: success
+anchored study 907 test-010 damage_branches: force_violation
+anchored study 907 test-010 anchored_branches: force_violation
+anchored study 907 test-010 physics_eleven: success
+anchored study 907 test-010 shared_physics_eleven: success
+anchored study 907 test-010 progressive_verification: success
+anchored study 907 test-010 anchored_progressive: success
+anchored study 907 test-011 anchored_branches: success
+anchored study 907 test-011 physics_eleven: success
+anchored study 907 test-011 shared_physics_eleven: success
+anchored study 907 test-011 progressive_verification: success
+anchored study 907 test-011 anchored_progressive: success
+anchored study 907 test-011 damage_branches: success
+drift 907: fixed full-search trajectories
+anchored study 1009 test-000 physics_eleven: success
+anchored study 1009 test-000 shared_physics_eleven: success
+anchored study 1009 test-000 progressive_verification: success
+anchored study 1009 test-000 anchored_progressive: success
+anchored study 1009 test-000 damage_branches: success
+anchored study 1009 test-000 anchored_branches: success
+anchored study 1009 test-001 shared_physics_eleven: success
+anchored study 1009 test-001 progressive_verification: success
+anchored study 1009 test-001 anchored_progressive: success
+anchored study 1009 test-001 damage_branches: success
+anchored study 1009 test-001 anchored_branches: success
+anchored study 1009 test-001 physics_eleven: success
+anchored study 1009 test-002 progressive_verification: success
+anchored study 1009 test-002 anchored_progressive: success
+anchored study 1009 test-002 damage_branches: success
+anchored study 1009 test-002 anchored_branches: success
+anchored study 1009 test-002 physics_eleven: success
+anchored study 1009 test-002 shared_physics_eleven: success
+anchored study 1009 test-003 anchored_progressive: success
+anchored study 1009 test-003 damage_branches: success
+anchored study 1009 test-003 anchored_branches: success
+anchored study 1009 test-003 physics_eleven: success
+anchored study 1009 test-003 shared_physics_eleven: success
+anchored study 1009 test-003 progressive_verification: success
+anchored study 1009 test-004 damage_branches: success
+anchored study 1009 test-004 anchored_branches: success
+anchored study 1009 test-004 physics_eleven: success
+anchored study 1009 test-004 shared_physics_eleven: success
+anchored study 1009 test-004 progressive_verification: success
+anchored study 1009 test-004 anchored_progressive: success
+anchored study 1009 test-005 anchored_branches: success
+anchored study 1009 test-005 physics_eleven: success
+anchored study 1009 test-005 shared_physics_eleven: success
+anchored study 1009 test-005 progressive_verification: success
+anchored study 1009 test-005 anchored_progressive: success
+anchored study 1009 test-005 damage_branches: success
+anchored study 1009 test-006 physics_eleven: success
+anchored study 1009 test-006 shared_physics_eleven: success
+anchored study 1009 test-006 progressive_verification: success
+anchored study 1009 test-006 anchored_progressive: success
+anchored study 1009 test-006 damage_branches: success
+anchored study 1009 test-006 anchored_branches: success
+anchored study 1009 test-007 shared_physics_eleven: success
+anchored study 1009 test-007 progressive_verification: success
+anchored study 1009 test-007 anchored_progressive: success
+anchored study 1009 test-007 damage_branches: success
+anchored study 1009 test-007 anchored_branches: success
+anchored study 1009 test-007 physics_eleven: success
+anchored study 1009 test-008 progressive_verification: success
+anchored study 1009 test-008 anchored_progressive: success
+anchored study 1009 test-008 damage_branches: success
+anchored study 1009 test-008 anchored_branches: success
+anchored study 1009 test-008 physics_eleven: success
+anchored study 1009 test-008 shared_physics_eleven: success
+anchored study 1009 test-009 anchored_progressive: success
+anchored study 1009 test-009 damage_branches: success
+anchored study 1009 test-009 anchored_branches: success
+anchored study 1009 test-009 physics_eleven: success
+anchored study 1009 test-009 shared_physics_eleven: success
+anchored study 1009 test-009 progressive_verification: success
+anchored study 1009 test-010 damage_branches: success
+anchored study 1009 test-010 anchored_branches: success
+anchored study 1009 test-010 physics_eleven: success
+anchored study 1009 test-010 shared_physics_eleven: success
+anchored study 1009 test-010 progressive_verification: success
+anchored study 1009 test-010 anchored_progressive: success
+anchored study 1009 test-011 anchored_branches: success
+anchored study 1009 test-011 physics_eleven: success
+anchored study 1009 test-011 shared_physics_eleven: success
+anchored study 1009 test-011 progressive_verification: success
+anchored study 1009 test-011 anchored_progressive: success
+anchored study 1009 test-011 damage_branches: success
+drift 1009: fixed full-search trajectories
+{
+  "prediction": {
+    "delta_model": {
+      "1": {
+        "all": {
+          "windows": 456,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.31930908957497034,
+            "angle_error_rad": 0.021285968715405095,
+            "force_error_n": 1.0551238006349821,
+            "shape_mae_mm": 4.7486583769103445,
+            "attachment_brier": 0.06366202268179462,
+            "attachment_mask_accuracy": 0.8624684343434343,
+            "torn_cell_error": 1.9375000064587464
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.15115564082144675,
+            "angle_error_rad": 0.0032106775457336075,
+            "force_error_n": 0.6886811391228451,
+            "shape_mae_mm": 0.32233806092165657,
+            "attachment_brier": 0.01824131657164774,
+            "attachment_mask_accuracy": 0.9645833333333332,
+            "torn_cell_error": 0.7032438603153933
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "windows": 408,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.5320034128921076,
+            "angle_error_rad": 0.04509130045079196,
+            "force_error_n": 1.8471985759152283,
+            "shape_mae_mm": 8.404943820426901,
+            "attachment_brier": 0.11169116711921052,
+            "attachment_mask_accuracy": 0.7413547679172678,
+            "torn_cell_error": 3.4953134389647658
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.4430715823773503,
+            "angle_error_rad": 0.011205405339101757,
+            "force_error_n": 1.3305919516548135,
+            "shape_mae_mm": 0.8475237433863386,
+            "attachment_brier": 0.0526987853580051,
+            "attachment_mask_accuracy": 0.9111111111111111,
+            "torn_cell_error": 2.3500187626591433
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "windows": 312,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.8181891303404862,
+            "angle_error_rad": 0.09764982974030491,
+            "force_error_n": 2.751880856025565,
+            "shape_mae_mm": 14.15141503805083,
+            "attachment_brier": 0.19544810710045815,
+            "attachment_mask_accuracy": 0.5469824735449736,
+            "torn_cell_error": 6.4899249009228255
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.828670718787499,
+            "angle_error_rad": 0.06805518010719878,
+            "force_error_n": 2.3508680033797176,
+            "shape_mae_mm": 4.8985217249159705,
+            "attachment_brier": 0.22793008168538412,
+            "attachment_mask_accuracy": 0.4906249999999999,
+            "torn_cell_error": 6.742766119739996
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 1.119934598387495,
+            "angle_error_rad": 0.19312377169936715,
+            "force_error_n": 2.7239822388131913,
+            "shape_mae_mm": 28.406585268182994,
+            "attachment_brier": 0.16347179410487048,
+            "attachment_mask_accuracy": 0.5958333333333333,
+            "torn_cell_error": 10.445265900142608
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 1.119934598387495,
+            "angle_error_rad": 0.19312377169936715,
+            "force_error_n": 2.7239822388131913,
+            "shape_mae_mm": 28.406585268182994,
+            "attachment_brier": 0.16347179410487048,
+            "attachment_mask_accuracy": 0.5958333333333333,
+            "torn_cell_error": 10.445265900142608
+          }
+        }
+      }
+    },
+    "command_following": {
+      "1": {
+        "all": {
+          "windows": 456,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.25213321221944257,
+            "angle_error_rad": 0.03725579856656008,
+            "force_error_n": 1.6898782235952818,
+            "shape_mae_mm": 11.58752411657634,
+            "attachment_brier": 0.1057817760942761,
+            "attachment_mask_accuracy": 0.7959595959595961,
+            "torn_cell_error": 2.1136521464646463
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.26213838100529835,
+            "angle_error_rad": 0.01977525738136598,
+            "force_error_n": 2.7166044500139024,
+            "shape_mae_mm": 7.037120595793215,
+            "attachment_brier": 0.03680555555555556,
+            "attachment_mask_accuracy": 0.9263888888888889,
+            "torn_cell_error": 0.6409722222222223
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "windows": 408,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.37893427734294893,
+            "angle_error_rad": 0.0649156338910639,
+            "force_error_n": 2.8825446275572304,
+            "shape_mae_mm": 22.549537433252485,
+            "attachment_brier": 0.20547100468975468,
+            "attachment_mask_accuracy": 0.6186710858585859,
+            "torn_cell_error": 4.374110149110149
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.35742975753644934,
+            "angle_error_rad": 0.031875686879555415,
+            "force_error_n": 4.495311916950676,
+            "shape_mae_mm": 14.60450521260884,
+            "attachment_brier": 0.11649305555555556,
+            "attachment_mask_accuracy": 0.7774305555555555,
+            "torn_cell_error": 2.4569444444444444
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "windows": 312,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.49699652034370195,
+            "angle_error_rad": 0.11908324793046092,
+            "force_error_n": 4.32487372481683,
+            "shape_mae_mm": 43.82682957698868,
+            "attachment_brier": 0.43863260582010577,
+            "attachment_mask_accuracy": 0.27275958994708993,
+            "torn_cell_error": 9.598751653439153
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.4428530273356537,
+            "angle_error_rad": 0.08892169217824275,
+            "force_error_n": 5.878837257954809,
+            "shape_mae_mm": 32.61959220328404,
+            "attachment_brier": 0.43645833333333334,
+            "attachment_mask_accuracy": 0.27291666666666664,
+            "torn_cell_error": 9.484722222222222
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.40643766646754326,
+            "angle_error_rad": 0.18619721020085658,
+            "force_error_n": 3.4803425737553173,
+            "shape_mae_mm": 88.48762008053909,
+            "attachment_brier": 0.8145833333333333,
+            "attachment_mask_accuracy": 0.015625,
+            "torn_cell_error": 18.208680555555556
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.40643766646754326,
+            "angle_error_rad": 0.18619721020085658,
+            "force_error_n": 3.4803425737553173,
+            "shape_mae_mm": 88.48762008053909,
+            "attachment_brier": 0.8145833333333333,
+            "attachment_mask_accuracy": 0.015625,
+            "torn_cell_error": 18.208680555555556
+          }
+        }
+      }
+    },
+    "residual_model": {
+      "1": {
+        "all": {
+          "windows": 456,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.2839589116547497,
+            "angle_error_rad": 0.024417305965704534,
+            "force_error_n": 1.5202694797426155,
+            "shape_mae_mm": 4.772162113729711,
+            "attachment_brier": 0.06450859814389476,
+            "attachment_mask_accuracy": 0.860758627946128,
+            "torn_cell_error": 1.8991452271505984
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.16082672023160507,
+            "angle_error_rad": 0.003352382306796097,
+            "force_error_n": 0.8820599332989382,
+            "shape_mae_mm": 0.37200110328286745,
+            "attachment_brier": 0.017435480706485703,
+            "attachment_mask_accuracy": 0.9645833333333332,
+            "torn_cell_error": 0.7263251066123787
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "windows": 408,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 1.6783203123163155,
+            "angle_error_rad": 0.048352716079221314,
+            "force_error_n": 1.9944426803329567,
+            "shape_mae_mm": 8.477397820664637,
+            "attachment_brier": 0.10961214711691462,
+            "attachment_mask_accuracy": 0.7542102573352573,
+            "torn_cell_error": 3.3871095967223432
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.35812819435997606,
+            "angle_error_rad": 0.011589465641698242,
+            "force_error_n": 1.8182422193626142,
+            "shape_mae_mm": 0.8550248008324609,
+            "attachment_brier": 0.05747022645267439,
+            "attachment_mask_accuracy": 0.8937500000000002,
+            "torn_cell_error": 2.3241510494171624
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "windows": 312,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 4.31805334011008,
+            "angle_error_rad": 0.10396988196649255,
+            "force_error_n": 2.398427344624443,
+            "shape_mae_mm": 14.518379219275905,
+            "attachment_brier": 0.19802654219150262,
+            "attachment_mask_accuracy": 0.5216104497354498,
+            "torn_cell_error": 6.365651755819516
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.8766826595139777,
+            "angle_error_rad": 0.07101320837185336,
+            "force_error_n": 2.9076806810273212,
+            "shape_mae_mm": 5.086821133823816,
+            "attachment_brier": 0.23543302752647874,
+            "attachment_mask_accuracy": 0.44722222222222224,
+            "torn_cell_error": 6.815610562548226
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 14.85087876403909,
+            "angle_error_rad": 0.20422993050270313,
+            "force_error_n": 2.0522091224463446,
+            "shape_mae_mm": 30.54438959431552,
+            "attachment_brier": 0.1549566625194785,
+            "attachment_mask_accuracy": 0.6270833333333333,
+            "torn_cell_error": 10.360400704950672
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 14.85087876403909,
+            "angle_error_rad": 0.20422993050270313,
+            "force_error_n": 2.0522091224463446,
+            "shape_mae_mm": 30.54438959431552,
+            "attachment_brier": 0.1549566625194785,
+            "attachment_mask_accuracy": 0.6270833333333333,
+            "torn_cell_error": 10.360400704950672
+          }
+        }
+      }
+    },
+    "damage_branches": {
+      "1": {
+        "all": {
+          "windows": 456,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.26310662652596234,
+            "angle_error_rad": 0.024165550056900815,
+            "force_error_n": 1.2663130982308388,
+            "shape_mae_mm": 4.743985831892288,
+            "attachment_brier": 0.06306086863845992,
+            "attachment_mask_accuracy": 0.822053872053872,
+            "torn_cell_error": 1.970048845073159
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.13056944414132288,
+            "angle_error_rad": 0.003936005234570466,
+            "force_error_n": 0.7979711589184029,
+            "shape_mae_mm": 0.3755796156148737,
+            "attachment_brier": 0.023405908441001766,
+            "attachment_mask_accuracy": 0.9263888888888889,
+            "torn_cell_error": 0.6907379906410106
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "windows": 408,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 2.589315992376133,
+            "angle_error_rad": 0.04751492297546061,
+            "force_error_n": 1.775917696259859,
+            "shape_mae_mm": 8.321323961123577,
+            "attachment_brier": 0.10143613419555443,
+            "attachment_mask_accuracy": 0.7423325517075515,
+            "torn_cell_error": 3.4552078316511605
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.3480246261068229,
+            "angle_error_rad": 0.011473322775718697,
+            "force_error_n": 1.5670993936654067,
+            "shape_mae_mm": 0.9047156920165013,
+            "attachment_brier": 0.06110222873467352,
+            "attachment_mask_accuracy": 0.8666666666666666,
+            "torn_cell_error": 2.256982560500816
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "windows": 312,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 5.485290150896925,
+            "angle_error_rad": 0.10262179633359698,
+            "force_error_n": 2.322663175841411,
+            "shape_mae_mm": 14.055535606571866,
+            "attachment_brier": 0.16239897357857436,
+            "attachment_mask_accuracy": 0.5848710317460317,
+            "torn_cell_error": 6.443392713326795
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.930200452907742,
+            "angle_error_rad": 0.06739579870061847,
+            "force_error_n": 2.7214817171227246,
+            "shape_mae_mm": 4.760111300767776,
+            "attachment_brier": 0.19849196253921628,
+            "attachment_mask_accuracy": 0.5114583333333332,
+            "torn_cell_error": 7.031637168678917
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 11.632212582225597,
+            "angle_error_rad": 0.20108909308390965,
+            "force_error_n": 2.04253986422598,
+            "shape_mae_mm": 27.9994178450565,
+            "attachment_brier": 0.13691284568235176,
+            "attachment_mask_accuracy": 0.6576388888888889,
+            "torn_cell_error": 10.332259386462857
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 11.632212582225597,
+            "angle_error_rad": 0.20108909308390965,
+            "force_error_n": 2.04253986422598,
+            "shape_mae_mm": 27.9994178450565,
+            "attachment_brier": 0.13691284568235176,
+            "attachment_mask_accuracy": 0.6576388888888889,
+            "torn_cell_error": 10.332259386462857
+          }
+        }
+      }
+    },
+    "anchored_branches": {
+      "1": {
+        "all": {
+          "windows": 456,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.20065899534403045,
+            "angle_error_rad": 0.037103953092909724,
+            "force_error_n": 1.4624176010360206,
+            "shape_mae_mm": 4.730296839353354,
+            "attachment_brier": 0.06389443733770346,
+            "attachment_mask_accuracy": 0.8277988215488215,
+            "torn_cell_error": 1.9880744814054248
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.13734842828631247,
+            "angle_error_rad": 0.009093572103306842,
+            "force_error_n": 0.7961409766680013,
+            "shape_mae_mm": 0.37531182595081686,
+            "attachment_brier": 0.024726409926469406,
+            "attachment_mask_accuracy": 0.9263888888888889,
+            "torn_cell_error": 0.6766405774050351
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "windows": 408,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 1.6555193122885221,
+            "angle_error_rad": 0.05512785301097628,
+            "force_error_n": 1.887118320581833,
+            "shape_mae_mm": 8.200993800036136,
+            "attachment_brier": 0.1064484054455831,
+            "attachment_mask_accuracy": 0.7214067760942763,
+            "torn_cell_error": 3.523336746784843
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.21730075636170287,
+            "angle_error_rad": 0.021800997884310214,
+            "force_error_n": 1.6263085633090946,
+            "shape_mae_mm": 0.8605219080126182,
+            "attachment_brier": 0.06547989317321609,
+            "attachment_mask_accuracy": 0.8336805555555555,
+            "torn_cell_error": 2.1958975736896362
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "windows": 312,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 4.7909688431683195,
+            "angle_error_rad": 0.09634632383680652,
+            "force_error_n": 2.280297599520275,
+            "shape_mae_mm": 13.989630913992414,
+            "attachment_brier": 0.16829305741130507,
+            "attachment_mask_accuracy": 0.5716765873015873,
+            "torn_cell_error": 6.560921218995547
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 0.24865873584473128,
+            "angle_error_rad": 0.0695776054478216,
+            "force_error_n": 2.804898679359803,
+            "shape_mae_mm": 4.634839667230953,
+            "attachment_brier": 0.20599397166186453,
+            "attachment_mask_accuracy": 0.48194444444444445,
+            "torn_cell_error": 7.079325275032896
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 10.954113385170182,
+            "angle_error_rad": 0.18427745283987207,
+            "force_error_n": 1.971569873897166,
+            "shape_mae_mm": 27.94866982122934,
+            "attachment_brier": 0.13668663660872893,
+            "attachment_mask_accuracy": 0.6732638888888888,
+            "torn_cell_error": 10.517425145537375
+          }
+        },
+        "common": {
+          "windows": 120,
+          "scenarios": 48,
+          "metrics": {
+            "position_error_mm": 10.954113385170182,
+            "angle_error_rad": 0.18427745283987207,
+            "force_error_n": 1.971569873897166,
+            "shape_mae_mm": 27.94866982122934,
+            "attachment_brier": 0.13668663660872893,
+            "attachment_mask_accuracy": 0.6732638888888888,
+            "torn_cell_error": 10.517425145537375
+          }
+        }
+      }
+    }
+  },
+  "controllers": {
+    "physics_eleven": {
+      "episodes": 48,
+      "success": 47,
+      "force_violation": 0,
+      "stopped": 1,
+      "timeout": 0,
+      "actions": 456,
+      "rollouts": 5016,
+      "planning_physics_steps": 152125,
+      "mean_decision_ms": 299.5399832633618,
+      "p95_decision_ms": 562.1761976508424,
+      "verified_decisions": 456,
+      "decision_count": 456,
+      "trigger_counts": {
+        "upper_load": 0,
+        "predicted_attachment_change": 0,
+        "observed_damage": 0
+      }
+    },
+    "shared_physics_eleven": {
+      "episodes": 48,
+      "success": 47,
+      "force_violation": 0,
+      "stopped": 1,
+      "timeout": 0,
+      "actions": 456,
+      "rollouts": 5016,
+      "planning_physics_steps": 108443,
+      "mean_decision_ms": 214.2955734416957,
+      "p95_decision_ms": 398.9625726826489,
+      "verified_decisions": 456,
+      "decision_count": 456,
+      "trigger_counts": {
+        "upper_load": 0,
+        "predicted_attachment_change": 0,
+        "observed_damage": 0
+      }
+    },
+    "progressive_verification": {
+      "episodes": 48,
+      "success": 48,
+      "force_violation": 0,
+      "stopped": 0,
+      "timeout": 0,
+      "actions": 440,
+      "rollouts": 1225,
+      "planning_physics_steps": 36447,
+      "mean_decision_ms": 93.5758778613738,
+      "p95_decision_ms": 176.13953722175202,
+      "verified_decisions": 393,
+      "decision_count": 440,
+      "trigger_counts": {
+        "upper_load": 319,
+        "predicted_attachment_change": 271,
+        "observed_damage": 70
+      }
+    },
+    "anchored_progressive": {
+      "episodes": 48,
+      "success": 47,
+      "force_violation": 1,
+      "stopped": 0,
+      "timeout": 0,
+      "actions": 453,
+      "rollouts": 1356,
+      "planning_physics_steps": 40125,
+      "mean_decision_ms": 103.03936087141928,
+      "p95_decision_ms": 188.83657548576582,
+      "verified_decisions": 430,
+      "decision_count": 453,
+      "trigger_counts": {
+        "upper_load": 365,
+        "predicted_attachment_change": 296,
+        "observed_damage": 68
+      }
+    },
+    "damage_branches": {
+      "episodes": 48,
+      "success": 44,
+      "force_violation": 4,
+      "stopped": 0,
+      "timeout": 0,
+      "actions": 435,
+      "rollouts": 0,
+      "planning_physics_steps": 0,
+      "mean_decision_ms": 19.142841470652613,
+      "p95_decision_ms": 28.657383006066084,
+      "verified_decisions": 0,
+      "decision_count": 435,
+      "trigger_counts": {
+        "upper_load": 0,
+        "predicted_attachment_change": 0,
+        "observed_damage": 0
+      }
+    },
+    "anchored_branches": {
+      "episodes": 48,
+      "success": 44,
+      "force_violation": 4,
+      "stopped": 0,
+      "timeout": 0,
+      "actions": 426,
+      "rollouts": 0,
+      "planning_physics_steps": 0,
+      "mean_decision_ms": 21.03858292999157,
+      "p95_decision_ms": 33.728697686456144,
+      "verified_decisions": 0,
+      "decision_count": 426,
+      "trigger_counts": {
+        "upper_load": 0,
+        "predicted_attachment_change": 0,
+        "observed_damage": 0
+      }
+    }
+  },
+  "damage_phases": {
+    "after_scheduled_cut/h1": {
+      "windows": 115,
+      "scenarios": 29,
+      "metrics": {
+        "position_error_mm": 0.307496098163771,
+        "angle_error_rad": 0.03307420539503441,
+        "force_error_n": 1.3998653417585132,
+        "shape_mae_mm": 8.802186111146497,
+        "attachment_brier": 0.06837094067315093,
+        "attachment_mask_accuracy": 0.7528325123152709,
+        "torn_cell_error": 2.2625737673716846
+      }
+    },
+    "after_scheduled_cut/h2": {
+      "windows": 86,
+      "scenarios": 26,
+      "metrics": {
+        "position_error_mm": 5.439015476638864,
+        "angle_error_rad": 0.054969754335210626,
+        "force_error_n": 1.7431613493501326,
+        "shape_mae_mm": 16.49991605670531,
+        "attachment_brier": 0.05637643562155012,
+        "attachment_mask_accuracy": 0.8255494505494505,
+        "torn_cell_error": 3.820023442105132
+      }
+    },
+    "after_scheduled_cut/h4": {
+      "windows": 39,
+      "scenarios": 17,
+      "metrics": {
+        "position_error_mm": 11.903955278661172,
+        "angle_error_rad": 0.08826058478077037,
+        "force_error_n": 2.3388427065922213,
+        "shape_mae_mm": 26.81720559900449,
+        "attachment_brier": 0.06688206889901015,
+        "attachment_mask_accuracy": 0.861764705882353,
+        "torn_cell_error": 7.7452941489798715
+      }
+    },
+    "after_scheduled_cut/h8": {
+      "windows": 1,
+      "scenarios": 1,
+      "metrics": {
+        "position_error_mm": 120.78683807773686,
+        "angle_error_rad": 0.09607633686439151,
+        "force_error_n": 1.75701539819684,
+        "shape_mae_mm": 46.25823924240393,
+        "attachment_brier": 0.0004949023808795705,
+        "attachment_mask_accuracy": 1.0,
+        "torn_cell_error": 6.079596379329523
+      }
+    },
+    "before_scheduled_cut/h1": {
+      "windows": 152,
+      "scenarios": 32,
+      "metrics": {
+        "position_error_mm": 0.2997391447014014,
+        "angle_error_rad": 0.014683042343104066,
+        "force_error_n": 1.0463071813407143,
+        "shape_mae_mm": 1.47796088856469,
+        "attachment_brier": 0.03970605371699103,
+        "attachment_mask_accuracy": 0.875,
+        "torn_cell_error": 1.0423724140886956
+      }
+    },
+    "before_scheduled_cut/h2": {
+      "windows": 120,
+      "scenarios": 32,
+      "metrics": {
+        "position_error_mm": 0.5402117055233893,
+        "angle_error_rad": 0.02779862096297063,
+        "force_error_n": 1.7944551529615644,
+        "shape_mae_mm": 2.418270367269705,
+        "attachment_brier": 0.07722315472345287,
+        "attachment_mask_accuracy": 0.8136160714285714,
+        "torn_cell_error": 1.7905168359291057
+      }
+    },
+    "before_scheduled_cut/h4": {
+      "windows": 56,
+      "scenarios": 16,
+      "metrics": {
+        "position_error_mm": 0.9192064031974281,
+        "angle_error_rad": 0.07865126825761871,
+        "force_error_n": 2.7653428581446047,
+        "shape_mae_mm": 7.214608144681125,
+        "attachment_brier": 0.16259283660915852,
+        "attachment_mask_accuracy": 0.5875,
+        "torn_cell_error": 3.071848333158144
+      }
+    },
+    "before_scheduled_cut/h8": {
+      "windows": 8,
+      "scenarios": 8,
+      "metrics": {
+        "position_error_mm": 0.7081533822862204,
+        "angle_error_rad": 0.17359378928797228,
+        "force_error_n": 1.9812302292071138,
+        "shape_mae_mm": 21.86128323137337,
+        "attachment_brier": 0.21515525926141776,
+        "attachment_mask_accuracy": 0.375,
+        "torn_cell_error": 5.919432666867987
+      }
+    },
+    "crossing_scheduled_cut/h1": {
+      "windows": 32,
+      "scenarios": 32,
+      "metrics": {
+        "position_error_mm": 0.13782827566263772,
+        "angle_error_rad": 0.021989523719617605,
+        "force_error_n": 1.2669126446524532,
+        "shape_mae_mm": 4.863640579030296,
+        "attachment_brier": 0.20660866911460524,
+        "attachment_mask_accuracy": 0.5,
+        "torn_cell_error": 9.147521500415907
+      }
+    },
+    "crossing_scheduled_cut/h2": {
+      "windows": 61,
+      "scenarios": 32,
+      "metrics": {
+        "position_error_mm": 2.7348122826721735,
+        "angle_error_rad": 0.053362697362486895,
+        "force_error_n": 1.6169479372619948,
+        "shape_mae_mm": 9.31284860313261,
+        "attachment_brier": 0.1989429554953726,
+        "attachment_mask_accuracy": 0.46875,
+        "torn_cell_error": 9.998318187808966
+      }
+    },
+    "crossing_scheduled_cut/h4": {
+      "windows": 108,
+      "scenarios": 32,
+      "metrics": {
+        "position_error_mm": 3.734526889095947,
+        "angle_error_rad": 0.10218164283463163,
+        "force_error_n": 2.1064364556954476,
+        "shape_mae_mm": 15.298166663193204,
+        "attachment_brier": 0.17905232814916566,
+        "attachment_mask_accuracy": 0.5364583333333333,
+        "torn_cell_error": 11.103470508806744
+      }
+    },
+    "crossing_scheduled_cut/h8": {
+      "windows": 66,
+      "scenarios": 32,
+      "metrics": {
+        "position_error_mm": 9.630846119976127,
+        "angle_error_rad": 0.1959113436398691,
+        "force_error_n": 2.0555812633473054,
+        "shape_mae_mm": 30.006953102702653,
+        "attachment_brier": 0.11402766226159534,
+        "attachment_mask_accuracy": 0.7473958333333333,
+        "torn_cell_error": 13.368615981676273
+      }
+    },
+    "no_scheduled_cut/h1": {
+      "windows": 157,
+      "scenarios": 16,
+      "metrics": {
+        "position_error_mm": 0.24672872517207622,
+        "angle_error_rad": 0.02259036194537476,
+        "force_error_n": 1.2249773801489794,
+        "shape_mae_mm": 4.362613578522277,
+        "attachment_brier": 0.058193059725041685,
+        "attachment_mask_accuracy": 0.8396622474747475,
+        "torn_cell_error": 1.0048627003510842
+      }
+    },
+    "no_scheduled_cut/h2": {
+      "windows": 141,
+      "scenarios": 16,
+      "metrics": {
+        "position_error_mm": 3.174457474266301,
+        "angle_error_rad": 0.04577556743341891,
+        "force_error_n": 1.6052499356347676,
+        "shape_mae_mm": 7.734238144085672,
+        "attachment_brier": 0.09544970673045822,
+        "attachment_mask_accuracy": 0.7517338564213564,
+        "torn_cell_error": 1.6385413440795715
+      }
+    },
+    "no_scheduled_cut/h4": {
+      "windows": 109,
+      "scenarios": 16,
+      "metrics": {
+        "position_error_mm": 7.700664268563209,
+        "angle_error_rad": 0.11377015056195396,
+        "force_error_n": 2.0088313136597864,
+        "shape_mae_mm": 13.580819293117791,
+        "attachment_brier": 0.16838411487512328,
+        "attachment_mask_accuracy": 0.5427331349206349,
+        "torn_cell_error": 2.885822965789928
+      }
+    },
+    "no_scheduled_cut/h8": {
+      "windows": 45,
+      "scenarios": 16,
+      "metrics": {
+        "position_error_mm": 16.853702935351578,
+        "angle_error_rad": 0.21647848257744318,
+        "force_error_n": 1.9568045185194904,
+        "shape_mae_mm": 26.082140178443495,
+        "attachment_brier": 0.17834136655717361,
+        "attachment_mask_accuracy": 0.5229166666666667,
+        "torn_cell_error": 4.608259844109283
+      }
+    }
+  },
+  "calibration": {
+    "307": {
+      "scenario_residuals": {
+        "calibration-000": 0.08167723942267124,
+        "calibration-001": 0.8762182476212227,
+        "calibration-002": 0.16913682108707903,
+        "calibration-003": 0.24374851163398426,
+        "calibration-004": 0.05598550560906235,
+        "calibration-005": 0.19543958330723477,
+        "calibration-006": 0.0,
+        "calibration-007": 0.07110339940899052
+      },
+      "force_margin": 0.8762182476212227
+    },
+    "401": {
+      "scenario_residuals": {
+        "calibration-000": 0.0,
+        "calibration-001": 0.1865497467240239,
+        "calibration-002": 0.19645193147180748,
+        "calibration-003": 0.010272125692087075,
+        "calibration-004": 0.0603712753524171,
+        "calibration-005": 0.06732110375623568,
+        "calibration-006": 0.053476728387926,
+        "calibration-007": 0.2398165444792803
+      },
+      "force_margin": 0.2398165444792803
+    }
+  },
+  "exact_search": {
+    "paired_tasks": 48,
+    "identical_action_and_state_paths": 48,
+    "all_paths_equal": true
+  }
+}
