@@ -366,3 +366,7 @@
   explicit; this is an inspection prototype, not a production-qualified detector.
   Refined only visual timing precision so sub-microsecond baseline updates are
   not rounded to an apparent zero. Numerical results and thresholds are unchanged.
+- Final clean-source renderer `060b373` captures `.scratch/recipe-02/` with the
+  same twenty diagnostic frames and two PNG/PDF figures. Media checksums, all
+  PNG pixel checks, GIF-frame/animation checks, and both browser viewports pass.
+  Final render and verification provenance are retained with compact evidence.

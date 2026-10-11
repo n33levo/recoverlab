@@ -9,8 +9,14 @@
   "run.log": "e9130083d36c2e5c8d26ec391dd02e81275b7f8babb0ee2cd380ba39ca5dc871",
   "summary.json": "a4a8a588196f57f02d2321cf1f4fd832d3539ed3aca9866bfe771d949acbf595",
   "thresholds.json": "d1b8f172fa3524b0b457fb265adb60ea8cb5d7ae0c2f24090689435832dbc5f4",
+  "verification/browser-checks.json": "51bd9e720e17ff82592d88358e0e920c97ac3b732ef0d08b7876b7ba4ed3f7d9",
+  "verification/image-pixels.json": "4363f2f88b6f121d28f2cd8d4b420b249f3afe14b7e2fb393e9a5497b08b217d",
   "verification/recipe-01-audit.log": "a989a033cc5dd1b7131a2fa954cfbdb458889ac56d17f48a471a2878664e0206",
+  "verification/recipe-browser-02.log": "51bd9e720e17ff82592d88358e0e920c97ac3b732ef0d08b7876b7ba4ed3f7d9",
   "verification/recipe-fetch-01.log": "71b3381d99bacd4753a7c6653ac431186bf1b387adcab75225d73b8380405cb3",
   "verification/recipe-final-python.log": "b791536393c56d02cf7bae1996d729c1fc9bea1d5adc69bea3a448886da4fc13",
-  "verification/recipe-source-python.log": "e0792fc2a9456c0b3109402a269d3ede90dd743891a6552564fc50fcbd383bcf"
+  "verification/recipe-render-02.log": "a486fe831450307b8dcd6346e757367c7c77f703ac50cd938c95c191ff339eeb",
+  "verification/recipe-source-python.log": "e0792fc2a9456c0b3109402a269d3ede90dd743891a6552564fc50fcbd383bcf",
+  "verification/render-SHA256SUMS": "df6ec9b5238275f89ee9fa11996125e39d81a8a5cf595e281db07e0b280f7250",
+  "verification/render-manifest.json": "3fc9be0ceaabe0f298d3818b1ad6275289d7693b73d0e5d4f359f4d1ed2143c1"
 }

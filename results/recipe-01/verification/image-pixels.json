@@ -1,0 +1,38 @@
+[
+  {
+    "file": "recipe-comparison.png",
+    "dimensions": [
+      2160,
+      774
+    ],
+    "colored_pixels": 291720,
+    "nonblank": true
+  },
+  {
+    "file": "recipe-monitor-final.png",
+    "dimensions": [
+      1200,
+      770
+    ],
+    "colored_pixels": 9894,
+    "nonblank": true
+  },
+  {
+    "file": "recipe-monitor-initial.png",
+    "dimensions": [
+      1200,
+      770
+    ],
+    "colored_pixels": 160,
+    "nonblank": true
+  },
+  {
+    "file": "recipe-outcomes.png",
+    "dimensions": [
+      2160,
+      1620
+    ],
+    "colored_pixels": 1583826,
+    "nonblank": true
+  }
+]

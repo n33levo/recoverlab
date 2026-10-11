@@ -131,3 +131,23 @@ Desktop and 390-pixel-width checks pass for all five images, every GIF frame,
 animation, nonblank content, alt labels, links, offline rendering, and overflow.
 Media checksums, clean-source provenance, and browser receipts are retained with
 `results/guarded-01/verification/`. No physical experiment was performed.
+
+## Recipe-inspection replay
+
+The second application uses fourteen published force profiles in a separate
+`.scratch/data/disect-recipes/` cache, including six additional sphere curves.
+Existing references and benchmark records are unchanged. Material-property
+mismatches use the same geometry and feed speed, not unrelated shapes.
+
+`.scratch/recipe-02/index.html` contains two labeled PNG/PDF figures and twenty
+diagnostic GIF frames. The first primary nominal and first mismatched-material
+cut are selected irrespective of detector outcome. The nominal false alarm is
+visible in the replay. These are source force traces with causal diagnostics,
+not generated robot motion or claimed successful stops. Units distinguish force
+in newtons, commanded knife travel in millimeters, and logged simulation time.
+
+The clean-source renderer and desktop/narrow browser receipts, nonblank pixel
+checks, and media hashes are retained in `results/recipe-01/verification/`.
+DiSECt / Eric Heiden and collaborators, NVIDIA / RSS 2021, CC BY-NC 4.0.
+The task is a constructed recipe-inspection experiment on published simulation;
+no physical trial, counterfactual stopping result, or production validation.

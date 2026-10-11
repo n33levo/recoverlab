@@ -18,6 +18,9 @@ This adds a separate force-response model suited to the available signals. It
 does not pretend the Rapier gripper model transfers to missing DiSECt robot-state
 fields. It reuses RecoverLab's data loaders, compact Arrow records, source
 provenance, causal evaluation, scientific capture, and browser verification.
+The reference is intentionally independent of the current observed forces:
+an autoregressive forecaster could follow a wrong-material trace closely and
+therefore conceal the recipe mismatch it is supposed to help identify.
 
 Use fourteen checksum-pinned [DiSECt LS-DYNA force recordings](https://github.com/NVlabs/DiSECt/blob/ff90165070335bb8033000373d2d20c6aac13edd/dataset/README.md):
 seven cylindrical and seven spherical cuts. Within each known geometry, nominal
@@ -49,7 +52,7 @@ Across all six folds, travel-aligned memory detects 12/12 mismatch exposures wit
 2/6 nominal false alarms; time-aligned memory detects 6/12 with 2/6 false alarms;
 high-force alarms detect 3/12 with 0/6 false alarms. The twelve mismatch exposures
 reuse four source curves and are **not twelve independent trials**. No unsupported
-updates occur inside the evaluated range; out-of-range abstention is separately
+test updates occur inside the evaluated range; out-of-range abstention is separately
 unit-tested. Measured travel-memory P95 update time is 0.026 ms on this laptop,
 excluding file I/O, startup, and the dataset writer. No end-to-end realtime claim.
 
@@ -65,6 +68,8 @@ Independent audit rechecks all source files, recomputes thresholds and all 9,858
 diagnostic rows / 54 method cases, and checks eighteen truncated-stream prefixes.
 There are zero recomputation mismatches. JSON and compact Arrow records agree.
 All original benchmarks and the original nine-profile cache remain unchanged.
+The final suite passes 157 Python tests, including the earlier RecoverLab tests.
+Ruff, formatting, data hashes, and generated media hashes pass.
 
 `.scratch/recipe-02/index.html` contains two labeled PNG/PDF figures and a
 twenty-frame force-trace GIF. The replay selects the first primary nominal and

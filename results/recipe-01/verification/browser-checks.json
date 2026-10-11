@@ -1,0 +1,22 @@
+[
+  {
+    "viewport": "desktop",
+    "images_loaded_and_labeled": 3,
+    "gifs_verified": 1,
+    "browser_gif_changed_pixels": true,
+    "local_links_exist": true,
+    "horizontal_overflow": false,
+    "page_errors": [],
+    "network_requests": []
+  },
+  {
+    "viewport": "narrow",
+    "images_loaded_and_labeled": 3,
+    "gifs_verified": 1,
+    "browser_gif_changed_pixels": true,
+    "local_links_exist": true,
+    "horizontal_overflow": false,
+    "page_errors": [],
+    "network_requests": []
+  }
+]

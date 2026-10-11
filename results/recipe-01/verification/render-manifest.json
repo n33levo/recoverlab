@@ -1,0 +1,160 @@
+{
+  "source_manifest": {
+    "config": {
+      "decision_period_s": 0.005,
+      "window_mm": 2.0,
+      "max_travel_mm": 50.0,
+      "calibration_multiplier": 1.1,
+      "calibration_floor_n": 0.5
+    },
+    "worker_sha256": "f4aa4c0f147617faade64fca7b456993a5aa22a3041f4fdf571fe27b52c8ae07",
+    "source_sha256": "57f5dd548c617fb44395f83a01cf83d8d0e33ea6bae8507c8a423a376ab24873",
+    "git_commit": "3dbbf9a9b19442d33c15323a92f6543ad1cf94ac",
+    "git_dirty": false,
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.13",
+    "versions": {
+      "datasets": "5.1.1.dev0",
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.0",
+      "scikit-learn": "1.9.1"
+    },
+    "faiss": {
+      "version": "1.15.1",
+      "compile_options": "OPTIMIZE DD ARM_NEON "
+    },
+    "sources": {
+      "rapier": {
+        "repository": "n33levo/rapier",
+        "revision": "064479a957b701c0ed1b906a92cbef1a8261f222",
+        "sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455",
+        "archive_sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455"
+      },
+      "datasets": {
+        "repository": "n33levo/datasets",
+        "revision": "bf62b636cd1ef26a35d11d2ff37c87ae8ebe81bc",
+        "sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d",
+        "archive_sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d"
+      },
+      "faiss": {
+        "repository": "n33levo/faiss",
+        "revision": "d34988ea59a005033405163e91767e75732146f7",
+        "sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+        "archive_sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+        "extension_sha256": "ef099e06e614bd3a7c5cfa55adc15062c2de45413ac856305212888fbd816fcd",
+        "build": "local source build"
+      }
+    },
+    "source": {
+      "repository": "NVlabs/DiSECt",
+      "revision": "ff90165070335bb8033000373d2d20c6aac13edd",
+      "source": "https://github.com/NVlabs/DiSECt/tree/ff90165070335bb8033000373d2d20c6aac13edd/dataset",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "DiSECt dataset; Eric Heiden and collaborators, NVIDIA; RSS 2021",
+      "evidence_domain": "published_LS-DYNA_simulation",
+      "physical_trials": 0,
+      "files": [
+        {
+          "path": "forces/cylinder_fine_vel35_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel35_resultant_force_xyz.csv",
+          "sha256": "08e3205583d9456cb943f4f9dda7d365ed9522d33a19b98b1c70d264e66d7a7d",
+          "bytes": 183022
+        },
+        {
+          "path": "forces/cylinder_fine_vel45_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel45_resultant_force_xyz.csv",
+          "sha256": "964575f6e7856870d2432affb1bbf9889debf1926fe7fd9bbde70c8721757dbd",
+          "bytes": 142446
+        },
+        {
+          "path": "forces/cylinder_fine_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_resultant_force_xyz.csv",
+          "sha256": "cda656a6a4344dc32470916fe7e8e461cd9e923201522cc45cacd5e4050ab297",
+          "bytes": 128238
+        },
+        {
+          "path": "forces/cylinder_fine_vel55_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel55_resultant_force_xyz.csv",
+          "sha256": "f9291c9162286fe9e9840f2540afb897a78bbefbb4d3e49944c8c60931209841",
+          "bytes": 116590
+        },
+        {
+          "path": "forces/cylinder_fine_vel65_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_vel65_resultant_force_xyz.csv",
+          "sha256": "aa5681dd15fc837fed2412484d0527c0dc4e6c26ea83b7631432ffb891e3a896",
+          "bytes": 98670
+        },
+        {
+          "path": "forces/cylinder_fine_prismprops_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_prismprops_resultant_force_xyz.csv",
+          "sha256": "f79bcc191f0aca252bf826d4f667f6329f358912fbe7f857027f01e394660a1c",
+          "bytes": 127235
+        },
+        {
+          "path": "forces/cylinder_fine_sphereprops_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/cylinder_fine_sphereprops_resultant_force_xyz.csv",
+          "sha256": "d57e77301737f9023f9db7b1870d629fedc87d57f74be99572d0bf7bbcce8674",
+          "bytes": 128238
+        },
+        {
+          "path": "forces/sphere_fine_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_resultant_force_xyz.csv",
+          "sha256": "fd59bc500c04317a2fc81cd8310f5ee2ffc3e76fa1790bf4d27d6c501fd9027c",
+          "bytes": 128238
+        },
+        {
+          "path": "forces/sphere_fine_vel35_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_vel35_resultant_force_xyz.csv",
+          "sha256": "917fb4aaf8289d678a3f02c5d93758f445e8e64787a4192c86e7ba74e908a92c",
+          "bytes": 183022
+        },
+        {
+          "path": "forces/sphere_fine_vel45_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_vel45_resultant_force_xyz.csv",
+          "sha256": "35256d5d90a5425c25430de44809a760e95aedcddd5b55f2e2368c71e0f609e2",
+          "bytes": 142446
+        },
+        {
+          "path": "forces/sphere_fine_vel55_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_vel55_resultant_force_xyz.csv",
+          "sha256": "81cfb648a14c35ceac3b992622adb62d941deda62b08ad08bbb94f8f314d3827",
+          "bytes": 116590
+        },
+        {
+          "path": "forces/sphere_fine_vel65_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_vel65_resultant_force_xyz.csv",
+          "sha256": "f6ebdba2bf548ba318038e314224961dd8d5e245d3478fd34948098d25f8945e",
+          "bytes": 98670
+        },
+        {
+          "path": "forces/sphere_fine_prismprops_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_prismprops_resultant_force_xyz.csv",
+          "sha256": "a3564b56f8ddb7b107f325b1565fb49a82eb706aee30548319b9f648a7ba3f29",
+          "bytes": 128238
+        },
+        {
+          "path": "forces/sphere_fine_cylinderprops_resultant_force_xyz.csv",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/forces/sphere_fine_cylinderprops_resultant_force_xyz.csv",
+          "sha256": "16708aaf7594da9b1db9fb74c0aa4f95d3f859e39c8b201e5a81e7d445875052",
+          "bytes": 128238
+        },
+        {
+          "path": "motions/cylinder_node_xyz.npz",
+          "url": "https://media.githubusercontent.com/media/NVlabs/DiSECt/ff90165070335bb8033000373d2d20c6aac13edd/dataset/motions/cylinder_node_xyz.npz",
+          "sha256": "c1fc3b0fe3647bcca2157e1d83412a1fc62034bcbd13532a6d9bab46cfee6a89",
+          "bytes": 8859986
+        }
+      ]
+    },
+    "worker_used": false,
+    "counterfactual_physics": false,
+    "physical_trials": 0
+  },
+  "animations": {
+    "recipe-monitor": 20
+  },
+  "render_commit": "060b3734304516411a1f81ef0da598cc2d3227dd",
+  "render_dirty": false,
+  "physical_trials": 0
+}
