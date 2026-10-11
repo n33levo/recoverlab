@@ -89,6 +89,10 @@ def reconstruct(before, action, output, mask=None):
 
 
 class ResidualDynamics:
+    features = staticmethod(residual_features)
+    target = staticmethod(residual_target)
+    decode = staticmethod(reconstruct)
+
     def __init__(self, seed, **settings):
         self.settings = {
             "n_estimators": settings.get("trees", 64),
@@ -103,8 +107,8 @@ class ResidualDynamics:
         rows = [row for row in dataset if row["action"] in ACTIONS]
         if not rows:
             raise ValueError("No motion transitions to train on")
-        x = np.stack([residual_features(row["before"], row["action"]) for row in rows])
-        y = np.stack([residual_target(row["before"], row["after"], row["action"]) for row in rows])
+        x = np.stack([self.features(row["before"], row["action"]) for row in rows])
+        y = np.stack([self.target(row["before"], row["after"], row["action"]) for row in rows])
         self.model.fit(x, y)
         return self
 
@@ -117,10 +121,10 @@ class ResidualDynamics:
         results = [command_following_step(o, a) for o, a in zip(observations, actions, strict=True)]
         if active:
             outputs = self.model.predict(
-                np.stack([residual_features(observations[i], actions[i]) for i in active])
+                np.stack([self.features(observations[i], actions[i]) for i in active])
             )
             for i, output in zip(active, outputs, strict=True):
-                results[i] = reconstruct(observations[i], actions[i], output)
+                results[i] = self.decode(observations[i], actions[i], output)
         return results
 
     def step(self, observation, action):
@@ -156,6 +160,8 @@ def summarize(belief):
 
 
 class DamageDynamics(ResidualDynamics):
+    merge_modes = staticmethod(summarize)
+
     def __init__(self, seed, **settings):
         super().__init__(seed, **settings)
         self.topology = ExtraTreesClassifier(**self.settings)
@@ -170,8 +176,8 @@ class DamageDynamics(ResidualDynamics):
             before, after = attachment_mask(row["before"]), attachment_mask(row["after"])
             if after & ~before:
                 raise ValueError("Training transition reconnects a broken attachment")
-        x = np.stack([residual_features(row["before"], row["action"]) for row in rows])
-        y = np.stack([residual_target(row["before"], row["after"], row["action"]) for row in rows])
+        x = np.stack([self.features(row["before"], row["action"]) for row in rows])
+        y = np.stack([self.target(row["before"], row["after"], row["action"]) for row in rows])
         labels = np.array([attachment_mask(row["after"]) for row in rows])
         self.model.fit(x, y)
         self.topology.fit(x, labels)
@@ -198,7 +204,7 @@ class DamageDynamics(ResidualDynamics):
                 else:
                     flattened.append((i, mode, action))
         if flattened:
-            x = np.stack([residual_features(m.observation, a) for _, m, a in flattened])
+            x = np.stack([self.features(m.observation, a) for _, m, a in flattened])
             probabilities = self.topology.predict_proba(x)
             reachable = np.zeros((len(x), 4))
             for j, (_, mode, _) in enumerate(flattened):
@@ -219,7 +225,7 @@ class DamageDynamics(ResidualDynamics):
                     candidates[i].append(
                         Mode(
                             mode.probability * float(reachable[j, mask]),
-                            reconstruct(mode.observation, action, output, mask),
+                            self.decode(mode.observation, action, output, mask),
                         )
                     )
         results = []
@@ -237,7 +243,9 @@ class DamageDynamics(ResidualDynamics):
                     if (attachment_mask(m.observation), m.observation["outcome"]) == (mask, outcome)
                 ]
                 probability = sum(m.probability for m in modes)
-                state = summarize([Mode(m.probability / probability, m.observation) for m in modes])
+                state = self.merge_modes(
+                    [Mode(m.probability / probability, m.observation) for m in modes]
+                )
                 state.update(
                     connected=[mask & 1, (mask >> 1) & 1],
                     outcome=outcome,

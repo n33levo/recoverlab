@@ -144,6 +144,9 @@ class Simulator:
     def evaluate(self, sequences):
         return self.call("evaluate", actions=sequences)["candidates"]
 
+    def evaluate_shared(self, sequences):
+        return self.call("evaluate_shared", actions=sequences)
+
     def close(self):
         if self._closed:
             return

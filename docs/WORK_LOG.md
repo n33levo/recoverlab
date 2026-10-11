@@ -267,3 +267,24 @@
   checks pass for labels, nonblank frames, animation, links, errors, and overflow.
   Render/browser provenance and checksums are retained with the compact evidence.
   No remote, PR, robot trial, or research novelty claim was created.
+
+## Anchored response and exact search
+
+- Investigated the remaining model pose drift and full-search planning overhead.
+  Kept existing benchmark outcomes, costs, thresholds, and errors unchanged.
+- Added an absolute executed-gripper response target, separate partial execution
+  prediction for force-interrupted commands, causal fragmentation/load-history
+  features, and recursive fragmentation propagation. Terminal modes stay absorbing.
+- Added a request-local native prefix tree that evaluates all eleven sequences
+  while reusing exact in-memory worlds. Candidate order, transitions, selected
+  action, hidden-cut handling, and the live environment are preserved.
+- Added full/partial command round trips, eight-step fixed-offset regression,
+  causal-feature tests, real planner equivalence across damage, unique solver-work
+  accounting, invalid requests, terminal prefixes, and no cross-decision caching.
+- Frozen `ANCHORED_MODEL_PROTOCOL.md` and `configs/anchored-planning.json` before
+  testing 48 new configurations (seeds 701/809/907/1009, hidden cuts 4/6/9).
+  Reuse only the original 307/401 training/calibration data and model settings.
+  Compare six controllers and five forecasts, with rotated controller order.
+- Pre-evaluation verification: 141 Python tests, six Rust tests, strict Clippy,
+  both formatters, Ruff, and whitespace checks pass. These are implementation
+  checks, not performance results. No benchmark win is assumed before measurement.

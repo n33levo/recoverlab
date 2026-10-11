@@ -11,7 +11,7 @@ import numpy as np
 from datasets import Dataset
 
 from .controllers import SEQUENCES, force_threshold_action
-from .damage_model import DamageDynamics, Mode, ResidualDynamics, command_following_step, summarize
+from .damage_model import DamageDynamics, Mode, ResidualDynamics, command_following_step
 from .experiment import provenance, scenarios, write_json
 from .learning import cost
 from .prediction_evaluation import aggregate_drift, phase
@@ -118,7 +118,12 @@ def collect_teacher(scenario_list, seed, *, fitting):
     return Dataset.from_list(rows) if fitting else None, episodes
 
 
-def drift(models, episodes, horizons):
+def drift(models, episodes, horizons, *, branch_models=None):
+    branches = (
+        branch_models
+        if branch_models is not None
+        else {"damage_branches": models["damage_branches"]}
+    )
     rows = []
     for episode in episodes:
         history = episode["history"]
@@ -130,7 +135,7 @@ def drift(models, episodes, horizons):
                 "command_following": initial,
                 "residual_model": initial,
             }
-            belief = [Mode(1, initial)]
+            beliefs = {name: [Mode(1, initial)] for name in branches}
             for offset, entry in enumerate(history[start : start + available], 1):
                 action = entry["action"]
                 predictions["delta_model"] = models["delta_model"].step(
@@ -142,12 +147,15 @@ def drift(models, episodes, horizons):
                 predictions["residual_model"] = models["residual_model"].step(
                     predictions["residual_model"], action
                 )
-                belief = models["damage_branches"].advance_many([belief], [action])[0]
+                beliefs = {
+                    name: model.advance_many([beliefs[name]], [action])[0]
+                    for name, model in branches.items()
+                }
                 if offset not in horizons:
                     continue
                 for method, prediction in [
                     *predictions.items(),
-                    ("damage_branches", summarize(belief)),
+                    *((name, model.merge_modes(beliefs[name])) for name, model in branches.items()),
                 ]:
                     rows.append(
                         {
@@ -282,9 +290,16 @@ def run_episode(sim, scenario, seed, planner, models, config, *, decider=plannin
     }
 
 
-def summarize_study(windows, episodes, calibration, *, planners=PLANNERS):
+def summarize_study(
+    windows,
+    episodes,
+    calibration,
+    *,
+    planners=PLANNERS,
+    prediction_methods=("delta_model", "command_following", "residual_model", "damage_branches"),
+):
     predictions = {}
-    for method in ("delta_model", "command_following", "residual_model", "damage_branches"):
+    for method in prediction_methods:
         predictions[method] = {
             str(horizon): {
                 cohort: aggregate_drift(

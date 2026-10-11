@@ -1,6 +1,7 @@
 use rapier3d::prelude::*;
 use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
+use std::collections::BTreeMap;
 use std::io::{self, BufRead, Write};
 use std::sync::mpsc;
 use std::time::Instant;
@@ -95,6 +96,64 @@ struct Environment {
 }
 
 impl Environment {
+    fn evaluate_shared(&self, actions: Vec<Vec<String>>) -> Result<Value, String> {
+        if self.done {
+            return Err("episode is terminal; reset before evaluating".into());
+        }
+        if actions.is_empty()
+            || actions.len() > 11
+            || actions.iter().any(|seq| seq.is_empty() || seq.len() > 4)
+        {
+            return Err("evaluate_shared accepts 1..11 sequences of 1..4 actions".into());
+        }
+        if actions
+            .iter()
+            .flatten()
+            .any(|a| !ACTIONS.contains(&a.as_str()))
+        {
+            return Err("unknown candidate action".into());
+        }
+        let started = Instant::now();
+        let mut root = self.fork();
+        root.scenario.damage_step = None;
+        // Request-local prefixes cannot outlive a real action or external intervention.
+        let mut prefixes = BTreeMap::from([(Vec::<String>::new(), (root, Vec::<Value>::new()))]);
+        let mut computed_steps = 0_u64;
+        let mut cache_hits = 0;
+        let mut candidates = Vec::new();
+        for sequence in actions {
+            let mut prefix = Vec::new();
+            for action in &sequence {
+                let (parent, history) = &prefixes[&prefix];
+                if parent.done {
+                    break;
+                }
+                let mut child_key = prefix.clone();
+                child_key.push(action.clone());
+                if prefixes.contains_key(&child_key) {
+                    cache_hits += 1;
+                } else {
+                    let mut child = parent.fork();
+                    let mut transitions = history.clone();
+                    let transition = child.advance(action, false)?;
+                    computed_steps += transition["physics_steps"].as_u64().unwrap();
+                    transitions.push(transition);
+                    prefixes.insert(child_key.clone(), (child, transitions));
+                }
+                prefix = child_key;
+            }
+            let (leaf, transitions) = &prefixes[&prefix];
+            candidates.push(json!({"actions": sequence, "transitions": transitions, "observation": leaf.observe(false)}));
+        }
+        Ok(json!({
+            "candidates": candidates,
+            "computed_physics_steps": computed_steps,
+            "computed_actions": prefixes.len() - 1,
+            "cache_hits": cache_hits,
+            "worker_elapsed_ms": started.elapsed().as_secs_f64() * 1000.0
+        }))
+    }
+
     fn fork(&self) -> Self {
         // Serialization omits pending soft-body updates that affect the next solve.
         let world = PhysicsWorld {
@@ -464,6 +523,9 @@ enum Request {
     Evaluate {
         actions: Vec<Vec<String>>,
     },
+    EvaluateShared {
+        actions: Vec<Vec<String>>,
+    },
     Observe {
         #[serde(default)]
         geometry: bool,
@@ -495,6 +557,7 @@ fn handle(
     let current = env.as_mut().ok_or("reset required")?;
     match request {
         Request::Step { action, geometry } => current.advance(&action, geometry),
+        Request::EvaluateShared { actions } => current.evaluate_shared(actions),
         Request::Observe { geometry } => Ok(json!({"observation": current.observe(geometry)})),
         Request::Damage { side } => {
             if current.done {
