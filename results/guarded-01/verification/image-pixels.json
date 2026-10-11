@@ -1,0 +1,56 @@
+[
+  {
+    "file": "anchored-drift.png",
+    "dimensions": [
+      2340,
+      864
+    ],
+    "colored_pixels": 34769,
+    "nonblank": true
+  },
+  {
+    "file": "anchored-planning.png",
+    "dimensions": [
+      2700,
+      936
+    ],
+    "colored_pixels": 427301,
+    "nonblank": true
+  },
+  {
+    "file": "anchored-rollout-final.png",
+    "dimensions": [
+      1000,
+      750
+    ],
+    "colored_pixels": 21010,
+    "nonblank": true
+  },
+  {
+    "file": "anchored-rollout-initial.png",
+    "dimensions": [
+      1000,
+      750
+    ],
+    "colored_pixels": 17949,
+    "nonblank": true
+  },
+  {
+    "file": "exact-search-latency.png",
+    "dimensions": [
+      1170,
+      972
+    ],
+    "colored_pixels": 4159,
+    "nonblank": true
+  },
+  {
+    "file": "guarded-planning.png",
+    "dimensions": [
+      2700,
+      990
+    ],
+    "colored_pixels": 453259,
+    "nonblank": true
+  }
+]

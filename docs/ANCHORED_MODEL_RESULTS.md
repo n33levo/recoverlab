@@ -101,6 +101,12 @@ data, models, and numeric files are checksum-checked. Final source tests pass:
 148 Python tests, six release Rust tests, strict Clippy, both formatters, Ruff,
 and whitespace validation. Command transcripts are retained with the evidence.
 
+The clean-source gallery at `.scratch/anchored-01/index.html` contains four
+PNG/PDF figures and a ten-frame actual-geometry/recursive-forecast GIF. Desktop
+and narrow browser checks pass, including every frame, labels, local links,
+animation, and offline rendering. Its selection rule does not filter for which
+model looks better.
+
 Oracle connectivity, synthetic materials/load estimates, zero gravity, no contact
 jamming or regrasping, and zero physical trials still apply. These experiments do
 not establish physical safety, a general-purpose world model, or research novelty.

@@ -110,3 +110,24 @@ gallery, GIFs, and copied interactive replays work offline.
 From the capture directory, `shasum -a 256 -c SHA256SUMS` verifies generated files.
 The import manifest separately verifies downloaded files. Existing capture
 directories are never overwritten. Physical trials remain zero.
+
+## Latest model and guard gallery
+
+`.scratch/anchored-01/index.html` contains four labeled PNG/PDF figures and a
+ten-frame GIF rendered from clean source `610889b`. The GIF selects the first
+full-search held-out episode with a scheduled cut and at least eight actions,
+irrespective of outcome. Old and anchored forecasts are unrolled from the initial
+observation only; no later observations or blade timing are supplied. Forecast
+curves are aligned by action index to the actual trajectory timestamps. The teal
+mesh is recorded Rapier geometry, not predicted geometry.
+
+The figures retain every outcome from both separately frozen comparisons,
+including model-only violations, the unguarded anchored controller's failure,
+and the guard study's remaining stop. Full-search timing pairs use identical
+candidate coverage and action/state paths; guard results use 24 further fresh
+configurations. Reduced unique solver work is not mislabeled as fewer candidates.
+
+Desktop and 390-pixel-width checks pass for all five images, every GIF frame,
+animation, nonblank content, alt labels, links, offline rendering, and overflow.
+Media checksums, clean-source provenance, and browser receipts are retained with
+`results/guarded-01/verification/`. No physical experiment was performed.

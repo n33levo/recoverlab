@@ -8,8 +8,14 @@
   "run.log": "877aacea033001d3308e41be3fdc31f4bc74f437d08531b78c3cef7ea4b400b4",
   "scenarios.json": "e6c90d537a31caeea107e8b1469ad682a56f678d18aaa1eb4b38a184de9982bb",
   "summary.json": "6619a42954acec916477ddb25a995a33f4dd1c32c7293c7e5e9d1d4ac4370746",
+  "verification/anchored-browser-01.log": "e7e6ed77bb931d8831c9747ba88f55de7c40c8d1982e4772ac77f09753da5409",
   "verification/anchored-final-clippy.log": "dd756d73eac8ebae32dd594b314d24b4fbe7ac4630b91ce602a9c1aad6fe445b",
   "verification/anchored-final-python.log": "59fafb529de581bb32b47bf9099a01fc318e5385a6c6144a143fec3e2349fe15",
   "verification/anchored-final-rust.log": "0033dad55b346139961fc7e2dbead31ed6184a64b45fb4efd93d5f08e50a8d97",
-  "verification/guarded-01-audit.log": "5b4ebece846de9bb81c072bbdcdf842e25c4493e0b50b53743c2d0e196bbde69"
+  "verification/anchored-render-01.log": "1711fd40a6615123ba31a073cc1053eecaeb6ff54b9a76894d1249a461dd5a9b",
+  "verification/browser-checks.json": "e7e6ed77bb931d8831c9747ba88f55de7c40c8d1982e4772ac77f09753da5409",
+  "verification/guarded-01-audit.log": "5b4ebece846de9bb81c072bbdcdf842e25c4493e0b50b53743c2d0e196bbde69",
+  "verification/image-pixels.json": "d2a21b6df00c9a7f84ba665ec36214e740e67d98505d722cf53ec716986ee6dd",
+  "verification/render-SHA256SUMS": "f8a2ea46d8ba611f6019465635f605cc486159e0a3ab1f79bdca9abc00d23174",
+  "verification/render-manifest.json": "17d7fc102d617f3ee94e0447ffb37ce1600334e22901485bbf2ec2ee6cb8aef8"
 }

@@ -321,3 +321,9 @@
   transcripts are retained with the compact results. The preferred tested
   controller is guarded original-model shared verification, not model-only or
   unguarded anchored control. None of the stopped tasks is called recovered.
+- Clean-source `610889b` capture: four labeled PNG/PDF figures and ten recorded
+  GIF frames in `.scratch/anchored-01/`. Both forecasts unroll from initial state
+  only; actual geometry is labeled separately. Desktop/narrow browser and pixel
+  checks pass for all five images, GIF frames/animation, labels, local links,
+  offline operation, and overflow. Media checksums and QA receipts are retained.
+  All changes and evidence stay local in RecoverLab, without a Git remote.
