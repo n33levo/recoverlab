@@ -249,3 +249,14 @@
   run's 100 mismatches, including its false-safe outcome, remain archived.
 - Added a bounded widening fallback for failed shortlists. Frozen a separate
   comparison on seeds 503/601 using the existing, unchanged 307/401 models.
+- Fresh fallback comparison completed 96 episodes: progressive verification
+  rescued two tasks, succeeding on 23/24 versus adaptive/always-three's 21/24.
+  Full planning completed 24/24. Widening occurred four times; one early stranded
+  state remained. Independent audit replayed 860 actions and checked 800 verified
+  first steps without mismatch. No model refit or threshold change.
+- A native-backed regression initially disproved the assumption that widening
+  would rescue the earlier study's stranded case: all eleven considered futures
+  were unsafe by then. Retained that state as a refusal/exhaustion regression,
+  rather than adjusting predictions or calling its stop a success.
+- Updated older report interpretation with the newly discovered serialization
+  limitation; preserved their raw numerical evidence and DiSECt results.

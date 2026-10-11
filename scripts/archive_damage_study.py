@@ -33,7 +33,7 @@ def main():
         shutil.copy2(args.run / name, args.output / name)
     shutil.copy2(args.audit, args.output / "audit.json")
     shutil.copy2(args.run.with_suffix(".log"), args.output / "run.log")
-    for seed in manifest["config"]["seeds"]:
+    for seed in manifest["config"].get("seeds", []):
         destination = args.output / f"seed-{seed}"
         destination.mkdir()
         for source in sorted((args.run / f"seed-{seed}").glob("*.json.gz")):
@@ -41,7 +41,11 @@ def main():
                 shutil.copy2(source, destination / source.name)
     write_json(
         args.output / "local-model-checksums.json",
-        {name: digest for name, digest in original.items() if name.endswith(".joblib")},
+        {
+            name: digest
+            for name, digest in manifest.get("parent_checksums", original).items()
+            if name.endswith(".joblib")
+        },
     )
     files = sorted(p for p in args.output.rglob("*") if p.is_file())
     write_json(

@@ -1,5 +1,10 @@
 # Laptop validation results
 
+Later correction: this run used serialization-based physics branches, which
+can differ from execution after tearing. Recorded outcomes remain replayable,
+but speculative verification must not be assumed faithful. See the
+[corrected damage study](DAMAGE_MODEL_RESULTS.md). Numerical records are unchanged.
+
 ## Conclusion
 
 The local simulation pipeline runs end to end. Worker failure handling, damage

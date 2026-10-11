@@ -1,0 +1,8 @@
+{
+  "replayed_episodes": 96,
+  "replayed_actions": 860,
+  "verified_first_steps": 800,
+  "verifier_mismatches": 0,
+  "widened_decisions": 4,
+  "physical_trials": 0
+}

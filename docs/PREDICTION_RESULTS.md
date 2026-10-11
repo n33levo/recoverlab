@@ -1,5 +1,11 @@
 # Recursive prediction and external decision results
 
+Later correction: the Rapier training candidates used serialization-based
+branches, which can differ from execution after tearing. Recorded drift remains
+reconstructible, but those candidate labels must not be assumed faithful.
+See the [corrected damage study](DAMAGE_MODEL_RESULTS.md). The independently
+recorded DiSECt evaluation is unaffected; numerical records are unchanged.
+
 ## What ran
 
 Both evaluations completed from clean source `b269292`, using the settings fixed

@@ -1,0 +1,438 @@
+{
+  "503": [
+    {
+      "id": "test-000",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.05689233860072696,
+        "young_modulus": 2166.800909497281,
+        "tear_strain": 0.10651117435578654,
+        "weakness": [
+          0.781280156848979,
+          1.0
+        ],
+        "force_limit": 20.365205097207582,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-001",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.07049077030005695,
+        "young_modulus": 2184.301308078801,
+        "tear_strain": 0.14584201607751215,
+        "weakness": [
+          1.0,
+          0.6159812190144948
+        ],
+        "force_limit": 11.59054317438572,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-002",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.06669968577740769,
+        "young_modulus": 1539.3183454777416,
+        "tear_strain": 0.10090720106017537,
+        "weakness": [
+          0.8638225162704721,
+          1.0
+        ],
+        "force_limit": 16.28370225155217,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-003",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.0640759984353424,
+        "young_modulus": 1932.1475691696533,
+        "tear_strain": 0.1794238477715534,
+        "weakness": [
+          1.0,
+          0.6903015373415224
+        ],
+        "force_limit": 13.528814016808877,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-004",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.07012708362705336,
+        "young_modulus": 1471.7914561501393,
+        "tear_strain": 0.10048710791633553,
+        "weakness": [
+          0.7416244234407058,
+          1.0
+        ],
+        "force_limit": 12.585324146438497,
+        "max_steps": 24,
+        "damage_step": 5,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-005",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.061201664239858185,
+        "young_modulus": 1817.3545483316132,
+        "tear_strain": 0.1190693750611314,
+        "weakness": [
+          1.0,
+          0.8617249027702611
+        ],
+        "force_limit": 11.159356881044346,
+        "max_steps": 24,
+        "damage_step": 5,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-006",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.07377510658933219,
+        "young_modulus": 1242.932623563977,
+        "tear_strain": 0.16871451461001305,
+        "weakness": [
+          0.8586500088307958,
+          1.0
+        ],
+        "force_limit": 20.132729537563048,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-007",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.0726849838003137,
+        "young_modulus": 1740.9955946396942,
+        "tear_strain": 0.1804804232734839,
+        "weakness": [
+          1.0,
+          0.8657580127834792
+        ],
+        "force_limit": 22.363274516476327,
+        "max_steps": 24,
+        "damage_step": 7,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-008",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.0605441084678868,
+        "young_modulus": 2116.7381735125527,
+        "tear_strain": 0.13382886568291177,
+        "weakness": [
+          0.8140380382059453,
+          1.0
+        ],
+        "force_limit": 17.217721032864375,
+        "max_steps": 24,
+        "damage_step": 7,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-009",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.07167820099171587,
+        "young_modulus": 2051.677024886195,
+        "tear_strain": 0.12326725761546449,
+        "weakness": [
+          1.0,
+          0.8988211652204465
+        ],
+        "force_limit": 13.93603131188382,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-010",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.08042332853066753,
+        "young_modulus": 1525.5488344189032,
+        "tear_strain": 0.1343553275191242,
+        "weakness": [
+          0.8593114837589504,
+          1.0
+        ],
+        "force_limit": 19.136355600985024,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-011",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.07752465565338477,
+        "young_modulus": 1759.6480816352364,
+        "tear_strain": 0.15864746365861723,
+        "weakness": [
+          1.0,
+          0.812637159359644
+        ],
+        "force_limit": 12.975326402377885,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 1
+      }
+    }
+  ],
+  "601": [
+    {
+      "id": "test-000",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.08492283065806629,
+        "young_modulus": 1436.0458939875955,
+        "tear_strain": 0.1142781739064245,
+        "weakness": [
+          0.6195352893942403,
+          1.0
+        ],
+        "force_limit": 17.1263070823435,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-001",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.057662423119659675,
+        "young_modulus": 1742.3253537490912,
+        "tear_strain": 0.10235345682346275,
+        "weakness": [
+          1.0,
+          0.6890467499301232
+        ],
+        "force_limit": 21.032627918275455,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-002",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.058486459925065376,
+        "young_modulus": 1918.688398138141,
+        "tear_strain": 0.17888555498645564,
+        "weakness": [
+          0.683106271211122,
+          1.0
+        ],
+        "force_limit": 17.531783926526497,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-003",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.07444690286816627,
+        "young_modulus": 1669.498367741076,
+        "tear_strain": 0.16305186903182783,
+        "weakness": [
+          1.0,
+          0.5422704532820792
+        ],
+        "force_limit": 17.564607172806895,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-004",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.058874079083037996,
+        "young_modulus": 2017.8862886807526,
+        "tear_strain": 0.17941083309109088,
+        "weakness": [
+          0.7415738645139238,
+          1.0
+        ],
+        "force_limit": 21.767609053139612,
+        "max_steps": 24,
+        "damage_step": 5,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-005",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.06856316401111232,
+        "young_modulus": 2040.7338325831727,
+        "tear_strain": 0.1146666531948013,
+        "weakness": [
+          1.0,
+          0.8562482502470646
+        ],
+        "force_limit": 12.220414962855738,
+        "max_steps": 24,
+        "damage_step": 5,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-006",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.06250930720034813,
+        "young_modulus": 1919.0296646487118,
+        "tear_strain": 0.19662176104645163,
+        "weakness": [
+          0.5336203757087505,
+          1.0
+        ],
+        "force_limit": 15.245955035560783,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-007",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.06778289486909393,
+        "young_modulus": 2147.2359667330843,
+        "tear_strain": 0.1528964990989024,
+        "weakness": [
+          1.0,
+          0.5673161653431781
+        ],
+        "force_limit": 13.855453432339496,
+        "max_steps": 24,
+        "damage_step": 7,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-008",
+      "split": "test",
+      "parameters": {
+        "length": 0.6,
+        "thickness": 0.07816240209862893,
+        "young_modulus": 2185.5934842568013,
+        "tear_strain": 0.19686716218907374,
+        "weakness": [
+          0.6143558858425443,
+          1.0
+        ],
+        "force_limit": 12.853474385258153,
+        "max_steps": 24,
+        "damage_step": 7,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-009",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.07594554808925803,
+        "young_modulus": 1982.117815340366,
+        "tear_strain": 0.16998003331111047,
+        "weakness": [
+          1.0,
+          0.7181887706995946
+        ],
+        "force_limit": 21.0883920842575,
+        "max_steps": 24,
+        "damage_step": null,
+        "damage_side": 1
+      }
+    },
+    {
+      "id": "test-010",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.07357070681055902,
+        "young_modulus": 1813.2550357567457,
+        "tear_strain": 0.14985204650301215,
+        "weakness": [
+          0.8046588268549427,
+          1.0
+        ],
+        "force_limit": 17.180759360660375,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 0
+      }
+    },
+    {
+      "id": "test-011",
+      "split": "test",
+      "parameters": {
+        "length": 0.9,
+        "thickness": 0.07558061073069984,
+        "young_modulus": 2187.369201359624,
+        "tear_strain": 0.13473897572406388,
+        "weakness": [
+          1.0,
+          0.5210269370343595
+        ],
+        "force_limit": 19.058109685653484,
+        "max_steps": 24,
+        "damage_step": 2,
+        "damage_side": 1
+      }
+    }
+  ]
+}

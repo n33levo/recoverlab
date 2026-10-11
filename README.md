@@ -29,6 +29,13 @@ and causal force forecasts/stop suggestions on nine published DiSECt recordings.
 The learned model improves position and external-force forecasts in these tests;
 long-horizon load error and false-stop counts still expose limitations.
 
+The [damage-aware world-model study](docs/DAMAGE_MODEL_RESULTS.md) adds separate
+irreversible attachment futures and bounded physics verification. It also fixes
+a simulator snapshot defect that affected older speculative branches. Earlier
+recorded outcomes are preserved, but those branches must not be assumed faithful
+to execution. See [the model design](docs/WORLD_MODEL_DESIGN.md) for the tested
+scope and the stronger recovery-viability research question.
+
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
 ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for
