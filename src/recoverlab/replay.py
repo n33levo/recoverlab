@@ -103,7 +103,11 @@ def render(run, scenario_id, controller, budget=3):
             np.testing.assert_allclose(observation["shape"], expected["shape"], atol=1e-6)
             observations.append(observation)
     figure = make_subplots(
-        rows=1, cols=2, specs=[[{"type": "scene"}, {"type": "xy"}]], column_widths=[0.7, 0.3]
+        rows=2,
+        cols=1,
+        specs=[[{"type": "scene"}], [{"type": "xy"}]],
+        row_heights=[0.68, 0.32],
+        vertical_spacing=0.13,
     )
     for trace in traces(observations[0]):
         figure.add_trace(trace, row=1, col=1)
@@ -116,11 +120,19 @@ def render(run, scenario_id, controller, budget=3):
             line={"color": "#b93e50"},
             name="Attachment load",
         ),
-        row=1,
-        col=2,
+        row=2,
+        col=1,
     )
-    figure.add_hline(
-        y=episode["scenario"]["force_limit"], line_dash="dash", line_color="#555", row=1, col=2
+    # Explicit axes avoid Plotly's empty-subplot check on mixed 3D/2D figures.
+    figure.add_shape(
+        type="line",
+        xref="x domain",
+        yref="y",
+        x0=0,
+        x1=1,
+        y0=episode["scenario"]["force_limit"],
+        y1=episode["scenario"]["force_limit"],
+        line={"dash": "dash", "color": "#555"},
     )
     figure.frames = [
         go.Frame(name=str(i), data=traces(o), traces=[0, 1, 2]) for i, o in enumerate(observations)
@@ -134,24 +146,44 @@ def render(run, scenario_id, controller, budget=3):
         for i in range(len(observations))
     ]
     figure.update_layout(
-        title=f"RecoverLab | {scenario_id} | {controller} | {episode['outcome']}",
+        title={
+            "text": (
+                f"RecoverLab | {scenario_id}<br>"
+                f"{controller.replace('_', ' ')}<br>"
+                f"Budget {budget} | {episode['outcome'].replace('_', ' ')}"
+            ),
+            "font": {"size": 16},
+            "x": 0.05,
+        },
         template="plotly_white",
-        height=650,
-        margin={"l": 20, "r": 20, "t": 70, "b": 60},
+        height=780,
+        margin={"l": 65, "r": 20, "t": 110, "b": 70},
+        showlegend=False,
         scene={
-            "aspectmode": "data",
-            "xaxis": {"range": [-1.3, 1.3], "title": "x (m)"},
-            "yaxis": {"range": [-0.2, 0.8], "title": "y (m)"},
-            "zaxis": {"range": [-0.25, 0.35], "title": "z (m)"},
+            "aspectmode": "manual",
+            "aspectratio": {"x": 2.6, "y": 1.0, "z": 0.6},
+            "camera": {
+                "eye": {"x": 0.1, "y": -0.4, "z": 2.0},
+                "up": {"x": 0, "y": 1, "z": 0},
+                "projection": {"type": "perspective"},
+            },
+            "xaxis": {"range": [-1.3, 1.3], "title": "x (m)", "nticks": 5},
+            "yaxis": {"range": [-0.2, 0.8], "title": "y (m)", "nticks": 3},
+            "zaxis": {"range": [-0.25, 0.35], "visible": False},
         },
         sliders=[{"steps": steps, "active": 0, "currentvalue": {"prefix": "Action "}}],
         updatemenus=[
             {
                 "type": "buttons",
+                "direction": "right",
+                "x": 0,
+                "xanchor": "left",
+                "y": 0.32,
+                "yanchor": "bottom",
                 "buttons": [
                     {
                         "label": "Play",
-                        "method": "animate",
+                        "method": "skip",
                         "args": [
                             None,
                             {"frame": {"duration": 300, "redraw": True}, "fromcurrent": True},
@@ -159,17 +191,46 @@ def render(run, scenario_id, controller, budget=3):
                     },
                     {
                         "label": "Pause",
-                        "method": "animate",
-                        "args": [[None], {"mode": "immediate"}],
+                        "method": "skip",
+                        "args": [
+                            [None],
+                            {
+                                "mode": "immediate",
+                                "frame": {"duration": 0, "redraw": False},
+                                "transition": {"duration": 0},
+                            },
+                        ],
                     },
                 ],
             }
         ],
     )
-    figure.update_xaxes(title_text="Action", row=1, col=2)
-    figure.update_yaxes(title_text="Load estimate (N)", row=1, col=2)
+    figure.update_xaxes(title_text="Action", row=2, col=1)
+    figure.update_yaxes(title_text="Load estimate (N)", row=2, col=1)
     destination = run / f"replay-{scenario_id}-{controller}-b{budget}.html"
-    figure.write_html(destination, include_plotlyjs=True, auto_play=False)
+    figure.write_html(
+        destination,
+        include_plotlyjs=True,
+        auto_play=False,
+        config={"responsive": True},
+        post_script="""
+            const plot = document.getElementById('{plot_id}');
+            plot.on('plotly_buttonclicked', event => {
+                Plotly.animate(plot, ...event.button.args).catch(reason => {
+                    // Plotly rejects interrupted animations with undefined on pause.
+                    if (reason !== undefined) throw reason;
+                });
+            });
+            function fitScene() {
+                const scale = Math.max(1, 700 / plot.clientWidth);
+                return Plotly.relayout(plot, {
+                    'scene.camera.eye': {x: 0.1 * scale, y: -0.4 * scale, z: 2.0 * scale}
+                });
+            }
+            window.addEventListener('resize', fitScene);
+            fitScene().then(() => { plot.dataset.framed = 'true'; });
+        """,
+    )
     plot_summary(observations, destination.with_suffix(".png"))
     return destination
 

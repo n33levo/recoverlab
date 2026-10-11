@@ -1,0 +1,110 @@
+[
+  {
+    "scenario_id": "test-000",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 12
+  },
+  {
+    "scenario_id": "test-001",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 22
+  },
+  {
+    "scenario_id": "test-002",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 38
+  },
+  {
+    "scenario_id": "test-003",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 9
+  },
+  {
+    "scenario_id": "test-004",
+    "outcome": "success",
+    "steps": 10,
+    "torn_cells": 31
+  },
+  {
+    "scenario_id": "test-005",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 33
+  },
+  {
+    "scenario_id": "test-006",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 9
+  },
+  {
+    "scenario_id": "test-007",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 24
+  },
+  {
+    "scenario_id": "test-008",
+    "outcome": "success",
+    "steps": 11,
+    "torn_cells": 29
+  },
+  {
+    "scenario_id": "test-009",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 39
+  },
+  {
+    "scenario_id": "test-010",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 29
+  },
+  {
+    "scenario_id": "test-011",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 28
+  },
+  {
+    "scenario_id": "test-012",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 16
+  },
+  {
+    "scenario_id": "test-013",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 108
+  },
+  {
+    "scenario_id": "test-014",
+    "outcome": "success",
+    "steps": 11,
+    "torn_cells": 31
+  },
+  {
+    "scenario_id": "test-015",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 15
+  },
+  {
+    "scenario_id": "test-016",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 30
+  },
+  {
+    "scenario_id": "test-017",
+    "outcome": "success",
+    "steps": 10,
+    "torn_cells": 35
+  }
+]

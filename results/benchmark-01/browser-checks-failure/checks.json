@@ -1,0 +1,26 @@
+[
+  {
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "colored_canvas_pixels": 11379,
+    "animation_changed_pixels": true,
+    "play_pause_clicked": true,
+    "geometry_in_frame": true,
+    "page_errors": [],
+    "network_requests": [],
+    "horizontal_overflow": false
+  },
+  {
+    "viewport": "narrow",
+    "width": 390,
+    "height": 844,
+    "colored_canvas_pixels": 3224,
+    "animation_changed_pixels": true,
+    "play_pause_clicked": true,
+    "geometry_in_frame": true,
+    "page_errors": [],
+    "network_requests": [],
+    "horizontal_overflow": false
+  }
+]

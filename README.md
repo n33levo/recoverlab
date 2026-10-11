@@ -5,8 +5,8 @@ two deformable, tearable solid retainers. The controller must extract it without
 exceeding a force budget, while recognizing when earlier experience no longer
 matches the remaining attachments.
 
-Research question: does filtering retrieved plans by their required material
-connections improve recovery after a tear, at a fixed simulation budget?
+Research question: does filtering retrieved plans by current material
+connectivity improve recovery after a tear, at a fixed simulation budget?
 
 This repository starts with an oracle-state simulation benchmark. Material
 parameters are synthetic. Physical calibration, partial perception, robot
@@ -15,7 +15,12 @@ hardware, and research novelty are not established by this experiment.
 The working pipeline contains a Rust simulation worker, compact Arrow replay,
 a small supervised transition model, FAISS retrieval, five controllers, and
 an offline interactive replay. See [the experiment plan](docs/EXPERIMENT.md),
-[methods](docs/METHODS.md), and [work log](docs/WORK_LOG.md).
+[methods](docs/METHODS.md), [results](docs/RESULTS.md), and [work log](docs/WORK_LOG.md).
+
+The first frozen experiment completed 180 controller episodes on 18 held-out
+scenarios. It did not show an advantage for exact-connectivity filtering:
+ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for
+the filtered controller. The retained negative result guides the next experiment.
 
 ## Run locally
 
@@ -40,6 +45,7 @@ scenarios, evaluated with one and three candidate rollouts per decision:
 OMP_NUM_THREADS=1 .venv/bin/python -m recoverlab experiment --config configs/benchmark.json --output runs/benchmark
 .venv/bin/python -m recoverlab audit runs/benchmark
 .venv/bin/python -m recoverlab replay runs/benchmark --scenario test-000 --budget 3
+.venv/bin/python scripts/check_replay.py runs/benchmark/replay-test-000-compatible_retrieval-b3.html --output runs/benchmark/browser-checks
 ```
 
 Completed runs cannot be overwritten. `--resume` resumes incomplete collection
@@ -47,6 +53,9 @@ only when the scenario settings and compiled worker match. Large Arrow files,
 models, HTML, and build products remain in ignored directories. Source commits,
 dependency locks, compact results, and verification records are retained in Git.
 No remote is configured.
+
+The browser check requires a local Google Chrome installation and checks both
+desktop and narrow viewports. The HTML itself works offline without that check.
 
 ## Verify
 

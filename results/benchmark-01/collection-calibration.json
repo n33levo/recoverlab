@@ -1,0 +1,38 @@
+[
+  {
+    "scenario_id": "calibration-000",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 22
+  },
+  {
+    "scenario_id": "calibration-001",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 37
+  },
+  {
+    "scenario_id": "calibration-002",
+    "outcome": "success",
+    "steps": 8,
+    "torn_cells": 33
+  },
+  {
+    "scenario_id": "calibration-003",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 10
+  },
+  {
+    "scenario_id": "calibration-004",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 10
+  },
+  {
+    "scenario_id": "calibration-005",
+    "outcome": "success",
+    "steps": 9,
+    "torn_cells": 34
+  }
+]

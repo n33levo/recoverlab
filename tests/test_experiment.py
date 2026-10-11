@@ -3,6 +3,7 @@ import json
 import pytest
 
 from recoverlab.experiment import run
+from recoverlab.replay import render
 
 
 def test_full_pipeline_uses_training_memory_and_reports_every_controller(tmp_path):
@@ -27,3 +28,6 @@ def test_full_pipeline_uses_training_memory_and_reports_every_controller(tmp_pat
             assert metrics["incompatible_returned"] == 0
     with pytest.raises(FileExistsError, match="immutable"):
         run(config, output, resume=True)
+    replay = render(output, "test-000", "compatible_retrieval", budget=1)
+    assert "plotly.js" in replay.read_text()
+    assert replay.with_suffix(".png").stat().st_size > 1000

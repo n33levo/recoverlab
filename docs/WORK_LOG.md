@@ -56,3 +56,33 @@
   outcome and report exact-match filtering losses as well as wins.
 - Reviewed the requested Diverse UMI article. Recorded it as a future real-data
   candidate; no external data or unverified force/topology annotations are used.
+
+## Frozen results and replay validation
+
+- Completed all 180 controller episodes: 18 distinct held-out scenarios, five
+  controllers, two rollout budgets. Preserved the frozen commit, source and
+  worker hashes, raw histories, metrics, and run output in `results/benchmark-01/`.
+- Exact-mask gating did not improve recovery. At budget three, ordinary
+  retrieval and model-ranked planning succeeded on 18/18 scenarios, versus
+  17/18 for gating. Both retrieval variants violated the force budget once at
+  budget one. No test settings were adjusted after seeing these results.
+- The paired audit found 32 identical-descriptor damage pairs, five changed
+  best-plan rankings, and no newly force-violating best plans. Recorded this
+  distinction and the missing load-bearing prerequisite task in `docs/RESULTS.md`.
+- Replay export exposed a Plotly mixed-3D/2D `add_hline` failure. Replaced that
+  call with an explicitly referenced line shape and added export to the full
+  pipeline regression. No simulation or benchmark logic changed.
+- Browser screenshots exposed cropped geometry with the default camera.
+  Added responsive perspective framing, a stacked scientific plot, and pixel
+  checks. Browser verification exercises actual geometry, frame changes, and
+  Play/Pause rather than accepting a nonempty page as sufficient.
+- Plotly rejects an interrupted animation promise on pause. The replay now owns
+  the button handler and handles that expected cancellation while surfacing
+  other failures. Desktop and narrow browser checks confirm Play/Pause works,
+  geometry stays in frame, and there are no page errors or network requests.
+- Added a regression that recomputes every summary metric from the archived
+  180 episode histories and checks terminal outcomes against physical state.
+- Final suites: 29 Python tests and 3 Rust tests pass. Strict Clippy, Rust format,
+  Ruff lint, and Python format checks pass. All tests ran locally on Apple M1.
+- The initial coordinate error was in RecoverLab's intervention code, not the
+  Rapier contribution. No existing PR or dependency source was changed.
