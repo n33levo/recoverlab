@@ -370,3 +370,29 @@
   same twenty diagnostic frames and two PNG/PDF figures. Media checksums, all
   PNG pixel checks, GIF-frame/animation checks, and both browser viewports pass.
   Final render and verification provenance are retained with compact evidence.
+
+## Independent data and external-method comparison
+
+- Selected Seattle Ultrasonics' raw Quantified Knife Project workbook after
+  checking available signals, controller code and licensing. It contains 523
+  identifiable physical cuts from 21 knives; all 523 import without rejection.
+  Reconstruct 117 out-of-order traces from their logged timestamps. Preserve
+  signed scale values and raw source row IDs; do not invent Newton conversion.
+- Keep slicing and push-cut recipes separate. Actual food properties, geometry,
+  preparation and initial logged height are confounded; this is constructed
+  recipe/execution discrepancy, not labeled historical failure detection.
+- Add three disjoint whole-knife folds, nominal-only fitting/calibration, and
+  canonical Isolation Forest, novelty LOF and One-Class SVM comparators. The
+  small DiSECt study remains a separate simulation comparison with known-speed
+  memory intact. Older sources and benchmark artifacts remain unchanged.
+- Freeze `EXTERNAL_MONITOR_PROTOCOL.md` and `configs/external-monitor.json`
+  before computing outcomes. Include prospective alarms, retrospective matched
+  false-alarm ROC analysis and paired whole-knife uncertainty, without tuning
+  on new test results or claiming external state-of-the-art performance.
+- Source tests cover chronological import, pinned-source tampering, whole-knife
+  disjointness, motion-family separation, original speed interpolation, causal
+  windows/descending selection, future-force and label poisoning, training-only
+  scaling, canonical estimator scores, abstentions, tied-score independent ROC,
+  paired cluster bootstrap, immutable outputs and a synthetic complete run.
+  Raw recordings stay in ignored local cache; no remote writes or new physical
+  trials. Real-data comparisons and independently recomputed evidence follow.

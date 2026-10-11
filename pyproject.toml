@@ -15,7 +15,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8,<10", "ruff>=0.9", "setuptools", "wheel", "playwright>=1.50,<2"]
+dev = ["pytest>=8,<10", "ruff>=0.9", "setuptools", "wheel", "playwright>=1.50,<2", "openpyxl==3.1.5"]
+benchmark = ["openpyxl==3.1.5"]
 
 [project.scripts]
 recoverlab = "recoverlab.cli:main"

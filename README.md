@@ -52,6 +52,12 @@ one of two nominal controls. Causal diagnostics, whole-recording calibration,
 explicit abstention, all outcomes, and a labeled recorded-data replay are included.
 This is inspection evidence, not robot-control or physical-safety validation.
 
+The [external comparison protocol](docs/EXTERNAL_MONITOR_PROTOCOL.md) adds
+523 independently collected physical cutting traces, whole-knife holdouts,
+Isolation Forest, novelty LOF and One-Class SVM comparisons, and matched-false-alarm
+diagnostics. This tests force-response inspection, not world-model or robot-policy
+superiority. The workbook reader needs `openpyxl==3.1.5` (the `benchmark` extra).
+
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
 ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for
