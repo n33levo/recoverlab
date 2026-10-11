@@ -26,6 +26,7 @@ def main():
     benchmark = commands.add_parser("benchmark-replay")
     benchmark.add_argument("dataset", type=Path)
     benchmark.add_argument("--output", type=Path, required=True)
+    benchmark.add_argument("--training-only", action="store_true")
     args = parser.parse_args()
     os.environ.setdefault("OMP_NUM_THREADS", "1")
     os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
@@ -50,7 +51,8 @@ def main():
     else:
         from .benchmarks import benchmark_replay
 
-        print(json.dumps(benchmark_replay(args.dataset, args.output), indent=2))
+        columns = ["features", "targets"] if args.training_only else None
+        print(json.dumps(benchmark_replay(args.dataset, args.output, columns=columns), indent=2))
 
 
 if __name__ == "__main__":

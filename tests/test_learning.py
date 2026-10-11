@@ -8,7 +8,7 @@ from datasets import Dataset, load_from_disk
 
 from recoverlab.controllers import decide
 from recoverlab.experiment import scenarios
-from recoverlab.learning import Memory, descriptor, features, targets
+from recoverlab.learning import Dynamics, Memory, descriptor, features, targets
 from recoverlab.simulator import ROOT
 
 
@@ -114,3 +114,31 @@ def test_controller_budget_counts_actual_rollouts_and_preserves_live_state(sim):
     assert 0 < details["planning_physics_steps"] <= 2 * 2 * 16
     assert sim.call("observe")["observation"] == observation
     assert action in ("pull", "peel_left", "peel_right", "probe", "unload", "stop")
+
+
+def test_training_column_projection_preserves_exact_predictions(sim):
+    before = sim.call("observe")["observation"]
+    rows = []
+    for action in ("pull", "peel_left", "peel_right", "probe", "unload"):
+        after = sim.evaluate([[action]])[0]["observation"]
+        rows.extend(
+            {
+                "before": before,
+                "after": after,
+                "features": features(before, action).tolist(),
+                "targets": targets(before, after).tolist(),
+            }
+            for _ in range(30)
+        )
+    dataset = Dataset.from_list(rows)
+    reference = Dynamics(13)
+    shuffled = dataset.shuffle(seed=7)
+    reference.model.fit(
+        np.asarray(shuffled["features"], dtype=np.float32),
+        np.asarray(shuffled["targets"], dtype=np.float32),
+    )
+    projected = Dynamics(13).fit(dataset)
+    np.testing.assert_array_equal(
+        reference.model.predict(np.asarray(dataset["features"])),
+        projected.model.predict(np.asarray(dataset["features"])),
+    )

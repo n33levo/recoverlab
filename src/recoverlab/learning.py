@@ -94,7 +94,9 @@ class Dynamics:
 
     def fit(self, dataset):
         x, y = [], []
-        for batch in dataset.shuffle(seed=7).iter(batch_size=128):
+        for batch in (
+            dataset.select_columns(["features", "targets"]).shuffle(seed=7).iter(batch_size=128)
+        ):
             x.extend(batch["features"])
             y.extend(batch["targets"])
         if not x:
