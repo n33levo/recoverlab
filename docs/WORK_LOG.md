@@ -260,3 +260,10 @@
   rather than adjusting predictions or calling its stop a success.
 - Updated older report interpretation with the newly discovered serialization
   limitation; preserved their raw numerical evidence and DiSECt results.
+- Final verification: 119 Python tests, six Rust tests, strict Clippy, both
+  formatters, Ruff, and whitespace checks pass. Captured the real command output.
+  The clean-source `.scratch/damage-04/` gallery contains three scientific
+  figures and a ten-frame recorded-geometry/forecast GIF. Desktop and narrow
+  checks pass for labels, nonblank frames, animation, links, errors, and overflow.
+  Render/browser provenance and checksums are retained with the compact evidence.
+  No remote, PR, robot trial, or research novelty claim was created.

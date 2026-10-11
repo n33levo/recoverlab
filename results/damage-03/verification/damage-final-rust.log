@@ -1,0 +1,13 @@
+    Finished `release` profile [optimized] target(s) in 0.40s
+     Running unittests sim/main.rs (target/release/deps/recoverlab_sim-24521223f0aaadf9)
+
+running 6 tests
+test tests::invalid_scenario_is_rejected ... ok
+test tests::stop_is_not_success_and_terminal_step_is_rejected ... ok
+test tests::tear_changes_connectivity_without_losing_mass ... ok
+test tests::damage_follows_load_paths_after_partial_cell_tearing ... ok
+test tests::speculative_load_matches_execution_after_repeated_tearing ... ok
+test tests::forks_and_restores_match_replay_across_damage_boundaries ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.93s
+

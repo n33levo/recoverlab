@@ -1,0 +1,442 @@
+{
+  "source_manifest": {
+    "config": {
+      "seeds": [
+        307,
+        401
+      ],
+      "counts": {
+        "train": 16,
+        "calibration": 8,
+        "test": 12
+      },
+      "lengths": {
+        "train": [
+          0.65,
+          0.75,
+          0.85
+        ],
+        "calibration": [
+          0.7,
+          0.8
+        ],
+        "test": [
+          0.6,
+          0.9
+        ]
+      },
+      "force_limits": [
+        10,
+        24
+      ],
+      "cut_steps": [
+        2,
+        5,
+        7
+      ],
+      "horizons": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "trees": 64,
+      "min_samples_leaf": 3,
+      "max_depth": 16,
+      "calibration_quantile": 0.9,
+      "verification_budget": 3,
+      "verification_change_probability": 0.2,
+      "verification_force_ratio": 0.8
+    },
+    "worker_sha256": "77fdb20bf2a2fe5339106f915c0911e7c1955763885c1ae9236b15050da378c8",
+    "source_sha256": "3f8108683819bea6269b1bd1d57145e40947d4da8c0bc598121b9e470371e8fe",
+    "git_commit": "5d723b7531aa05f68576476984bca8c7a51ec5f5",
+    "git_dirty": false,
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.13",
+    "versions": {
+      "datasets": "5.1.1.dev0",
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.0",
+      "scikit-learn": "1.9.1"
+    },
+    "faiss": {
+      "version": "1.15.1",
+      "compile_options": "OPTIMIZE DD ARM_NEON "
+    },
+    "sources": {
+      "rapier": {
+        "repository": "n33levo/rapier",
+        "revision": "064479a957b701c0ed1b906a92cbef1a8261f222",
+        "sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455",
+        "archive_sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455"
+      },
+      "datasets": {
+        "repository": "n33levo/datasets",
+        "revision": "bf62b636cd1ef26a35d11d2ff37c87ae8ebe81bc",
+        "sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d",
+        "archive_sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d"
+      },
+      "faiss": {
+        "repository": "n33levo/faiss",
+        "revision": "d34988ea59a005033405163e91767e75732146f7",
+        "sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+        "archive_sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+        "extension_sha256": "ef099e06e614bd3a7c5cfa55adc15062c2de45413ac856305212888fbd816fcd",
+        "build": "local source build"
+      }
+    }
+  },
+  "source": "/Users/neelmac1/Projects/opensource/recoverlab/runs/damage-02",
+  "render_commit": "90d24f4ce2da22c95776f94e9ec96c88324709d0",
+  "render_dirty": false,
+  "animations": {
+    "damage-branches": 10
+  },
+  "physical_trials": 0,
+  "progressive_source_manifest": {
+    "config": {
+      "seed_pairs": [
+        [
+          503,
+          307
+        ],
+        [
+          601,
+          401
+        ]
+      ]
+    },
+    "worker_sha256": "77fdb20bf2a2fe5339106f915c0911e7c1955763885c1ae9236b15050da378c8",
+    "source_sha256": "df2e7052bf38279f91bd9c4af85d3655223f9b24c920827749f659ba13af19ba",
+    "git_commit": "0159ad456981a8d3dda9402f3d4806d27fe6c971",
+    "git_dirty": false,
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.13",
+    "versions": {
+      "datasets": "5.1.1.dev0",
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.0",
+      "scikit-learn": "1.9.1"
+    },
+    "faiss": {
+      "version": "1.15.1",
+      "compile_options": "OPTIMIZE DD ARM_NEON "
+    },
+    "sources": {
+      "rapier": {
+        "repository": "n33levo/rapier",
+        "revision": "064479a957b701c0ed1b906a92cbef1a8261f222",
+        "sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455",
+        "archive_sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455"
+      },
+      "datasets": {
+        "repository": "n33levo/datasets",
+        "revision": "bf62b636cd1ef26a35d11d2ff37c87ae8ebe81bc",
+        "sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d",
+        "archive_sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d"
+      },
+      "faiss": {
+        "repository": "n33levo/faiss",
+        "revision": "d34988ea59a005033405163e91767e75732146f7",
+        "sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+        "archive_sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+        "extension_sha256": "ef099e06e614bd3a7c5cfa55adc15062c2de45413ac856305212888fbd816fcd",
+        "build": "local source build"
+      }
+    },
+    "parent_manifest": {
+      "config": {
+        "seeds": [
+          307,
+          401
+        ],
+        "counts": {
+          "train": 16,
+          "calibration": 8,
+          "test": 12
+        },
+        "lengths": {
+          "train": [
+            0.65,
+            0.75,
+            0.85
+          ],
+          "calibration": [
+            0.7,
+            0.8
+          ],
+          "test": [
+            0.6,
+            0.9
+          ]
+        },
+        "force_limits": [
+          10,
+          24
+        ],
+        "cut_steps": [
+          2,
+          5,
+          7
+        ],
+        "horizons": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "trees": 64,
+        "min_samples_leaf": 3,
+        "max_depth": 16,
+        "calibration_quantile": 0.9,
+        "verification_budget": 3,
+        "verification_change_probability": 0.2,
+        "verification_force_ratio": 0.8
+      },
+      "worker_sha256": "77fdb20bf2a2fe5339106f915c0911e7c1955763885c1ae9236b15050da378c8",
+      "source_sha256": "3f8108683819bea6269b1bd1d57145e40947d4da8c0bc598121b9e470371e8fe",
+      "git_commit": "5d723b7531aa05f68576476984bca8c7a51ec5f5",
+      "git_dirty": false,
+      "platform": "macOS-26.2-arm64-arm-64bit",
+      "machine": "arm64",
+      "python": "3.12.13",
+      "versions": {
+        "datasets": "5.1.1.dev0",
+        "numpy": "2.5.4",
+        "pyarrow": "26.0.0",
+        "scikit-learn": "1.9.1"
+      },
+      "faiss": {
+        "version": "1.15.1",
+        "compile_options": "OPTIMIZE DD ARM_NEON "
+      },
+      "sources": {
+        "rapier": {
+          "repository": "n33levo/rapier",
+          "revision": "064479a957b701c0ed1b906a92cbef1a8261f222",
+          "sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455",
+          "archive_sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455"
+        },
+        "datasets": {
+          "repository": "n33levo/datasets",
+          "revision": "bf62b636cd1ef26a35d11d2ff37c87ae8ebe81bc",
+          "sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d",
+          "archive_sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d"
+        },
+        "faiss": {
+          "repository": "n33levo/faiss",
+          "revision": "d34988ea59a005033405163e91767e75732146f7",
+          "sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+          "archive_sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+          "extension_sha256": "ef099e06e614bd3a7c5cfa55adc15062c2de45413ac856305212888fbd816fcd",
+          "build": "local source build"
+        }
+      }
+    },
+    "parent_checksums": {
+      "episodes.json.gz": "b6e5dd655c0148947db18c3571468dd76902ba743e5e453ba1933b7825e0e5d3",
+      "manifest.json": "14caa79c77127a4f001130f86b397bc34ce2acbcf42d31d6fe27e357075f4f97",
+      "scenarios.json": "e351d35fb6dbf4bf6b3c046f02b45f4ca73a01fd5e5ba5764e5dc8d30e380d53",
+      "seed-307/calibration-teachers.json.gz": "35c424fe87ae39857fbbf3b9ec6e5c05771ae9bb6fe8dc6895b4527af6060c28",
+      "seed-307/damage_branches.joblib": "578ef68319cd799536d28f68fbbcb9b5407e1219a88c2cce5c63312759902b81",
+      "seed-307/delta_model.joblib": "c94353bc99837ededb299bbfee4d27512b88982890b3d8df5e6f7ab8fdd9428b",
+      "seed-307/episode-test-000-adaptive_verification.json.gz": "0edfb0395ee1dec870a4b427a2e6e1150e43cc8bad434e1b9a05b68986c96062",
+      "seed-307/episode-test-000-always_three_verification.json.gz": "bfdf2ef8bc5bfae4a5544d8959212c636b9841cd8e0fba156b9010ec6b67e414",
+      "seed-307/episode-test-000-damage_branches.json.gz": "ef9eaed7b3c37a25c8501eb6584215f0e34a586553db377e9858a91061d142e6",
+      "seed-307/episode-test-000-delta_model.json.gz": "edec2a888d1d81641e90b40ddd549512d2463a3522fcc52e3a674fc3f54bb27c",
+      "seed-307/episode-test-000-force_threshold.json.gz": "c0d918afaf0d53c8031fd6388502a619e1642e1cd6862485c8a9ffd61a58520f",
+      "seed-307/episode-test-000-physics_eleven.json.gz": "30f670b906fc1818c5a74148c34fb94a2e1e4312ca61bf32c1a4344b7574df04",
+      "seed-307/episode-test-000-residual_model.json.gz": "32da74a0046274c414966b2f4de7f6ae073048cf139035824d892e9795b7cca5",
+      "seed-307/episode-test-001-adaptive_verification.json.gz": "c7f5c64a4fcde8f84e0f472c3e8431c33255c413374067699830120a9dd3fb79",
+      "seed-307/episode-test-001-always_three_verification.json.gz": "faa2bd5dde856dbd07b6f1a006965e90979ba5b6007a51e758ed5c5210a3ac3d",
+      "seed-307/episode-test-001-damage_branches.json.gz": "166105758a94bdd83ffbd9f41f3ff746f3f4be5f861c55598a2efa408f9e2b23",
+      "seed-307/episode-test-001-delta_model.json.gz": "f5a34b6d3541beeb3772d163da39505641107da0215000737c36604511f669ad",
+      "seed-307/episode-test-001-force_threshold.json.gz": "328e45ea6e92f387f12d56ae84addbba3b5a29f9ef5f0256d51bfea562ae45fc",
+      "seed-307/episode-test-001-physics_eleven.json.gz": "84ed180dcc9adb2ed1d9eb4fc8bf86d6137b993367c2832db8a40935723aa6ae",
+      "seed-307/episode-test-001-residual_model.json.gz": "0fac945039ed2b555e72a76fe60a97c1ffa42f0b015668d4ac4a0462763f5a3e",
+      "seed-307/episode-test-002-adaptive_verification.json.gz": "2926f73f546794ca0b61be4cf56ac8f00f9cd6dead89c65072f63288f8f28103",
+      "seed-307/episode-test-002-always_three_verification.json.gz": "da12561b67cfd0832fa10b6a9ed01081995c1651356631c0aedc25c717f9ff75",
+      "seed-307/episode-test-002-damage_branches.json.gz": "551a6aee27bbdf8e8344ec9f84c606e93226c51171766c26ea16d44b34f09bb5",
+      "seed-307/episode-test-002-delta_model.json.gz": "b46bcd42251b1e1428e234b96fa8b1c9167600b0a191de2d917b230e87acfe96",
+      "seed-307/episode-test-002-force_threshold.json.gz": "3ed896d9f2bee647196009a7f999af62a73f88a5e0b4d8115728b00cc54908ee",
+      "seed-307/episode-test-002-physics_eleven.json.gz": "435294c17e30404164402d8a9e5f8c0643affd2f352aa8b56435470c55e95d4c",
+      "seed-307/episode-test-002-residual_model.json.gz": "90bfb6db971af52a0c72662b015cecdbd933ca15bfc61d99c5d87fb569a2ef31",
+      "seed-307/episode-test-003-adaptive_verification.json.gz": "738aa62262bf55aa1054152b83cbfa646039861258efc39074999df3ec52117c",
+      "seed-307/episode-test-003-always_three_verification.json.gz": "673afd7554d4df46e850ebc753401461c122e87bcac1199020557b90a6fbaed8",
+      "seed-307/episode-test-003-damage_branches.json.gz": "a180b0545ba387d987816eaac739d93f374cf22e26e417a09620566153c36afc",
+      "seed-307/episode-test-003-delta_model.json.gz": "5f805db6d30adb7fcf6601fbe21ed9763128063317b1301e597bf28b508917c5",
+      "seed-307/episode-test-003-force_threshold.json.gz": "45ff48008757c1554387016bea2cddf77a725c4baa233412bbffebe39a458419",
+      "seed-307/episode-test-003-physics_eleven.json.gz": "91b03d7806a6c24a342bea1b72bbd8dbda329e05e71a279a065321ad299a05e1",
+      "seed-307/episode-test-003-residual_model.json.gz": "f1d73a51aa5342db53b990ab0875967f343e5238f288c8c34d84ef3f8e548a0e",
+      "seed-307/episode-test-004-adaptive_verification.json.gz": "aac60e38326b5c3181564dc4c72e57a034014ab4c5472806ad6120bba5cbaf84",
+      "seed-307/episode-test-004-always_three_verification.json.gz": "77933a109b6b64ca6f12289d09cf3c1a590a64b6118d1cf83f90e5f6d9ac5109",
+      "seed-307/episode-test-004-damage_branches.json.gz": "5cf5996999beffb0922c7d9eaad98554d94f3ad4dfbd38479a472edb8abb0084",
+      "seed-307/episode-test-004-delta_model.json.gz": "c602985b4acfebc68e60424e6c1348bb1b3ae25358e2002fb7b664ba7de9c8c2",
+      "seed-307/episode-test-004-force_threshold.json.gz": "66e61721b16e4dad02ed93be48acbe526b5077d9937827009e273ee868649378",
+      "seed-307/episode-test-004-physics_eleven.json.gz": "b6dd67ba967d5752af12474d2a6a734efcd7e1f3730c4e29b6ddd8f4c976391d",
+      "seed-307/episode-test-004-residual_model.json.gz": "81c6b2e1887fe563b7d4fd77dde1c38850967f912621f748ac9f683218e33b0b",
+      "seed-307/episode-test-005-adaptive_verification.json.gz": "41e560e206813f49eae27d7045a6d5023f59ba8414b91aa527e24da0fd4eff15",
+      "seed-307/episode-test-005-always_three_verification.json.gz": "138b73ce880a7836c7d9d12553cb27862da793f490b0b264f7b199efc1056ee0",
+      "seed-307/episode-test-005-damage_branches.json.gz": "4d7063c715569ffc12be275b5033fd5c64a28cf8e395387d8364019ebd715e68",
+      "seed-307/episode-test-005-delta_model.json.gz": "19195a0cc1b7d143cd9fcd27e41984612e052a4c152ad025d90325454a227ed7",
+      "seed-307/episode-test-005-force_threshold.json.gz": "09eb09ade7e20ed12569e666192700ef85153dd3a892bdc2fbadbcbfa320606f",
+      "seed-307/episode-test-005-physics_eleven.json.gz": "f899475c493f683905474b6319fba0e6b6e1b191b9be69b00367af40568300f5",
+      "seed-307/episode-test-005-residual_model.json.gz": "e1155c06f421dd5c55b165c262bc321b176e5b79935d871f2efcf249286be5e1",
+      "seed-307/episode-test-006-adaptive_verification.json.gz": "58b9f822fb25ace279c6c6696766704bdd4298f6ea2c1afcd41df10646ed9ad6",
+      "seed-307/episode-test-006-always_three_verification.json.gz": "9606754969637fb663a6a3f1ed0c4dfe86894a8af951ac10c3c04c86d7663a2e",
+      "seed-307/episode-test-006-damage_branches.json.gz": "610fde5ab81ec2a884e5ea9d0d5388813824415e84cf8a0c314ac0b7baaea253",
+      "seed-307/episode-test-006-delta_model.json.gz": "be8b0103ddfc15b5e98385a5687a346e3d3fcb42a0081fbb60e3746bf7b89dae",
+      "seed-307/episode-test-006-force_threshold.json.gz": "a9f696c8953709f82cf6a8967e3f9f5a3ed54adebc75b7ba826bef2723b055a3",
+      "seed-307/episode-test-006-physics_eleven.json.gz": "5ee6b9a1829683c1bc12b1e5a4929275cd00000d021daf619bd8fe3c048f4abc",
+      "seed-307/episode-test-006-residual_model.json.gz": "5aaad8c72c5b121c2c012e0f0b8e8985d99eb8e9e19cd201880235c5a6378858",
+      "seed-307/episode-test-007-adaptive_verification.json.gz": "f5b6f07c550ec03a35b49e8122108779cde33d459d72102929942165fe67d424",
+      "seed-307/episode-test-007-always_three_verification.json.gz": "1e2f018bc78d34f76b978e1172cfc5ee7514a60a7e8c5d65511c793e35f1062c",
+      "seed-307/episode-test-007-damage_branches.json.gz": "ea1daaad5ba5c7f772ba368e826c527612f876a85a046c0971f1bb410bc395e6",
+      "seed-307/episode-test-007-delta_model.json.gz": "3cf8bfaf68b3524fbaba12e0d4e835f38f4e4be632c6f7564c20e98022ce20f2",
+      "seed-307/episode-test-007-force_threshold.json.gz": "f5c7ae5691e48964932a31c1e2de1bf80985e259e5dd1c5bf8bb55fee9f50a7d",
+      "seed-307/episode-test-007-physics_eleven.json.gz": "2b7145fc76c3e3daf9ca3cb6bd1bfcbff25ab35c70a9e2d2f54194b0e44038e3",
+      "seed-307/episode-test-007-residual_model.json.gz": "704e4d339d87c853542b82bafacc4b1cc4b2d8efab64a02b318f43684933bd40",
+      "seed-307/episode-test-008-adaptive_verification.json.gz": "8598caa80c5ab759e14d24c29001479ba28a5772c8552d1a79ba5a5cbbfd3004",
+      "seed-307/episode-test-008-always_three_verification.json.gz": "1649047ee6c4bd8b97d1472ac2ad56fab5b7495925881eeb96260d1e0a145074",
+      "seed-307/episode-test-008-damage_branches.json.gz": "f8c6971b8d01f77b01d233ceb086485cdde2299053693a3a575c03b1bbbd6494",
+      "seed-307/episode-test-008-delta_model.json.gz": "ecdd3b8ef141e9638c3995010b16847d4dbae361922111a9b9bf924e7dfe98ca",
+      "seed-307/episode-test-008-force_threshold.json.gz": "d226f78168c2d5ae9e77d7c331d685286eaf03b389bc609c0b02c6e509c610a8",
+      "seed-307/episode-test-008-physics_eleven.json.gz": "cac12120f1868b7b6755b87914a18581c2acc065b15becca51bdd0585cfe4cef",
+      "seed-307/episode-test-008-residual_model.json.gz": "f38f712f6b9213b107ebc7b9e2fb9d1bba158c40e71ef0310ea3e19f5248b527",
+      "seed-307/episode-test-009-adaptive_verification.json.gz": "d102bfea07910bfa1d60303a138105ffe04733d610be3afa40c321f9ddc3c156",
+      "seed-307/episode-test-009-always_three_verification.json.gz": "bd9f3a6db52ea738e3207588790e83b07f07be061f73e27d0f3000d285c67712",
+      "seed-307/episode-test-009-damage_branches.json.gz": "eddf52af289e07b771cbf8d6bfb4eca147772f5f8237e77e746e0d1d8f041990",
+      "seed-307/episode-test-009-delta_model.json.gz": "1c19488a81e1ce28bd147258af6261ffaf9f69b8d14463305f0aba132a8238e1",
+      "seed-307/episode-test-009-force_threshold.json.gz": "78c24b5e6bf33eb904cdd60893f6d8d69f43a02e9d470e744c4791904d8e2a91",
+      "seed-307/episode-test-009-physics_eleven.json.gz": "dd0d1a71ad9fba4f4cf98986cf01690fc22a900b854adb614568dfebb17e116b",
+      "seed-307/episode-test-009-residual_model.json.gz": "2710bc2f5856ae6ca34c2f241c0262396188e3e15ea38753b2d512b987dabaca",
+      "seed-307/episode-test-010-adaptive_verification.json.gz": "1e706713fe88bbcb5190bcb3b079aa167beeea31db2cd0c19d53ad1a82cc6dcd",
+      "seed-307/episode-test-010-always_three_verification.json.gz": "c0debf31abd0078d881e2e507bb12650b1108d52d2c8a00588eabc9c3187ac2a",
+      "seed-307/episode-test-010-damage_branches.json.gz": "085354765376d890e3bcdc26afc62af11bb78f218579c751395d33c776bd0016",
+      "seed-307/episode-test-010-delta_model.json.gz": "858528cb575a98aeb7a5593f4d85dd6c180b89397eb2b394a878482f2617618d",
+      "seed-307/episode-test-010-force_threshold.json.gz": "ddc3fcf1fe724847237e3989a8edac29eceaf7b6a27ef0be64761108530b0dcd",
+      "seed-307/episode-test-010-physics_eleven.json.gz": "711b3f0abc52e73cf1ff07f07c2e8de9830368062a056b476d886ab162fcbbeb",
+      "seed-307/episode-test-010-residual_model.json.gz": "22dbd379815d215410d42c35b66709ae4226567a1b8c838cd5eb19a14ca419ef",
+      "seed-307/episode-test-011-adaptive_verification.json.gz": "4093d95b5d9a8e01f9b3eded7862f66f44384fab989e9105b30fecd3a6486a78",
+      "seed-307/episode-test-011-always_three_verification.json.gz": "5a315e1b7cb532b5127b1baa4ca228dbdcc73e662b8e96a682e0a80e38eeaba5",
+      "seed-307/episode-test-011-damage_branches.json.gz": "44c652b894f9293f8a48b5961fe835a3ab11a5502f722ec310fc5e318b30a678",
+      "seed-307/episode-test-011-delta_model.json.gz": "882f3a7031fd75707bb4da52b263db339c71a53d7a0778455940215f560e1bd0",
+      "seed-307/episode-test-011-force_threshold.json.gz": "5c4d61260e10ad4fcb8f0e628b4671e48f866cde2b3982d3bcefcb78f524f7cb",
+      "seed-307/episode-test-011-physics_eleven.json.gz": "42c2ddd8d3dd008024306bba41748acc7fc705a3c8afc2e9029f3da09c9e8e01",
+      "seed-307/episode-test-011-residual_model.json.gz": "9d8befbe0601579431775b1b8d301af02ee49a6d9e2fe780dd6d5e28b0b6534a",
+      "seed-307/fitting-rows.json.gz": "0e3774d0b87706f9ab5e703598bef449759bfba7a88547ff04300d3154d093f7",
+      "seed-307/residual_model.joblib": "f86ab5169d7ea9e8e9eb7d9905b157b6797553a7f2f6c55cdc46719492aca9ef",
+      "seed-307/test-teachers.json.gz": "7404937c9b3c18570f184e3037cf6ca864494de89b8f4933eba4e59fa4f2e068",
+      "seed-307/train-teachers.json.gz": "b4e90bf3d98fba55165b925b10773acd5520b22ed7b0a73aa6453ac685cad0c7",
+      "seed-307/transitions-calibration/data-00000-of-00001.arrow": "09358321dcc5d6e52b82f1920afd1257ffb9defe7f5a882b6c1b72be45cba41f",
+      "seed-307/transitions-calibration/dataset_info.json": "f2fee01dfa4381302aeb0a3b9183010671e8f1cb88610b2b0c0c513d03d028a6",
+      "seed-307/transitions-calibration/state.json": "6ceac552d5727d94f52c8d12af35663295f98e7027b620ffbbb5b8a41650a6ac",
+      "seed-307/transitions-train/data-00000-of-00001.arrow": "06800417f04438774df4c5be9d1ab548ce21f947699fabee3ad6f6c415bea639",
+      "seed-307/transitions-train/dataset_info.json": "f2fee01dfa4381302aeb0a3b9183010671e8f1cb88610b2b0c0c513d03d028a6",
+      "seed-307/transitions-train/state.json": "41872011d5346031b4b0a5efb296c313fe3f5b7836add236e5666adfacab783c",
+      "seed-307/windows.json.gz": "30b1714e5568a7bc3f5c51196cf97efaf08413d313d82b5863dee96cac21682c",
+      "seed-401/calibration-teachers.json.gz": "86d39ebd94b13c5bea878521af7a1325e70daf8b5b78520393c4968b88903819",
+      "seed-401/damage_branches.joblib": "cc8b53df04b224be5dd93458cc9130b2e77910a279d6a872f363deada79abc39",
+      "seed-401/delta_model.joblib": "6b00e0ad8779817b5c2db9828d89bca0c92b0c69b8e5aa1227c1aea955d91cbf",
+      "seed-401/episode-test-000-adaptive_verification.json.gz": "c82e7b9552a5647445626d7b4ba549b3535bf3c7a1ec322fde36d1a6b8f104e1",
+      "seed-401/episode-test-000-always_three_verification.json.gz": "c128c5e2a3e72826ea0b2777a771d3d46af4367a626de765ef8358713ddab2da",
+      "seed-401/episode-test-000-damage_branches.json.gz": "2625374362b0a869c350b51c1586f4e16ce06c424ad31a09bac4e38a7b190404",
+      "seed-401/episode-test-000-delta_model.json.gz": "bec1e42c8207f108d6e8bb2cd0798de1aa811724e4264062236213f10ce2567a",
+      "seed-401/episode-test-000-force_threshold.json.gz": "28fd1a0d11bfd6fac151f48cf7dd0edcd422e1f61dc54ce3a72788abb161b822",
+      "seed-401/episode-test-000-physics_eleven.json.gz": "afb3cc4e260c96db9f90ac83c06ee8fcd14aa489d6a54ddb7a9426e94ef55e67",
+      "seed-401/episode-test-000-residual_model.json.gz": "3cfa236edd54beb7aca6413b554c6f85cdc42e4bd75137a7a61749917c47dba0",
+      "seed-401/episode-test-001-adaptive_verification.json.gz": "49d547eedcd25854dfe6b0f363945885dec00b0288589dd8a4ae5a5126f5fd99",
+      "seed-401/episode-test-001-always_three_verification.json.gz": "f9988815921814031fdcf121f578827829f00efef5528ced877462c4a690cebe",
+      "seed-401/episode-test-001-damage_branches.json.gz": "4e653199ede58cdd429026f2fef73ba3496a1589bfca76d6c5cc54a6195c9b7e",
+      "seed-401/episode-test-001-delta_model.json.gz": "869d1bcca6be4e2ef8b730d7ff1e183c712f35078cdfe1a889f6e771294290ce",
+      "seed-401/episode-test-001-force_threshold.json.gz": "746e97b42fe37602fa1955db789ef84d6735b5385b219772437d01d3a60b24f8",
+      "seed-401/episode-test-001-physics_eleven.json.gz": "651b8fce87c6120a8aab637b1e7749ef4a2aea4472152630b12e3738e17b10e4",
+      "seed-401/episode-test-001-residual_model.json.gz": "0b521e5529d7dc60e36c2810fc5362151e4411abfcb25e2a30cf15335d0285de",
+      "seed-401/episode-test-002-adaptive_verification.json.gz": "4f5dc7f58a0354d87fe6e82838f786abfa439b6a8e12b09f570e63af3a951017",
+      "seed-401/episode-test-002-always_three_verification.json.gz": "ee806ee93f5ec2d5e1069919ef116ec3d1650374592ee3a16a1f0a7f079dbe6b",
+      "seed-401/episode-test-002-damage_branches.json.gz": "c972728c595c8fb9b14d1a7713a72d86656741a8d3aabd2f49c02b642272173e",
+      "seed-401/episode-test-002-delta_model.json.gz": "7d613cf92f9d2e41b686f0896ab1a5b01fda15e79c69368a03204afc64f7e10a",
+      "seed-401/episode-test-002-force_threshold.json.gz": "2baad11d71258aab42e67862f023430640cea2237a48970ba7dc24f692840475",
+      "seed-401/episode-test-002-physics_eleven.json.gz": "10c53bc65ae7b450da41f08bd58d11405ba63450b016d2c0a0df730058f06f29",
+      "seed-401/episode-test-002-residual_model.json.gz": "42982b49686b170f804e2623708c73321f8d85c8bfb007aa7f5d3fee2cf8a19b",
+      "seed-401/episode-test-003-adaptive_verification.json.gz": "d6a2a1d52d927d8a9354d7cca6c969122f64d3a7ec268177d8681ff5a78583c9",
+      "seed-401/episode-test-003-always_three_verification.json.gz": "a3caddaddc373d6635eaeef1a2f5b853a6dee3edfbc408f78dd714cb16d044de",
+      "seed-401/episode-test-003-damage_branches.json.gz": "82e9a0c9487ea24002d89524a299282361a5305bb526b8f2de4393e235388724",
+      "seed-401/episode-test-003-delta_model.json.gz": "c5e697c106b5e594349941d0ef75558697258ba32cb642750683a9bd8bbc1cf6",
+      "seed-401/episode-test-003-force_threshold.json.gz": "4fcf7d2840e396f2a4cb9a0d5ade3ea945a7e3cfb553110afc57af18fd0d368f",
+      "seed-401/episode-test-003-physics_eleven.json.gz": "3a8c0f9a7e03d493942af857ed982a74414bbd821eb66b2df45c50b95af4e837",
+      "seed-401/episode-test-003-residual_model.json.gz": "33c9e05de6abf087ecc6d9922b808be2a1060cdeacf716fa22c78d0a9e88b1af",
+      "seed-401/episode-test-004-adaptive_verification.json.gz": "e3607886204bf4f8a389c57f42f46460346116707b23df068c3186c9b7c91e72",
+      "seed-401/episode-test-004-always_three_verification.json.gz": "130719cfe2aae166ff95eba28cce5add68c7454b8ee70130fc30ccc74a27f2c8",
+      "seed-401/episode-test-004-damage_branches.json.gz": "bebc9bd058aa3bef3de2d6e2b11990591925f095f1a5225863542e488564d6a7",
+      "seed-401/episode-test-004-delta_model.json.gz": "c63e4446534c6433603540dae4bad30645637218578cc6762957f5b1f8995244",
+      "seed-401/episode-test-004-force_threshold.json.gz": "3bce5ef147d34fc4fff15df6c5a142b8ca5c8a919bfc8aa49d2db8ee08a53552",
+      "seed-401/episode-test-004-physics_eleven.json.gz": "d98beb87eec81879385a8d354b3d41e1ba5c8e3fc6ad987ab3c2c61fdd92c687",
+      "seed-401/episode-test-004-residual_model.json.gz": "57106d5dc7a6b39ce09242960511db309d25cda9253949f7e8227c2ae896a12e",
+      "seed-401/episode-test-005-adaptive_verification.json.gz": "8c53773e803dbd31dd780c9b665d95f24fb0545e1b8dee868933c2e2ac26df16",
+      "seed-401/episode-test-005-always_three_verification.json.gz": "3ed916166f341dc2efb98e5555cb4b636c21b54492229ea5ff6e4abb5ac5cadf",
+      "seed-401/episode-test-005-damage_branches.json.gz": "1e136ad826397acd484c70b90ce69dffdc7b55d4f00daab59181bd2901e24d3a",
+      "seed-401/episode-test-005-delta_model.json.gz": "0ab8b4a06d9e1e9c2636f9718633ae3480b86f52309a4ad4032ad4a150cac003",
+      "seed-401/episode-test-005-force_threshold.json.gz": "6d50154bd0330a040384e294abc4e800c431df85cd3d7080a4b7bfb15aad92cc",
+      "seed-401/episode-test-005-physics_eleven.json.gz": "eb19671aa58c8c170df44f2190d39618be90be68eb9ad253723673d362c7d721",
+      "seed-401/episode-test-005-residual_model.json.gz": "4106b06ecba040387ad42cf5be9f5abf595dcac3c15651d5d77549d0221018cb",
+      "seed-401/episode-test-006-adaptive_verification.json.gz": "521520d4afee48f1ae1ebc18c6182d26bbd62747cc3a5b5392619318e7440347",
+      "seed-401/episode-test-006-always_three_verification.json.gz": "ca6f2d074031ef560b743b4332dc450da68dff677d905b6b6d177318601bf099",
+      "seed-401/episode-test-006-damage_branches.json.gz": "8e1ff25fec3f809906035c318ec74e432a468d83863769c94b76da1a37c282bd",
+      "seed-401/episode-test-006-delta_model.json.gz": "63df24717227b745ea566332aed87b9339351d29a03c7ac2c7f4bcadbf2494a2",
+      "seed-401/episode-test-006-force_threshold.json.gz": "4b986cd544c4ce14eb818ec50376521661560943e0801da859c285d86df333de",
+      "seed-401/episode-test-006-physics_eleven.json.gz": "3e34379b140a1aa1133b489f32f8402603fab1326fb9ba31cb0d626a30a17ed4",
+      "seed-401/episode-test-006-residual_model.json.gz": "9f6eec1fa46a798f75f0685e715f35c7bc4c6f67d99096f5dabfb6cbace15104",
+      "seed-401/episode-test-007-adaptive_verification.json.gz": "9fce3e09c3a5a20fb7f6a6078ec4b49aff26863b050b95d8ccdf44b92179c84a",
+      "seed-401/episode-test-007-always_three_verification.json.gz": "9b8639e1881bbad01326b04220e8c494af9693b2a0f375decad3b99104ef3f65",
+      "seed-401/episode-test-007-damage_branches.json.gz": "02bd5e04b5784a8d0aeb1b0fb711cd28674663487d7d930ac6accdd21fe7932d",
+      "seed-401/episode-test-007-delta_model.json.gz": "b148926a0fdf0cb291ac71dece6b86e0935c68b526d5455562879b3b9ada196a",
+      "seed-401/episode-test-007-force_threshold.json.gz": "c78c278fa00b1c6b9d583db2810a452d24429218f28034a34403ce825c00f1fd",
+      "seed-401/episode-test-007-physics_eleven.json.gz": "084f43abaf443efa14a8938e1e80c18b49fac1bcf15a1a34b9de1e1c3dce4671",
+      "seed-401/episode-test-007-residual_model.json.gz": "a0e856d742b7a52cdd2cd7d2543aab72ab420e84feec4eee1dbda9024052f675",
+      "seed-401/episode-test-008-adaptive_verification.json.gz": "550e2ceade91145a4b382f6b4840aa2d791953efefa569a7041d7c2fef513694",
+      "seed-401/episode-test-008-always_three_verification.json.gz": "813b04adf49f6600b25e5b8c3d149454d8c075e0e71a9e6d09fa0e5e1e6cd5d9",
+      "seed-401/episode-test-008-damage_branches.json.gz": "ad12d5cb426da27b3e371657dee7fd543baeb587abd0c848fb54d8d35be1eac0",
+      "seed-401/episode-test-008-delta_model.json.gz": "429a3968439dc285276da38414ce3aebee3554d0c635fdc6c7353233d6fe75b7",
+      "seed-401/episode-test-008-force_threshold.json.gz": "1906e019bfd24e5d723e780aac8c9bc8be79162b3d54701dbb72ee90ae4138be",
+      "seed-401/episode-test-008-physics_eleven.json.gz": "324468c8887e14f09df86f7c8c69472728a2e30258aebc1d0a604e0a17ba75f5",
+      "seed-401/episode-test-008-residual_model.json.gz": "af9ebba21c6f3f9ff14fb011f52dff7a1f283c1d84373dcc1f58db5a4722515a",
+      "seed-401/episode-test-009-adaptive_verification.json.gz": "611b751b916676e0dd2eb8bb25e6bc2012929d8ea05a469d3bc07973e15bd1da",
+      "seed-401/episode-test-009-always_three_verification.json.gz": "d097d6c1e80b27afd82174c5596f7349c2ba921a6f20f8498bed7b20052c086d",
+      "seed-401/episode-test-009-damage_branches.json.gz": "c546056138950cbc4aafe7cb7a119315bd7d98107631d000ab18696a201efb35",
+      "seed-401/episode-test-009-delta_model.json.gz": "6dc6539e2eb755bf77a984239995924bce54575e318970251706fd4e63604d05",
+      "seed-401/episode-test-009-force_threshold.json.gz": "83d0a5d501abb1736b2bb4277b56f4fd6c3a44020ca54d804c5c7ca8b84334f5",
+      "seed-401/episode-test-009-physics_eleven.json.gz": "4b58e33493be31d8a5f70f684607b3cf8432268b80bc14365be0e93c7091e309",
+      "seed-401/episode-test-009-residual_model.json.gz": "5ca369fe4e7b8bdba7da80c63c5c615cc24f17b729a2e49b75319e54c1a5fa58",
+      "seed-401/episode-test-010-adaptive_verification.json.gz": "073bb03af454d36dbb1ef8c5181707a7f627939cf3dc25d4da0967175883e15e",
+      "seed-401/episode-test-010-always_three_verification.json.gz": "446de741b59d1c2e6abbda7d13156cce719b84dbef1f41daa2b8fcef471eb84c",
+      "seed-401/episode-test-010-damage_branches.json.gz": "c58c4fac6e2f83950f9b308dc640166dc9317dfe521b0b83b16c144dbe2e35dd",
+      "seed-401/episode-test-010-delta_model.json.gz": "04861dc88d5c5fdcae9a9303fbb3cc0b9a334dd67f6cbf9727ce3bef2c22dbac",
+      "seed-401/episode-test-010-force_threshold.json.gz": "7bc7193939bac4ccb68c8d2a27b92be687d45b2a8acf90ea1a606936e393d626",
+      "seed-401/episode-test-010-physics_eleven.json.gz": "8b4683cb5c131c6495a6b3137342aad982edd183a812ae892e62353371d6d23e",
+      "seed-401/episode-test-010-residual_model.json.gz": "6742506dccc845f9e2be467e76fc5cd4d8df5be292d0ea7194708befc661a857",
+      "seed-401/episode-test-011-adaptive_verification.json.gz": "6ed9b5e077cae9f2b28d51fd79415aee58f0d6328b6998901f5dc0871bb0fa9d",
+      "seed-401/episode-test-011-always_three_verification.json.gz": "db5095b74c9cc77ced5ce5a5f718a5a4fc15d267e25650e37d33fc7b1fadb6f9",
+      "seed-401/episode-test-011-damage_branches.json.gz": "1d1d5701516f6b3815da5ebae0cc4bccb60c13de8472a0306fbea1283af842e8",
+      "seed-401/episode-test-011-delta_model.json.gz": "59ae0e1129919cf9b5824151529df8a0fdc764959ed05dfa16c9cd315b190e0d",
+      "seed-401/episode-test-011-force_threshold.json.gz": "f68c2c01b608ca295c0b8d3c91c808ce06bed6df6ef78796cff299fd959650f0",
+      "seed-401/episode-test-011-physics_eleven.json.gz": "c707e149ac7320ebd36a4f30c613759be6a090dd202e5a96212fa1e5451b0627",
+      "seed-401/episode-test-011-residual_model.json.gz": "b0085e56bc13680fb40f470d8d169be4a20b4a46a6921f217e5df1f240c7e4f6",
+      "seed-401/fitting-rows.json.gz": "148f4d1c629da96cc79c6a577b7822130ac940389bab7ab8e2b14c3f34f928bd",
+      "seed-401/residual_model.joblib": "fbbe3f4d35eed564f6a7226f3db36a29cdde9e8ef78646676598d6bfc0754578",
+      "seed-401/test-teachers.json.gz": "f54e8b7d1b93c573a06791af8e2d0cf8917a94e56b3545a119ec720f9f59cebf",
+      "seed-401/train-teachers.json.gz": "27037b9200e7fb4a71f88a86c1df319e171f370cafe7b447dad6ad7175347ff6",
+      "seed-401/transitions-calibration/data-00000-of-00001.arrow": "ca963be8a97b32637195478f2e2740d6e06a0696dc23f98fe70d2f6c3fafc341",
+      "seed-401/transitions-calibration/dataset_info.json": "f2fee01dfa4381302aeb0a3b9183010671e8f1cb88610b2b0c0c513d03d028a6",
+      "seed-401/transitions-calibration/state.json": "de62446e3a714cc77c7353744b3229aac043f29088bb9fadd1d86075f14a47a3",
+      "seed-401/transitions-train/data-00000-of-00001.arrow": "542b5638db6a4477a4a26652c02c89510c16df1691915bf735413242fabe78a1",
+      "seed-401/transitions-train/dataset_info.json": "f2fee01dfa4381302aeb0a3b9183010671e8f1cb88610b2b0c0c513d03d028a6",
+      "seed-401/transitions-train/state.json": "6aca86317f0e3f37458ec65bbb059a47a19a83341a0a3c18173e17a0b473da90",
+      "seed-401/windows.json.gz": "6a9469fba3787b09e019fc8f2192fddfbb06361a1eaa3dd7ac996e9b73366eca",
+      "summary.json": "0dce3f6028b37dae10a619ea59a5691f1a2f1b891af1e73bb4e3d2af62acb56e"
+    }
+  }
+}

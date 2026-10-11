@@ -106,3 +106,19 @@ OMP_NUM_THREADS=1 .venv/bin/python scripts/run_progressive_study.py --parent run
 
 Completed outputs are immutable. The progressive comparison verifies the parent
 checksums and worker hash and uses its recorded models unchanged.
+
+## Verification and visuals
+
+Final checks passed: 119 Python tests, six Rust tests, strict Clippy, Rust
+formatting, Ruff lint/format, and whitespace checks. The progressive audit
+replayed all 96 episodes/860 actions and checked 800 executed verified first
+steps with zero mismatches. There are no physical trial results.
+
+The local gallery is `.scratch/damage-04/index.html`: three PNG/PDF figures and
+a ten-frame GIF from actual, replay-checked Rapier geometry with separately
+labeled one-action model forecasts. Rendering started from clean source
+`90d24f4`. Desktop 1440x900 and narrow 390x844 checks passed: four labeled images,
+all GIF frames retained and nonblank, visible animation, valid local links,
+no horizontal overflow, browser errors, or network requests. Numeric results
+are untouched by rendering. Receipts are in
+`results/damage-03/verification/`; large local media remain ignored by Git.
