@@ -175,3 +175,36 @@
   overflow. Inspected screenshots and final figures for label/legend placement.
 - Preserved compact receipts in `results/capture-02/` and the media in local
   `.scratch/`. Physical trials remain zero. No remote or PR was created.
+
+## Recursive world-state prediction and external decisions
+
+- Wrote `PREDICTION_PROTOCOL.md` and frozen model/evaluation settings before
+  fitting or viewing the new evaluation results. Source recordings had already
+  been visualized; described holdouts as fitting holdouts, not unseen-to-everyone.
+- Added a separate 22-variable reduced-state transition model. It updates all
+  dynamic inputs recursively, with known gripper motions and explicit load,
+  attachment, and torn-cell projections. It predicts neither video/full meshes
+  nor physical terminal flags. Kept the original action-ranking model unchanged.
+- Causal and recurrent-input tests prove that forecasts do not read future
+  observations; all five deterministic command updates match the real worker.
+  Metric tests check millimeter/newton units and attachment scores by hand.
+- DiSECt logs cannot provide arbitrary changed-motion or extraction outcomes.
+  Built a causal continue/stop suggestion adapter instead. Reused the existing
+  80% force-threshold rule, held out whole recordings, separated calibration,
+  and counted false stops, missed crossings, progress, and warning lead time.
+- Frozen source `b269292` replay-verified all 360 held-out Rapier episodes and
+  evaluated all nine DiSECt records. Retained 37,624 method/window records and
+  all 27 recording/limit cases, plus original signed force CSV bytes.
+- Recursive matched-start position error grows from 3.92 to 30.23 mm over one
+  to eight actions, below constant velocity's 219.81 mm at eight. Load error at
+  eight is slightly worse than persistence. Kept that failure and cut-phase errors.
+- Learned nominal-50-ms peak-force MAE is 1.88 N versus linear's 5.10 N on held-out
+  speeds, and 3.06 versus 5.98 N on transfer records. Learned and 80% threshold
+  guards both yield 23 early warnings and three false stops. Learned suggestions
+  happen later, trading shorter warning lead for more recorded progress.
+- Added evidence tests that reconstruct every drift error/macro average and
+  every forecast target/first-stop result from retained predictions and original
+  SHA-verified source CSVs. The two evidence tests pass.
+- Scientific visuals label actual geometry separately from model pose, mark
+  unmodeled blade events, expose empty cohorts, and show force limits in range.
+  Rendering changes do not alter the frozen numeric evaluation.

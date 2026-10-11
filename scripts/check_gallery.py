@@ -17,8 +17,11 @@ def main():
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((args.gallery / "manifest.json").read_text())
-    frames = {row["label"]: row["frames"] for row in manifest["recordings"]}
-    frames["disect-cylinder-cutting"] = manifest["external_summary"]["motion_frames"]
+    if "recordings" in manifest:
+        frames = {row["label"]: row["frames"] for row in manifest["recordings"]}
+        frames["disect-cylinder-cutting"] = manifest["external_summary"]["motion_frames"]
+    else:
+        frames = {"recursive-model-drift": manifest["gif_frames"]}
     for name, count in frames.items():
         with Image.open(args.gallery / f"{name}.gif") as gif:
             assert gif.n_frames == count, f"{name}: recorded frame count mismatch"

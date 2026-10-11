@@ -68,7 +68,7 @@ def drift_figure(summary, output):
         "crossing_scheduled_cut",
         "after_scheduled_cut",
     ]
-    labels = ["No scheduled cut", "Before cut", "Crossing cut", "After cut"]
+    labels = ["No scheduled cut", "Before cut\n(no 4-action windows)", "Crossing cut", "After cut"]
     for axis, (metric, title) in zip(axes, metrics[1:], strict=True):
         for method in ("recursive_model", "observed_one_step"):
             row = next(r for r in summary["rows"] if r["method"] == method and r["horizon"] == 4)
@@ -151,7 +151,7 @@ def cutting_figures(summary, directory, output):
         axis.plot(times, prediction, color=color, label=title, linewidth=1.1)
     axis.set(
         xlabel="Decision time in published recording (s)",
-        ylabel="Future 50 ms peak knife force (N)",
+        ylabel="Future ~50 ms peak knife force (N)",
         title="Held-out 55 mm/s cylinder/cucumber record | calibration on 65 mm/s",
     )
     axis.grid(alpha=0.15)
@@ -223,7 +223,8 @@ def drift_animation(example, destination):
         angle_error = abs(actual[index]["angle"] - predicted[index]["angle"]) * 180 / np.pi
         scene.set_title(
             f"Action {index} | actual t = {times[index]:.3f} s | position error = {error:.1f} mm\n"
-            f"Angle error = {angle_error:.1f} deg | actual attachments: {actual[index]['connected']}",
+            f"Angle error = {angle_error:.1f} deg | "
+            f"actual attachments: {actual[index]['connected']}",
             fontsize=11,
         )
         scene.grid(alpha=0.15)

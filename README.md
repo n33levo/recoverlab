@@ -23,6 +23,12 @@ For labeled GIFs, benchmark figures, and the published DiSECt cutting-data
 reference, see [data selection and visual records](docs/DATA_AND_VISUALS.md).
 Generated captures live in the local `.scratch/` directory.
 
+The [recursive prediction and external decision evaluation](docs/PREDICTION_RESULTS.md)
+adds a 22-variable state dynamics model, held-out 1/2/4/8-action drift measurements,
+and causal force forecasts/stop suggestions on nine published DiSECt recordings.
+The learned model improves position and external-force forecasts in these tests;
+long-horizon load error and false-stop counts still expose limitations.
+
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
 ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for
