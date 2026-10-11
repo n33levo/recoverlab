@@ -1,6 +1,5 @@
 """Paired interventions distinguish plan invalidation from a merely different graph."""
 
-import hashlib
 import json
 from pathlib import Path
 
@@ -8,18 +7,18 @@ import numpy as np
 
 from .experiment import TEACHER_SEQUENCES, write_json
 from .learning import cost, descriptor
-from .simulator import ROOT, Simulator
+from .simulator import Simulator, worker_for_run
 
 
 def audit(run):
     run = Path(run)
-    expected = json.loads((run / "manifest.json").read_text())["worker_sha256"]
-    with (ROOT / "target/release/recoverlab-sim").open("rb") as binary:
-        if hashlib.file_digest(binary, "sha256").hexdigest() != expected:
-            raise ValueError("Audit requires the experiment's compiled worker")
+    worker = worker_for_run(json.loads((run / "manifest.json").read_text()))
+    destination = run / "invalidation-audit.json"
+    if destination.exists():
+        raise FileExistsError(destination)
     definitions = json.loads((run / "scenarios.json").read_text())["test"]
     rows = []
-    with Simulator() as sim:
+    with Simulator(worker) as sim:
         for scenario in definitions:
             parameters = {**scenario["parameters"], "damage_step": None}
             observation = sim.reset(parameters)
@@ -67,8 +66,5 @@ def audit(run):
         "plans_became_suboptimal": sum(r["regret_after_damage"] > 1e-4 for r in valid),
         "rows": rows,
     }
-    destination = run / "invalidation-audit.json"
-    if destination.exists():
-        raise FileExistsError(destination)
     write_json(destination, result)
     return result

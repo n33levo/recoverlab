@@ -22,7 +22,7 @@ def decide(simulator, observation, controller, rng, *, model=None, memory=None, 
     }
     if controller not in CONTROLLERS:
         raise ValueError(f"Unknown controller: {controller}")
-    if not 1 <= budget <= 6:
+    if type(budget) is not int or not 1 <= budget <= 6:
         raise ValueError("budget must be between 1 and 6")
     if controller == "force_threshold":
         action = "stop" if observation["force"] >= 0.8 * observation["force_limit"] else "pull"

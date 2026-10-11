@@ -1,6 +1,5 @@
 """Render recorded actions against the same worker and check the replayed outcome."""
 
-import hashlib
 import json
 from collections import Counter
 from pathlib import Path
@@ -9,7 +8,7 @@ import numpy as np
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-from .simulator import ROOT, Simulator
+from .simulator import Simulator, worker_for_run
 
 
 def surface(geometry):
@@ -72,11 +71,7 @@ def traces(observation):
 def render(run, scenario_id, controller, budget=3):
     run = Path(run)
     manifest = json.loads((run / "manifest.json").read_text())
-    worker_digest = hashlib.file_digest(
-        (ROOT / "target/release/recoverlab-sim").open("rb"), "sha256"
-    ).hexdigest()
-    if worker_digest != manifest["worker_sha256"]:
-        raise ValueError("Replay requires the same compiled worker as the recorded experiment")
+    worker = worker_for_run(manifest)
     episodes = json.loads((run / "episodes.json").read_text())
     matches = [
         e
@@ -89,7 +84,7 @@ def render(run, scenario_id, controller, budget=3):
         raise ValueError("Select one recorded scenario and controller")
     episode = matches[0]
     observations = []
-    with Simulator() as sim:
+    with Simulator(worker) as sim:
         sim.reset(episode["scenario"])
         observations.append(sim.call("observe", geometry=True)["observation"])
         for entry in episode["history"]:
@@ -101,6 +96,8 @@ def render(run, scenario_id, controller, budget=3):
             ):
                 raise RuntimeError("Replay differs from the recorded outcome or connectivity")
             np.testing.assert_allclose(observation["shape"], expected["shape"], atol=1e-6)
+            for field in ("force", "max_force", "position", "angle", "simulation_time"):
+                np.testing.assert_allclose(observation[field], expected[field], atol=1e-6)
             observations.append(observation)
     figure = make_subplots(
         rows=2,

@@ -26,6 +26,9 @@ def main():
     deps = ROOT / ".deps"
     deps.mkdir(exist_ok=True)
     pins = json.loads((ROOT / "dependencies.json").read_text())
+    previous = (
+        json.loads((deps / "sources.json").read_text()) if (deps / "sources.json").exists() else {}
+    )
     evidence = {}
     for name, pin in pins.items():
         archive = deps / f"{name}-{pin['revision']}.tar.gz"
@@ -43,6 +46,8 @@ def main():
         if digest != pin["sha256"]:
             raise RuntimeError(f"Checksum mismatch for {name}")
         evidence[name] = {**pin, "archive_sha256": digest}
+        if args.sources_only and previous.get(name, {}).get("archive_sha256") == digest:
+            evidence[name] = {**previous[name], **evidence[name]}
         destination = deps / name
         if not destination.exists():
             with tarfile.open(archive) as source:

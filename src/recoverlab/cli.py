@@ -20,6 +20,12 @@ def main():
     replay.add_argument("--budget", type=int, default=3)
     audit_parser = commands.add_parser("audit")
     audit_parser.add_argument("run", type=Path)
+    validation = commands.add_parser("validate")
+    validation.add_argument("--config", type=Path, default=Path("configs/stress.json"))
+    validation.add_argument("--output", type=Path, required=True)
+    benchmark = commands.add_parser("benchmark-replay")
+    benchmark.add_argument("dataset", type=Path)
+    benchmark.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     os.environ.setdefault("OMP_NUM_THREADS", "1")
     os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
@@ -32,11 +38,19 @@ def main():
         from .replay import render
 
         print(render(args.run, args.scenario, args.controller, args.budget))
-    else:
+    elif args.command == "audit":
         from .audit import audit
 
         result = audit(args.run)
         print(json.dumps({k: v for k, v in result.items() if k != "rows"}, indent=2))
+    elif args.command == "validate":
+        from .validation import validate
+
+        print(json.dumps(validate(json.loads(args.config.read_text()), args.output), indent=2))
+    else:
+        from .benchmarks import benchmark_replay
+
+        print(json.dumps(benchmark_replay(args.dataset, args.output), indent=2))
 
 
 if __name__ == "__main__":

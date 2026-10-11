@@ -22,6 +22,7 @@ struct Scenario {
     max_steps: usize,
     damage_step: Option<usize>,
     damage_side: usize,
+    timestep_divisor: usize,
 }
 
 impl Default for Scenario {
@@ -36,6 +37,7 @@ impl Default for Scenario {
             max_steps: 24,
             damage_step: None,
             damage_side: 0,
+            timestep_divisor: 1,
         }
     }
 }
@@ -60,6 +62,9 @@ impl Scenario {
         if self.max_steps == 0 || self.max_steps > 100 || self.damage_side > 1 {
             return Err("invalid max_steps or damage_side".into());
         }
+        if ![1, 2, 4].contains(&self.timestep_divisor) {
+            return Err("timestep_divisor must be 1, 2, or 4".into());
+        }
         if self
             .damage_step
             .is_some_and(|s| s == 0 || s > self.max_steps)
@@ -77,7 +82,6 @@ struct Environment {
     payload: RigidBodyHandle,
     gripper: RigidBodyHandle,
     anchors: [RigidBodyHandle; 2],
-    retainers: [SoftBodyHandle; 2],
     position: [f32; 3],
     angle: f32,
     step: usize,
@@ -95,7 +99,7 @@ impl Environment {
         scenario.validate()?;
         let mut world = PhysicsWorld::new();
         world.gravity = Vector::ZERO;
-        world.integration_parameters.dt = DT;
+        world.integration_parameters.dt = DT / scenario.timestep_divisor as f32;
         world.integration_parameters.num_solver_iterations = SUBSTEPS;
         world.integration_parameters.soft_bodies.max_extra_substeps = 0;
         let gripper = world
@@ -124,7 +128,6 @@ impl Environment {
             world.bodies.insert(RigidBodyBuilder::fixed()),
             world.bodies.insert(RigidBodyBuilder::fixed()),
         ];
-        let mut handles = Vec::new();
         for (side, anchor) in anchors.iter().enumerate() {
             let sign = if side == 0 { -1.0 } else { 1.0 };
             let center = sign * (0.2 + scenario.length / 2.0);
@@ -160,7 +163,6 @@ impl Environment {
                     body.attach_particle(i, *anchor, &world.bodies);
                 }
             }
-            handles.push(handle);
         }
         let initial_mass = world.soft_bodies.iter().map(|(_, b)| b.mass()).sum();
         let mut result = Self {
@@ -169,7 +171,6 @@ impl Environment {
             payload,
             gripper,
             anchors,
-            retainers: [handles[0], handles[1]],
             position: [0.0; 3],
             angle: 0.0,
             step: 0,
@@ -181,7 +182,7 @@ impl Environment {
             outcome: "running".into(),
             initial_mass,
         };
-        for _ in 0..8 {
+        for _ in 0..8 * result.scenario.timestep_divisor {
             result.world.step();
         }
         result.validate()?;
@@ -212,20 +213,30 @@ impl Environment {
             return Ok(0);
         }
         // A blade intervention severs a whole cross-section; natural tears remain strain-driven.
-        let handle = self.retainers[side];
-        let Some(body) = self.world.soft_bodies.get(handle) else {
-            return Ok(0);
-        };
-        let x = body.center_of_mass().x;
-        let blade = [
-            Vector::new(x, -5.0, -5.0),
-            Vector::new(x, 5.0, -5.0),
-            Vector::new(x, 0.0, 5.0),
-        ];
-        let count = self
+        // Splitting can move the surviving load path to a new soft-body handle.
+        let paths: Vec<_> = self
             .world
-            .cut_soft_body(handle, &blade)
-            .map_or(0, |event| event.torn_cells.len());
+            .soft_bodies
+            .iter()
+            .filter_map(|(handle, body)| {
+                let attachments = body.particle_attachments();
+                (attachments.iter().any(|a| a.body == self.payload)
+                    && attachments.iter().any(|a| a.body == self.anchors[side]))
+                .then_some((handle, body.center_of_mass().x))
+            })
+            .collect();
+        let mut count = 0;
+        for (handle, x) in paths {
+            let blade = [
+                Vector::new(x, -5.0, -5.0),
+                Vector::new(x, 5.0, -5.0),
+                Vector::new(x, 0.0, 5.0),
+            ];
+            count += self
+                .world
+                .cut_soft_body(handle, &blade)
+                .map_or(0, |event| event.torn_cells.len());
+        }
         self.torn_cells += count;
         self.validate()?;
         Ok(count)
@@ -248,8 +259,16 @@ impl Environment {
         if (mass - self.initial_mass).abs() > 2e-5 {
             return Err("mass changed during tearing".into());
         }
-        if !self.force.is_finite() {
+        if !self.force.is_finite() || !mass.is_finite() {
             return Err("non-finite force".into());
+        }
+        let payload = &self.world.bodies[self.payload];
+        if !payload.translation().is_finite()
+            || !payload.rotation().is_finite()
+            || !payload.linvel().is_finite()
+            || !payload.angvel().is_finite()
+        {
+            return Err("non-finite component state".into());
         }
         Ok(())
     }
@@ -287,7 +306,7 @@ impl Environment {
             "step": self.step, "torn_cells": self.torn_cells, "done": self.done,
             "outcome": self.outcome, "length": self.scenario.length,
             "thickness": self.scenario.thickness, "num_bodies": self.world.soft_bodies.len(),
-            "observation_mode": "oracle", "simulation_time": self.physics_steps as f32 * DT,
+            "observation_mode": "oracle", "simulation_time": self.physics_steps as f32 * self.world.integration_parameters.dt,
             "shape": [mean.x, mean.y, mean.z, variance.x.sqrt(), variance.y.sqrt(), variance.z.sqrt(), low.x, high.x, low.y, high.y],
         });
         if geometry {
@@ -310,7 +329,8 @@ impl Environment {
             self.done = true;
             self.outcome = "stopped".into();
             return Ok(
-                json!({"observation": self.observe(geometry), "physics_steps": 0, "tear_events": 0}),
+                json!({"observation": self.observe(geometry), "physics_steps": 0,
+                    "torn_cells": 0, "simulation_ms": 0.0}),
             );
         }
         let (delta, rotation) = match action {
@@ -333,8 +353,9 @@ impl Environment {
         let mut peak: f32 = 0.0;
         let mut steps = 0;
         let timer = Instant::now();
-        for i in 1..=ACTION_STEPS {
-            let t = i as f32 / ACTION_STEPS as f32;
+        let action_steps = ACTION_STEPS * self.scenario.timestep_divisor;
+        for i in 1..=action_steps {
+            let t = i as f32 / action_steps as f32;
             let p = start.lerp(end, t);
             let a = self.angle + (end_angle - self.angle) * t;
             self.world.bodies[self.gripper].set_next_kinematic_position(Pose::from_parts(
@@ -350,7 +371,9 @@ impl Environment {
                 .iter()
                 .flat_map(|(_, b)| b.particle_attachments())
                 .filter(|a| a.body == self.payload)
-                .map(|a| a.impulse().length() * SUBSTEPS as f32 / DT)
+                .map(|a| {
+                    a.impulse().length() * SUBSTEPS as f32 / self.world.integration_parameters.dt
+                })
                 .sum();
             peak = peak.max(force);
             self.torn_cells += tears.try_iter().map(|e| e.torn_cells.len()).sum::<usize>();
@@ -548,6 +571,24 @@ mod tests {
             })
             .is_err()
         );
+    }
+
+    #[test]
+    fn damage_follows_load_paths_after_partial_cell_tearing() {
+        let base = bincode::serialize(&Environment::new(Scenario::default()).unwrap()).unwrap();
+        let mut checked = 0;
+        for cell in 0..120 {
+            let mut env: Environment = bincode::deserialize(&base).unwrap();
+            let handle = env.world.soft_bodies.iter().next().unwrap().0;
+            env.world.tear_soft_body(handle, &[], &[cell]);
+            if env.connectivity()[0] {
+                assert!(env.damage(0).unwrap() > 0, "cell {cell}");
+                assert!(!env.connectivity()[0], "cell {cell}");
+                env.validate().unwrap();
+                checked += 1;
+            }
+        }
+        assert!(checked > 0);
     }
 
     #[test]

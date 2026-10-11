@@ -145,10 +145,12 @@ class Dynamics:
 
 class Memory:
     def __init__(self, records):
-        if not records:
-            raise ValueError("Memory requires successful training continuations")
         self.records = records
-        self.codes = np.stack([descriptor(row["before"]) for row in records])
+        self.codes = (
+            np.stack([descriptor(row["before"]) for row in records])
+            if records
+            else np.empty((0, 16), dtype=np.float32)
+        )
         self.masks = np.array([mask(row["before"]) for row in records])
         self.index = self._index(np.arange(len(records)))
         self.partitions = {
@@ -165,8 +167,10 @@ class Memory:
         return index
 
     def retrieve(self, observation, *, gated, count=3):
-        if count <= 0:
+        if type(count) is not int or count <= 0:
             raise ValueError("count must be positive")
+        if not self.records:
+            return [], {"eligible": 0, "rejected": 0, "incompatible_returned": 0}
         if gated:
             partition = self.partitions.get(mask(observation))
             if partition is None:

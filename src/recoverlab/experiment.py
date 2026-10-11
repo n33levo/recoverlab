@@ -14,7 +14,7 @@ from datasets import Dataset, load_from_disk
 
 from .controllers import CONTROLLERS, evaluate_episode
 from .learning import Dynamics, Memory, cost, features, targets
-from .simulator import ROOT, Simulator
+from .simulator import ROOT, Simulator, archive_worker, binary_digest
 
 TEACHER_SEQUENCES = [
     ["pull", "pull"],
@@ -32,11 +32,7 @@ def write_json(path, value):
 
 
 def scenarios(config):
-    if any(
-        not isinstance(config["counts"][s], int) or config["counts"][s] < 1
-        for s in ("train", "calibration", "test")
-    ):
-        raise ValueError("Every split requires at least one scenario")
+    validate_config(config)
     result = {}
     offsets = {"train": 1000, "calibration": 2000, "test": 3000}
     for split in offsets:
@@ -74,6 +70,68 @@ def scenarios(config):
     if len(set(signatures)) != len(signatures):
         raise ValueError("Scenario configurations must be disjoint")
     return result
+
+
+def validate_config(config):
+    if not isinstance(config, dict):
+        raise ValueError("Experiment configuration must be an object")
+    splits = ("train", "calibration", "test")
+    if type(config.get("seed")) is not int or config["seed"] < 0:
+        raise ValueError("seed must be a nonnegative integer")
+    if any(
+        type(config.get("counts", {}).get(s)) is not int or config["counts"][s] < 1 for s in splits
+    ):
+        raise ValueError("Every split requires a positive integer scenario count")
+    lengths = config.get("lengths", {})
+    for split in splits:
+        values = lengths.get(split)
+        if (
+            not isinstance(values, list)
+            or not values
+            or any(
+                isinstance(v, bool)
+                or not isinstance(v, (int, float))
+                or not np.isfinite(v)
+                or not 0.3 <= v <= 1.5
+                for v in values
+            )
+        ):
+            raise ValueError("Each split needs finite lengths between 0.3 and 1.5")
+    if any(
+        set(lengths[a]) & set(lengths[b]) for i, a in enumerate(splits) for b in splits[i + 1 :]
+    ):
+        raise ValueError("Training, calibration, and test lengths must be disjoint")
+    limits = config.get("force_limits")
+    if (
+        not isinstance(limits, list)
+        or len(limits) != 2
+        or any(
+            isinstance(v, bool)
+            or not isinstance(v, (int, float))
+            or not np.isfinite(v)
+            or not 0.01 <= v <= 1000
+            for v in limits
+        )
+        or limits[0] > limits[1]
+    ):
+        raise ValueError("force_limits must be ordered, finite, and between 0.01 and 1000")
+    budgets = config.get("planning_budgets", [config.get("planning_budget", 3)])
+    if (
+        not isinstance(budgets, list)
+        or not budgets
+        or any(type(b) is not int or not 1 <= b <= 6 for b in budgets)
+        or len(set(budgets)) != len(budgets)
+    ):
+        raise ValueError("Planning budgets must be distinct integers between 1 and 6")
+    return budgets
+
+
+def collection_checksums(output, split):
+    directory = output / f"transitions-{split}"
+    paths = sorted(directory.glob("data-*.arrow"))
+    paths.extend([directory / "state.json", directory / "dataset_info.json"])
+    paths.append(output / f"memory-{split}.json")
+    return {str(p.relative_to(output)): binary_digest(p) for p in paths}
 
 
 def transition_row(scenario, before, action, after):
@@ -142,7 +200,6 @@ def collect(scenario_list):
 
 
 def provenance(config):
-    worker = ROOT / "target/release/recoverlab-sim"
     source_files = sorted(
         [*ROOT.glob("src/**/*.py"), *ROOT.glob("sim/*.rs"), *ROOT.glob("scripts/*.py")]
     )
@@ -152,7 +209,7 @@ def provenance(config):
         source_digest.update(file.read_bytes())
     return {
         "config": config,
-        "worker_sha256": hashlib.file_digest(worker.open("rb"), "sha256").hexdigest(),
+        "worker_sha256": archive_worker(),
         "source_sha256": source_digest.hexdigest(),
         "git_commit": subprocess.check_output(
             ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True
@@ -202,24 +259,28 @@ def aggregate(episodes):
 def run(config, output, *, resume=False):
     faiss.omp_set_num_threads(1)
     output = Path(output)
-    manifest = provenance(config)
-    budgets = config.get("planning_budgets", [config.get("planning_budget", 3)])
-    if (
-        not budgets
-        or len(set(budgets)) != len(budgets)
-        or any(not isinstance(b, int) or not 1 <= b <= 6 for b in budgets)
-    ):
-        raise ValueError("Planning budgets must be distinct integers between 1 and 6")
+    budgets = validate_config(config)
     if (output / "summary.json").exists():
         raise FileExistsError("Completed runs are immutable; use a new output directory")
+    manifest = provenance(config)
     if output.exists():
         if not resume:
             raise FileExistsError(f"{output} already exists; choose a new run or pass --resume")
         previous = json.loads((output / "manifest.json").read_text())
-        if previous["config"] != config or previous["worker_sha256"] != manifest["worker_sha256"]:
-            raise ValueError(
-                "Cannot resume data collected with a different scenario config or worker"
-            )
+        for field in (
+            "config",
+            "worker_sha256",
+            "source_sha256",
+            "versions",
+            "python",
+            "platform",
+            "faiss",
+            "sources",
+        ):
+            if previous.get(field) != manifest[field]:
+                raise ValueError(f"Cannot resume with changed {field}")
+        # Preserve the provenance of the original run, not a later documentation commit.
+        manifest = previous
     else:
         output.mkdir(parents=True)
         write_json(output / "manifest.json", manifest)
@@ -230,11 +291,15 @@ def run(config, output, *, resume=False):
         destination = output / f"transitions-{split}"
         completion = output / f"collection-{split}.json"
         if completion.exists():
+            checksums = json.loads((output / f"checksums-{split}.json").read_text())
+            if checksums != collection_checksums(output, split):
+                raise ValueError(f"Cached {split} collection checksum mismatch")
             data[split] = load_from_disk(str(destination))
             continue
         dataset, memories, episodes = collect(rows)
         dataset.save_to_disk(str(destination))
         write_json(output / f"memory-{split}.json", memories)
+        write_json(output / f"checksums-{split}.json", collection_checksums(output, split))
         write_json(completion, episodes)
         data[split] = dataset
     train_memory = json.loads((output / "memory-train.json").read_text())
@@ -248,12 +313,31 @@ def run(config, output, *, resume=False):
     model_report = model.metrics(data["test"])
     write_json(output / "model.json", model_report)
     episodes = []
+    checkpoints = output / "evaluations"
+    checkpoints.mkdir(exist_ok=True)
     with Simulator() as sim:
         for scenario_index, scenario in enumerate(definitions["test"]):
             # Rotate run order to distribute warm-up and thermal effects between controllers.
             controllers = np.roll(CONTROLLERS, scenario_index % len(CONTROLLERS))
             for budget in budgets:
                 for controller in controllers:
+                    checkpoint = checkpoints / f"{scenario['id']}-b{budget}-{controller}.json"
+                    if checkpoint.exists():
+                        episode = json.loads(checkpoint.read_text())
+                        if any(
+                            episode.get(k) != v
+                            for k, v in {
+                                "scenario_id": scenario["id"],
+                                "scenario": scenario["parameters"],
+                                "controller": str(controller),
+                                "budget": budget,
+                            }.items()
+                        ):
+                            raise ValueError(
+                                f"Evaluation checkpoint identity mismatch: {checkpoint}"
+                            )
+                        episodes.append(episode)
+                        continue
                     episode = evaluate_episode(
                         sim,
                         scenario["parameters"],
@@ -266,6 +350,7 @@ def run(config, output, *, resume=False):
                     episode.update(
                         scenario_id=scenario["id"], scenario=scenario["parameters"], budget=budget
                     )
+                    write_json(checkpoint, episode)
                     episodes.append(episode)
                     print(
                         f"evaluate {scenario['id']} {controller} "

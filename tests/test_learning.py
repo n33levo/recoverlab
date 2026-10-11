@@ -86,9 +86,25 @@ def test_descriptor_rejects_nonfinite_inputs(sim):
         descriptor(observation)
 
 
-def test_empty_memory_is_an_explicit_error():
-    with pytest.raises(ValueError, match="successful"):
-        Memory([])
+def test_empty_memory_falls_back_to_the_model(sim):
+    from unittest.mock import Mock
+
+    memory = Memory([])
+    observation = sim.call("observe")["observation"]
+    assert memory.retrieve(observation, gated=True)[0] == []
+    model = Mock()
+    model.rank.return_value = ["probe", "pull"]
+    _, stats = decide(
+        sim,
+        observation,
+        "compatible_retrieval",
+        np.random.default_rng(1),
+        memory=memory,
+        model=model,
+        budget=1,
+    )
+    assert stats["rollouts"] == 1
+    assert stats["candidates"] == [["probe", "pull"]]
 
 
 def test_controller_budget_counts_actual_rollouts_and_preserves_live_state(sim):

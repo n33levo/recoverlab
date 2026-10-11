@@ -77,7 +77,9 @@ def test_invalid_commands_do_not_change_state(sim, op, arguments):
 
 
 def test_stop_and_timeout_are_distinct_from_success(sim):
-    assert sim.step("stop")["observation"]["outcome"] == "stopped"
+    stopped = sim.step("stop")
+    assert stopped["observation"]["outcome"] == "stopped"
+    assert stopped["physics_steps"] == stopped["torn_cells"] == stopped["simulation_ms"] == 0
     with pytest.raises(ValueError, match="terminal"):
         sim.step("pull")
     with pytest.raises(ValueError, match="terminal"):
@@ -127,3 +129,14 @@ def test_material_connections_never_regrow(sim):
         previous = obs["connected"]
         if obs["done"]:
             break
+
+
+@pytest.mark.parametrize("divisor", [1, 2, 4])
+def test_refined_timesteps_preserve_action_duration(sim, divisor):
+    sim.reset({"force_limit": 100, "timestep_divisor": divisor})
+    sim.call("damage", side=0)
+    sim.call("damage", side=1)
+    result = sim.step("pull")
+    assert result["physics_steps"] == 16 * divisor
+    assert result["observation"]["simulation_time"] == pytest.approx(16 / 120)
+    assert result["observation"]["gripper_position"][1] == pytest.approx(0.045)

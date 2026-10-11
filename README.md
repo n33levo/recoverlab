@@ -15,7 +15,8 @@ hardware, and research novelty are not established by this experiment.
 The working pipeline contains a Rust simulation worker, compact Arrow replay,
 a small supervised transition model, FAISS retrieval, five controllers, and
 an offline interactive replay. See [the experiment plan](docs/EXPERIMENT.md),
-[methods](docs/METHODS.md), [results](docs/RESULTS.md), and [work log](docs/WORK_LOG.md).
+[methods](docs/METHODS.md), [results](docs/RESULTS.md),
+[validation protocol](docs/VALIDATION_PLAN.md), and [work log](docs/WORK_LOG.md).
 
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
@@ -49,13 +50,26 @@ OMP_NUM_THREADS=1 .venv/bin/python -m recoverlab experiment --config configs/ben
 ```
 
 Completed runs cannot be overwritten. `--resume` resumes incomplete collection
-only when the scenario settings and compiled worker match. Large Arrow files,
+and evaluation only when source, settings, worker, and dependency versions match.
+Cached collection checksums are verified; finished episode checkpoints are reused.
+Worker binaries are archived locally by hash so older runs remain replayable.
+Large Arrow files,
 models, HTML, and build products remain in ignored directories. Source commits,
 dependency locks, compact results, and verification records are retained in Git.
 No remote is configured.
 
 The browser check requires a local Google Chrome installation and checks both
 desktop and narrow viewports. The HTML itself works offline without that check.
+
+The broader simulation-only study, including three independent training seeds,
+stress cases, timestep sensitivity, and a replay-gather benchmark, runs with:
+
+```sh
+.venv/bin/python scripts/run_validation.py --output runs/validation-suite
+```
+
+Use `recoverlab validate --output runs/stress` for the stress checks alone. None
+of these commands operates physical hardware or establishes real-world safety.
 
 ## Verify
 
