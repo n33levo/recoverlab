@@ -30,6 +30,13 @@ def main():
     capture_parser = commands.add_parser("capture")
     capture_parser.add_argument("suite", type=Path)
     capture_parser.add_argument("--output", type=Path, required=True)
+    prediction_parser = commands.add_parser("evaluate-prediction")
+    prediction_parser.add_argument("suite", type=Path)
+    prediction_parser.add_argument("--reference", type=Path, default=Path(".scratch/data/disect"))
+    prediction_parser.add_argument(
+        "--config", type=Path, default=Path("configs/prediction-evaluation.json")
+    )
+    prediction_parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     os.environ.setdefault("OMP_NUM_THREADS", "1")
     os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
@@ -55,6 +62,17 @@ def main():
         from .capture import capture
 
         print(capture(args.suite, args.output))
+    elif args.command == "evaluate-prediction":
+        from .prediction_evaluation import evaluate
+
+        print(
+            json.dumps(
+                evaluate(
+                    json.loads(args.config.read_text()), args.suite, args.reference, args.output
+                ),
+                indent=2,
+            )
+        )
     else:
         from .benchmarks import benchmark_replay
 

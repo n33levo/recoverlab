@@ -1,0 +1,20 @@
+{
+  "seed": 43,
+  "rapier": {
+    "seeds": [97, 131, 173],
+    "horizons": [1, 2, 4, 8],
+    "trees": 64,
+    "min_samples_leaf": 3,
+    "max_depth": 16
+  },
+  "disect": {
+    "forecast_horizon_s": 0.05,
+    "decision_period_s": 0.01,
+    "history_lags_s": [0.01, 0.02],
+    "force_limits_n": [40, 60, 80],
+    "trees": 64,
+    "min_samples_leaf": 3,
+    "max_depth": 16,
+    "calibration_quantile": 0.95
+  }
+}

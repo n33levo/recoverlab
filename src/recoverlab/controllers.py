@@ -12,6 +12,10 @@ SEQUENCES += [("unload", "pull"), ("probe", "pull")]
 CONTROLLERS = ("force_threshold", "simulator", "learned", "retrieval", "compatible_retrieval")
 
 
+def force_threshold_action(force, force_limit):
+    return "stop" if force >= 0.8 * force_limit else "pull"
+
+
 def decide(simulator, observation, controller, rng, *, model=None, memory=None, budget=3):
     started = time.perf_counter()
     details = {
@@ -25,7 +29,7 @@ def decide(simulator, observation, controller, rng, *, model=None, memory=None, 
     if type(budget) is not int or not 1 <= budget <= 6:
         raise ValueError("budget must be between 1 and 6")
     if controller == "force_threshold":
-        action = "stop" if observation["force"] >= 0.8 * observation["force_limit"] else "pull"
+        action = force_threshold_action(observation["force"], observation["force_limit"])
     else:
         sequences = []
         if controller in ("retrieval", "compatible_retrieval"):
