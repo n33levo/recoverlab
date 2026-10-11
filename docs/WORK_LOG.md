@@ -232,3 +232,10 @@
   residual target round trips, no reconnection/fractional-state feedback, hidden
   cut inputs, terminal absorption, verification triggers, immutable outputs,
   request-size batching, and exclusion of unobserved external-cut fitting labels.
+- The initial run exposed a real verifier bug. Serialization-based branches
+  differed from execution after tearing (9.043 versus 12.590 N in one case).
+  Added a native reproducer that failed before the fix. In-memory forks now
+  preserve pending soft-body state; independent replay checks across all five
+  motion actions, natural tears, external cuts, and restores pass (6 Rust tests).
+- Preserved `damage-01`; amended the protocol to use fresh seeds 307/401 after
+  correcting the worker, without changing any modeling or planner settings.

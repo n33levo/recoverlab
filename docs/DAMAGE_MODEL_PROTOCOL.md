@@ -94,3 +94,19 @@ The simulator exposes exact attachment state. It has zero gravity, no contact
 jamming, and no physical regrasp. A simulated stop is immediate. A useful result
 here would justify a later support-preservation task and partial-observation
 study, not establish real robotic damage recovery or research novelty.
+
+## Correctness amendment before the second study
+
+The first run (`damage-01`, seeds 211/257) exposed a verifier fidelity defect:
+the worker branched through serialization, which omits transient soft-body state.
+After repeated tearing, a speculative pull reported 9.043 N/success while actual
+execution reached 12.590 N/violation at an 11.132 N limit. A native regression
+reproduced this before the fix. The local worker now forks its simulation sets
+in memory, retaining pending state, with new workspace pipelines.
+
+Preserve that first run, including its failures; do not reinterpret it as a
+correct-verifier comparison. A second frozen run uses fresh seeds 307/401 and
+the corrected worker. All model settings, thresholds, distributions, cut timing,
+baselines, and scoring remain unchanged. No tuning against first-run test results.
+Verify fork-versus-replay equivalence across natural and external tears, all five
+motion actions, and save/restore before collecting the replacement study.

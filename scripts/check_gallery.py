@@ -17,7 +17,9 @@ def main():
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((args.gallery / "manifest.json").read_text())
-    if "recordings" in manifest:
+    if "animations" in manifest:
+        frames = manifest["animations"]
+    elif "recordings" in manifest:
         frames = {row["label"]: row["frames"] for row in manifest["recordings"]}
         frames["disect-cylinder-cutting"] = manifest["external_summary"]["motion_frames"]
     else:

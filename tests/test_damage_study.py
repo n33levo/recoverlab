@@ -34,6 +34,14 @@ def test_frozen_scenarios_are_disjoint_and_vary_hidden_cut_timing(config):
         definitions({**config, "cut_steps": [False]}, 211)
 
 
+def test_correctness_amendment_keeps_settings_and_uses_fresh_seeds(config):
+    corrected = json.loads((ROOT / "configs/damage-model-corrected.json").read_text())
+    assert {k: v for k, v in corrected.items() if k != "seeds"} == {
+        k: v for k, v in config.items() if k != "seeds"
+    }
+    assert not set(corrected["seeds"]) & {*config["seeds"], 97, 131, 173}
+
+
 @pytest.mark.parametrize("trigger", [None, "damage", "load", "predicted_change"])
 def test_adaptive_verifier_really_skips_or_executes_three_candidates(
     sim, config, monkeypatch, trigger

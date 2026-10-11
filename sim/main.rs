@@ -95,6 +95,42 @@ struct Environment {
 }
 
 impl Environment {
+    fn fork(&self) -> Self {
+        // Serialization omits pending soft-body updates that affect the next solve.
+        let world = PhysicsWorld {
+            gravity: self.world.gravity,
+            integration_parameters: self.world.integration_parameters,
+            physics_pipeline: PhysicsPipeline::new(),
+            collision_pipeline: CollisionPipeline::new(),
+            islands: self.world.islands.clone(),
+            broad_phase: self.world.broad_phase.clone(),
+            narrow_phase: self.world.narrow_phase.clone(),
+            bodies: self.world.bodies.clone(),
+            colliders: self.world.colliders.clone(),
+            impulse_joints: self.world.impulse_joints.clone(),
+            multibody_joints: self.world.multibody_joints.clone(),
+            soft_bodies: self.world.soft_bodies.clone(),
+            ccd_solver: self.world.ccd_solver.clone(),
+        };
+        Self {
+            world,
+            scenario: self.scenario.clone(),
+            payload: self.payload,
+            gripper: self.gripper,
+            anchors: self.anchors,
+            position: self.position,
+            angle: self.angle,
+            step: self.step,
+            physics_steps: self.physics_steps,
+            torn_cells: self.torn_cells,
+            force: self.force,
+            max_force: self.max_force,
+            done: self.done,
+            outcome: self.outcome.clone(),
+            initial_mass: self.initial_mass,
+        }
+    }
+
     fn new(scenario: Scenario) -> Result<Self, String> {
         scenario.validate()?;
         let mut world = PhysicsWorld::new();
@@ -447,7 +483,7 @@ enum Request {
 fn handle(
     request: Request,
     env: &mut Option<Environment>,
-    saved: &mut Option<(String, Vec<u8>)>,
+    saved: &mut Option<(String, Environment)>,
 ) -> Result<Value, String> {
     if let Request::Reset { scenario } = request {
         let next = Environment::new(scenario)?;
@@ -468,18 +504,15 @@ fn handle(
             Ok(json!({"observation": current.observe(false), "torn_cells": count}))
         }
         Request::Save { name } => {
-            *saved = Some((
-                name,
-                bincode::serialize(current).map_err(|e| e.to_string())?,
-            ));
+            *saved = Some((name, current.fork()));
             Ok(json!({"saved": true}))
         }
         Request::Restore { name } => {
-            let (key, bytes) = saved.as_ref().ok_or("no snapshot")?;
+            let (key, snapshot) = saved.as_ref().ok_or("no snapshot")?;
             if key != &name {
                 return Err("unknown snapshot".into());
             }
-            *current = bincode::deserialize(bytes).map_err(|e| e.to_string())?;
+            *current = snapshot.fork();
             Ok(json!({"observation": current.observe(false)}))
         }
         Request::Evaluate { actions } => {
@@ -499,9 +532,8 @@ fn handle(
             {
                 return Err("unknown candidate action".into());
             }
-            let snapshot = bincode::serialize(current).map_err(|e| e.to_string())?;
             let results: Result<Vec<_>, String> = actions.iter().map(|sequence| {
-                let mut branch: Environment = bincode::deserialize(&snapshot).map_err(|e| e.to_string())?;
+                let mut branch = current.fork();
                 // External damage is hidden from hypothetical rollouts, like a future disturbance.
                 branch.scenario.damage_step = None;
                 let mut transitions = Vec::new();
@@ -543,6 +575,91 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn speculative_load_matches_execution_after_repeated_tearing() {
+        let scenario: Scenario = serde_json::from_value(json!({
+            "length": 0.6,
+            "thickness": 0.06789387989724886,
+            "young_modulus": 2194.8282687962505,
+            "tear_strain": 0.19235533055977147,
+            "weakness": [0.5967275301801319, 1.0],
+            "force_limit": 11.13208238092309
+        }))
+        .unwrap();
+        let mut env = Some(Environment::new(scenario).unwrap());
+        let mut saved = None;
+        for action in [
+            "pull",
+            "peel_right",
+            "pull",
+            "pull",
+            "pull",
+            "pull",
+            "peel_left",
+            "peel_left",
+        ] {
+            env.as_mut().unwrap().advance(action, false).unwrap();
+        }
+        let before = env.as_ref().unwrap().observe(false);
+        let candidates = handle(
+            Request::Evaluate {
+                actions: vec![vec!["pull".into()]],
+            },
+            &mut env,
+            &mut saved,
+        )
+        .unwrap();
+        assert_eq!(env.as_ref().unwrap().observe(false), before);
+        let actual = env.as_mut().unwrap().advance("pull", false).unwrap();
+        assert_eq!(
+            candidates["candidates"][0]["observation"],
+            actual["observation"]
+        );
+    }
+
+    #[test]
+    fn forks_and_restores_match_replay_across_damage_boundaries() {
+        let actions = [
+            "pull",
+            "peel_right",
+            "probe",
+            "peel_left",
+            "pull",
+            "unload",
+            "pull",
+            "pull",
+        ];
+        for damage_step in [None, Some(3), Some(5)] {
+            let scenario = Scenario {
+                force_limit: 1000.0,
+                damage_step,
+                ..Scenario::default()
+            };
+            let mut original = Environment::new(scenario.clone()).unwrap();
+            for offset in 0..actions.len() {
+                for action in &ACTIONS[..5] {
+                    let mut replay = Environment::new(scenario.clone()).unwrap();
+                    for previous in &actions[..offset] {
+                        replay.advance(previous, false).unwrap();
+                    }
+                    let actual = replay.advance(action, false).unwrap();
+                    let mut fork = original.fork();
+                    let prediction = fork.advance(action, false).unwrap();
+                    assert_eq!(
+                        prediction["observation"], actual["observation"],
+                        "offset {offset}, action {action}"
+                    );
+                    fork.validate().unwrap();
+                }
+                let saved = original.fork();
+                let after = original.advance(actions[offset], false).unwrap();
+                original = saved.fork();
+                let restored_after = original.advance(actions[offset], false).unwrap();
+                assert_eq!(after["observation"], restored_after["observation"]);
+            }
+        }
+    }
 
     #[test]
     fn tear_changes_connectivity_without_losing_mass() {
