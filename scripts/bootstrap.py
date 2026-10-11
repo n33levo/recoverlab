@@ -32,10 +32,15 @@ def main():
         if not archive.exists():
             url = f"https://codeload.github.com/{pin['repository']}/tar.gz/{pin['revision']}"
             temporary = archive.with_suffix(".partial")
-            urllib.request.urlretrieve(url, temporary)
+            print(f"Downloading {name} at {pin['revision']}", flush=True)
+            with (
+                urllib.request.urlopen(url, timeout=60) as response,
+                temporary.open("wb") as target,
+            ):
+                shutil.copyfileobj(response, target)
             temporary.replace(archive)
         digest = hashlib.file_digest(archive.open("rb"), "sha256").hexdigest()
-        if pin["sha256"] and digest != pin["sha256"]:
+        if digest != pin["sha256"]:
             raise RuntimeError(f"Checksum mismatch for {name}")
         evidence[name] = {**pin, "archive_sha256": digest}
         destination = deps / name
@@ -71,6 +76,8 @@ def main():
             raise ValueError("Expected a built faiss package containing _swigfaiss.so")
     else:
         build = deps / "faiss-build"
+        omp = Path(subprocess.check_output(["brew", "--prefix", "libomp"], text=True).strip())
+        omp_flags = f"-Xpreprocessor -fopenmp -I{omp / 'include'}"
         run(
             "cmake",
             "-S",
@@ -88,6 +95,11 @@ def main():
             "-DBUILD_TESTING=OFF",
             "-DBLA_VENDOR=Apple",
             f"-DPython_EXECUTABLE={python}",
+            f"-DOpenMP_CXX_FLAGS={omp_flags}",
+            f"-DOpenMP_C_FLAGS={omp_flags}",
+            "-DOpenMP_CXX_LIB_NAMES=omp",
+            "-DOpenMP_C_LIB_NAMES=omp",
+            f"-DOpenMP_omp_LIBRARY={omp / 'lib/libomp.dylib'}",
         )
         run("cmake", "--build", build, "--target", "swigfaiss", "-j", "4")
         # The generated setup script assembles the Python package around the extension.

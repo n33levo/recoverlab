@@ -36,3 +36,23 @@
 - Preserved the pilot in `results/pilot-01/`. It is a development result, not
   evidence of a recovery advantage. The prescribed component pose limits load
   redistribution; the next experiment introduces a compliant grasp.
+
+## Compliant fixture and frozen evaluation
+
+- Replaced the prescribed component pose with a dynamic component and a
+  force-based compliant grasp. Kept the gripper trajectory kinematic. A sensor
+  collider supplies component inertia without artificial self-contact at its
+  attached boundary. Tests check actual component motion and delayed load
+  redistribution after a cut.
+- Added a geometric replay, an independent paired damage audit, and a second
+  planning budget. The audit distinguishes unsafe plans from merely suboptimal
+  ones; matching connectivity alone is not evidence that a plan is safe.
+- Completed a fresh patched FAISS build inside `.deps/`. Its extension hash and
+  build provenance replace the reused binary for subsequent runs. Datasets and
+  Rapier are also built from checksum-pinned sources inside this repository.
+- Froze `configs/benchmark.json` before evaluating it: seed 43, 24 training,
+  6 calibration, 18 test scenarios, force limits 10..24, budgets 1 and 3.
+  The development pilots used seed 17. The larger experiment will retain every
+  outcome and report exact-match filtering losses as well as wins.
+- Reviewed the requested Diverse UMI article. Recorded it as a future real-data
+  candidate; no external data or unverified force/topology annotations are used.

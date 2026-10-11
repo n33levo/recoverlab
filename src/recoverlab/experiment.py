@@ -32,6 +32,11 @@ def write_json(path, value):
 
 
 def scenarios(config):
+    if any(
+        not isinstance(config["counts"][s], int) or config["counts"][s] < 1
+        for s in ("train", "calibration", "test")
+    ):
+        raise ValueError("Every split requires at least one scenario")
     result = {}
     offsets = {"train": 1000, "calibration": 2000, "test": 3000}
     for split in offsets:
@@ -185,6 +190,11 @@ def aggregate(episodes):
                 np.mean([e["planning_physics_steps"] for e in rows])
             ),
             "incompatible_returned": sum(e["incompatible_returned"] for e in rows),
+            "p95_decision_ms": float(
+                np.quantile(
+                    [h["decision"]["planning_ms"] for e in rows for h in e["history"]], 0.95
+                )
+            ),
         }
     return summary
 
@@ -193,6 +203,15 @@ def run(config, output, *, resume=False):
     faiss.omp_set_num_threads(1)
     output = Path(output)
     manifest = provenance(config)
+    budgets = config.get("planning_budgets", [config.get("planning_budget", 3)])
+    if (
+        not budgets
+        or len(set(budgets)) != len(budgets)
+        or any(not isinstance(b, int) or not 1 <= b <= 6 for b in budgets)
+    ):
+        raise ValueError("Planning budgets must be distinct integers between 1 and 6")
+    if (output / "summary.json").exists():
+        raise FileExistsError("Completed runs are immutable; use a new output directory")
     if output.exists():
         if not resume:
             raise FileExistsError(f"{output} already exists; choose a new run or pass --resume")
@@ -233,22 +252,31 @@ def run(config, output, *, resume=False):
         for scenario_index, scenario in enumerate(definitions["test"]):
             # Rotate run order to distribute warm-up and thermal effects between controllers.
             controllers = np.roll(CONTROLLERS, scenario_index % len(CONTROLLERS))
-            for controller in controllers:
-                episode = evaluate_episode(
-                    sim,
-                    scenario["parameters"],
-                    str(controller),
-                    config["seed"] + scenario_index,
-                    model=model,
-                    memory=memory,
-                    budget=config["planning_budget"],
-                )
-                episode.update(scenario_id=scenario["id"], scenario=scenario["parameters"])
-                episodes.append(episode)
-                print(f"evaluate {scenario['id']} {controller}: {episode['outcome']}", flush=True)
+            for budget in budgets:
+                for controller in controllers:
+                    episode = evaluate_episode(
+                        sim,
+                        scenario["parameters"],
+                        str(controller),
+                        config["seed"] + scenario_index,
+                        model=model,
+                        memory=memory,
+                        budget=budget,
+                    )
+                    episode.update(
+                        scenario_id=scenario["id"], scenario=scenario["parameters"], budget=budget
+                    )
+                    episodes.append(episode)
+                    print(
+                        f"evaluate {scenario['id']} {controller} "
+                        f"budget={budget}: {episode['outcome']}",
+                        flush=True,
+                    )
     write_json(output / "episodes.json", episodes)
     summary = {
-        "controllers": aggregate(episodes),
+        "controllers": {
+            str(b): aggregate([e for e in episodes if e["budget"] == b]) for b in budgets
+        },
         "model": model_report,
         "training_transitions": len(data["train"]),
         "memory_continuations": len(train_memory),

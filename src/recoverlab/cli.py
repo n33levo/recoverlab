@@ -17,6 +17,9 @@ def main():
     replay.add_argument("run", type=Path)
     replay.add_argument("--scenario", default="test-000")
     replay.add_argument("--controller", default="compatible_retrieval")
+    replay.add_argument("--budget", type=int, default=3)
+    audit_parser = commands.add_parser("audit")
+    audit_parser.add_argument("run", type=Path)
     args = parser.parse_args()
     os.environ.setdefault("OMP_NUM_THREADS", "1")
     os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
@@ -25,10 +28,15 @@ def main():
 
         result = run(json.loads(args.config.read_text()), args.output, resume=args.resume)
         print(json.dumps(result["controllers"], indent=2))
-    else:
+    elif args.command == "replay":
         from .replay import render
 
-        print(render(args.run, args.scenario, args.controller))
+        print(render(args.run, args.scenario, args.controller, args.budget))
+    else:
+        from .audit import audit
+
+        result = audit(args.run)
+        print(json.dumps({k: v for k, v in result.items() if k != "rows"}, indent=2))
 
 
 if __name__ == "__main__":

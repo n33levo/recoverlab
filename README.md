@@ -12,5 +12,54 @@ This repository starts with an oracle-state simulation benchmark. Material
 parameters are synthetic. Physical calibration, partial perception, robot
 hardware, and research novelty are not established by this experiment.
 
-Implementation and measured results are recorded here as they are completed.
-See [the experiment plan](docs/EXPERIMENT.md) and [the work log](docs/WORK_LOG.md).
+The working pipeline contains a Rust simulation worker, compact Arrow replay,
+a small supervised transition model, FAISS retrieval, five controllers, and
+an offline interactive replay. See [the experiment plan](docs/EXPERIMENT.md),
+[methods](docs/METHODS.md), and [work log](docs/WORK_LOG.md).
+
+## Run locally
+
+The tested target is macOS arm64 with Python 3.12, Rust/Cargo, `uv`, CMake,
+SWIG, and Homebrew `libomp`. The native build uses Apple's Accelerate library.
+The bootstrap downloads checksum-pinned source archives, builds FAISS and Rapier,
+and installs the patched Datasets revision in `.venv/`. It does not call Git.
+
+```sh
+python3.12 scripts/bootstrap.py
+.venv/bin/python -m recoverlab experiment --config configs/pilot.json --output runs/my-pilot
+.venv/bin/python -m recoverlab replay runs/my-pilot --scenario test-000
+```
+
+Open the generated HTML directly in a browser. Its plot library and replay data
+are embedded; no server, account, API key, or remote service is involved.
+
+The larger, frozen experiment uses 24 training, 6 calibration, and 18 test
+scenarios, evaluated with one and three candidate rollouts per decision:
+
+```sh
+OMP_NUM_THREADS=1 .venv/bin/python -m recoverlab experiment --config configs/benchmark.json --output runs/benchmark
+.venv/bin/python -m recoverlab audit runs/benchmark
+.venv/bin/python -m recoverlab replay runs/benchmark --scenario test-000 --budget 3
+```
+
+Completed runs cannot be overwritten. `--resume` resumes incomplete collection
+only when the scenario settings and compiled worker match. Large Arrow files,
+models, HTML, and build products remain in ignored directories. Source commits,
+dependency locks, compact results, and verification records are retained in Git.
+No remote is configured.
+
+## Verify
+
+```sh
+cargo test --release --locked
+cargo clippy --all-targets --locked -- -D warnings
+cargo fmt --check
+OMP_NUM_THREADS=1 .venv/bin/pytest -q
+.venv/bin/ruff check src tests scripts
+.venv/bin/ruff format --check src tests scripts
+git diff --check
+```
+
+The copied FAISS binary used in the first development pilot was subsequently
+replaced by a fresh build inside this repository. Each run records the native
+binary hashes, dependency revisions, package versions, settings, and Git state.

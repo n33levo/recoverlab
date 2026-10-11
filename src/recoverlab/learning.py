@@ -43,7 +43,15 @@ def features(observation, action):
         [
             coordinates(observation),
             np.asarray(observation["connected"], dtype=float),
-            [observation["torn_cells"] / 240, observation["force_limit"] / 20],
+            [
+                observation["torn_cells"] / 240,
+                observation["force_limit"] / 20,
+                observation["gripper_position"][0] - observation["position"][0],
+                observation["gripper_position"][1] - observation["position"][1],
+                observation["gripper_angle"] - observation["angle"],
+                *observation["velocity"],
+                observation["angular_velocity"],
+            ],
             np.eye(len(ACTIONS))[action_id],
         ]
     ).astype(np.float32)

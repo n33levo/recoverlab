@@ -80,6 +80,10 @@ def test_stop_and_timeout_are_distinct_from_success(sim):
     assert sim.step("stop")["observation"]["outcome"] == "stopped"
     with pytest.raises(ValueError, match="terminal"):
         sim.step("pull")
+    with pytest.raises(ValueError, match="terminal"):
+        sim.call("damage", side=0)
+    with pytest.raises(ValueError, match="terminal"):
+        sim.evaluate([["pull"]])
     sim.reset({"max_steps": 1})
     assert sim.step("probe")["observation"]["outcome"] == "timeout"
 
@@ -94,3 +98,32 @@ def test_natural_tearing_and_repeated_damage_remain_finite(sim, side):
             break
     assert obs["torn_cells"] > 0
     assert obs["outcome"] == "success"
+
+
+def test_compliant_grasp_allows_load_redistribution_after_damage(sim):
+    sim.reset({"force_limit": 100, "tear_strain": 0.8})
+    sim.step("pull")
+    sim.step("pull")
+    sim.call("save", name="loaded")
+    sim.step("pull")
+    intact = sim.step("pull")["observation"]
+    sim.call("restore", name="loaded")
+    sim.call("damage", side=0)
+    sim.step("pull")
+    broken = sim.step("pull")["observation"]
+    np.testing.assert_allclose(intact["gripper_position"], broken["gripper_position"])
+    assert abs(intact["angle"] - broken["angle"]) > 0.001
+    assert abs(intact["force"] - broken["force"]) > 0.1
+
+
+def test_material_connections_never_regrow(sim):
+    sim.reset({"force_limit": 100, "tear_strain": 0.1, "damage_step": 3})
+    previous = [True, True]
+    for _ in range(24):
+        obs = sim.step("peel_right")["observation"]
+        assert all(
+            not now or before for before, now in zip(previous, obs["connected"], strict=True)
+        )
+        previous = obs["connected"]
+        if obs["done"]:
+            break

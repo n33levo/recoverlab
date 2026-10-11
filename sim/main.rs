@@ -75,6 +75,7 @@ struct Environment {
     world: PhysicsWorld,
     scenario: Scenario,
     payload: RigidBodyHandle,
+    gripper: RigidBodyHandle,
     anchors: [RigidBodyHandle; 2],
     retainers: [SoftBodyHandle; 2],
     position: [f32; 3],
@@ -97,9 +98,28 @@ impl Environment {
         world.integration_parameters.dt = DT;
         world.integration_parameters.num_solver_iterations = SUBSTEPS;
         world.integration_parameters.soft_bodies.max_extra_substeps = 0;
-        let payload = world
+        let gripper = world
             .bodies
             .insert(RigidBodyBuilder::kinematic_position_based());
+        let (payload, _) = world.insert(
+            RigidBodyBuilder::dynamic()
+                .can_sleep(false)
+                .linear_damping(1.0)
+                .angular_damping(1.0),
+            ColliderBuilder::cuboid(0.2, 0.12, 0.12)
+                .mass(0.2)
+                .sensor(true),
+        );
+        let grip = GenericJointBuilder::new(
+            JointAxesMask::LIN_Z | JointAxesMask::ANG_X | JointAxesMask::ANG_Y,
+        )
+        .motor_model(JointAxis::LinX, MotorModel::ForceBased)
+        .motor_model(JointAxis::LinY, MotorModel::ForceBased)
+        .motor_model(JointAxis::AngZ, MotorModel::ForceBased)
+        .motor_position(JointAxis::LinX, 0.0, 4000.0, 50.0)
+        .motor_position(JointAxis::LinY, 0.0, 4000.0, 50.0)
+        .motor_position(JointAxis::AngZ, 0.0, 0.8, 0.12);
+        world.insert_impulse_joint(gripper, payload, grip);
         let anchors = [
             world.bodies.insert(RigidBodyBuilder::fixed()),
             world.bodies.insert(RigidBodyBuilder::fixed()),
@@ -147,6 +167,7 @@ impl Environment {
             world,
             scenario,
             payload,
+            gripper,
             anchors,
             retainers: [handles[0], handles[1]],
             position: [0.0; 3],
@@ -164,6 +185,9 @@ impl Environment {
             result.world.step();
         }
         result.validate()?;
+        if result.connectivity() != [true, true] {
+            return Err("fixture lost a connection during initialization".into());
+        }
         Ok(result)
     }
 
@@ -232,6 +256,7 @@ impl Environment {
 
     fn observe(&self, geometry: bool) -> Value {
         let connection = self.connectivity();
+        let payload = &self.world.bodies[self.payload];
         let particles: Vec<_> = self
             .world
             .soft_bodies
@@ -255,7 +280,9 @@ impl Environment {
             .iter()
             .fold(Vector::splat(f32::NEG_INFINITY), |a, p| a.max(p.position()));
         let mut data = json!({
-            "position": self.position, "angle": self.angle, "connected": connection,
+            "position": payload.translation().to_array(), "angle": payload.rotation().to_scaled_axis().z, "connected": connection,
+            "gripper_position": self.position, "gripper_angle": self.angle,
+            "velocity": payload.linvel().to_array(), "angular_velocity": payload.angvel().z,
             "force": self.force, "max_force": self.max_force, "force_limit": self.scenario.force_limit,
             "step": self.step, "torn_cells": self.torn_cells, "done": self.done,
             "outcome": self.outcome, "length": self.scenario.length,
@@ -310,7 +337,7 @@ impl Environment {
             let t = i as f32 / ACTION_STEPS as f32;
             let p = start.lerp(end, t);
             let a = self.angle + (end_angle - self.angle) * t;
-            self.world.bodies[self.payload].set_next_kinematic_position(Pose::from_parts(
+            self.world.bodies[self.gripper].set_next_kinematic_position(Pose::from_parts(
                 p,
                 Rotation::from_scaled_axis(Vector::Z * a),
             ));
@@ -345,7 +372,10 @@ impl Environment {
         if !self.done && self.scenario.damage_step == Some(self.step) {
             self.damage(self.scenario.damage_side)?;
         }
-        if !self.done && self.connectivity() == [false; 2] && self.position[1] >= 0.32 {
+        if !self.done
+            && self.connectivity() == [false; 2]
+            && self.world.bodies[self.payload].translation().y >= 0.32
+        {
             self.done = true;
             self.outcome = "success".into();
         }
@@ -408,6 +438,9 @@ fn handle(
         Request::Step { action, geometry } => current.advance(&action, geometry),
         Request::Observe { geometry } => Ok(json!({"observation": current.observe(geometry)})),
         Request::Damage { side } => {
+            if current.done {
+                return Err("episode is terminal; reset before damage".into());
+            }
             let count = current.damage(side)?;
             Ok(json!({"observation": current.observe(false), "torn_cells": count}))
         }
@@ -427,6 +460,9 @@ fn handle(
             Ok(json!({"observation": current.observe(false)}))
         }
         Request::Evaluate { actions } => {
+            if current.done {
+                return Err("episode is terminal; reset before evaluating".into());
+            }
             if actions.is_empty()
                 || actions.len() > 6
                 || actions.iter().any(|seq| seq.is_empty() || seq.len() > 4)
