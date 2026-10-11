@@ -260,12 +260,12 @@ def planning_decision(sim, observation, previous, planner, models, config):
     return action, details
 
 
-def run_episode(sim, scenario, seed, planner, models, config):
+def run_episode(sim, scenario, seed, planner, models, config, *, decider=planning_decision):
     before = sim.reset(scenario["parameters"])
     previous = None
     history = []
     while not before["done"]:
-        action, decision = planning_decision(sim, before, previous, planner, models, config)
+        action, decision = decider(sim, before, previous, planner, models, config)
         transition = sim.step(action)
         after = transition["observation"]
         history.append({"before": before, "action": action, "after": after, "decision": decision})
@@ -282,7 +282,7 @@ def run_episode(sim, scenario, seed, planner, models, config):
     }
 
 
-def summarize_study(windows, episodes, calibration):
+def summarize_study(windows, episodes, calibration, *, planners=PLANNERS):
     predictions = {}
     for method in ("delta_model", "command_following", "residual_model", "damage_branches"):
         predictions[method] = {
@@ -301,7 +301,7 @@ def summarize_study(windows, episodes, calibration):
             for horizon in sorted({r["horizon"] for r in windows})
         }
     controllers = {}
-    for planner in PLANNERS:
+    for planner in planners:
         subset = [e for e in episodes if e["planner"] == planner]
         decisions = [h["decision"] for e in subset for h in e["history"]]
         controllers[planner] = {

@@ -1,0 +1,381 @@
+teacher 307 train-000: success (8 actions)
+teacher 307 train-001: success (9 actions)
+teacher 307 train-002: success (9 actions)
+teacher 307 train-003: success (10 actions)
+teacher 307 train-004: success (10 actions)
+teacher 307 train-005: success (11 actions)
+teacher 307 train-006: success (9 actions)
+teacher 307 train-007: success (8 actions)
+teacher 307 train-008: success (9 actions)
+teacher 307 train-009: success (9 actions)
+teacher 307 train-010: success (8 actions)
+teacher 307 train-011: success (9 actions)
+teacher 307 train-012: success (8 actions)
+teacher 307 train-013: success (8 actions)
+teacher 307 train-014: success (9 actions)
+teacher 307 train-015: success (9 actions)
+teacher 307 calibration-000: success (10 actions)
+teacher 307 calibration-001: success (9 actions)
+teacher 307 calibration-002: success (8 actions)
+teacher 307 calibration-003: success (8 actions)
+teacher 307 calibration-004: success (8 actions)
+teacher 307 calibration-005: success (10 actions)
+teacher 307 calibration-006: success (9 actions)
+teacher 307 calibration-007: success (9 actions)
+Saving the dataset (0/1 shards):   0%|          | 0/848 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 848/848 [00:00<00:00, 81271.59 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 848/848 [00:00<00:00, 80295.51 examples/s]
+Saving the dataset (0/1 shards):   0%|          | 0/421 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 421/421 [00:00<00:00, 57544.22 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 421/421 [00:00<00:00, 56790.98 examples/s]
+teacher 307 test-000: success (9 actions)
+teacher 307 test-001: success (9 actions)
+teacher 307 test-002: success (11 actions)
+teacher 307 test-003: success (9 actions)
+teacher 307 test-004: success (8 actions)
+teacher 307 test-005: success (10 actions)
+teacher 307 test-006: success (8 actions)
+teacher 307 test-007: success (9 actions)
+teacher 307 test-008: success (8 actions)
+teacher 307 test-009: success (9 actions)
+teacher 307 test-010: success (10 actions)
+teacher 307 test-011: success (11 actions)
+drift 307: scoring held-out recursive windows
+closed loop 307 test-000 force_threshold: success
+closed loop 307 test-000 delta_model: success
+closed loop 307 test-000 residual_model: success
+closed loop 307 test-000 damage_branches: success
+closed loop 307 test-000 adaptive_verification: success
+closed loop 307 test-000 always_three_verification: success
+closed loop 307 test-000 physics_eleven: success
+closed loop 307 test-001 force_threshold: force_violation
+closed loop 307 test-001 delta_model: success
+closed loop 307 test-001 residual_model: success
+closed loop 307 test-001 damage_branches: force_violation
+closed loop 307 test-001 adaptive_verification: success
+closed loop 307 test-001 always_three_verification: success
+closed loop 307 test-001 physics_eleven: success
+closed loop 307 test-002 force_threshold: stopped
+closed loop 307 test-002 delta_model: success
+closed loop 307 test-002 residual_model: success
+closed loop 307 test-002 damage_branches: success
+closed loop 307 test-002 adaptive_verification: success
+closed loop 307 test-002 always_three_verification: success
+closed loop 307 test-002 physics_eleven: success
+closed loop 307 test-003 force_threshold: force_violation
+closed loop 307 test-003 delta_model: force_violation
+closed loop 307 test-003 residual_model: force_violation
+closed loop 307 test-003 damage_branches: force_violation
+closed loop 307 test-003 adaptive_verification: success
+closed loop 307 test-003 always_three_verification: success
+closed loop 307 test-003 physics_eleven: success
+closed loop 307 test-004 force_threshold: success
+closed loop 307 test-004 delta_model: success
+closed loop 307 test-004 residual_model: success
+closed loop 307 test-004 damage_branches: success
+closed loop 307 test-004 adaptive_verification: success
+closed loop 307 test-004 always_three_verification: success
+closed loop 307 test-004 physics_eleven: success
+closed loop 307 test-005 force_threshold: success
+closed loop 307 test-005 delta_model: success
+closed loop 307 test-005 residual_model: success
+closed loop 307 test-005 damage_branches: success
+closed loop 307 test-005 adaptive_verification: success
+closed loop 307 test-005 always_three_verification: success
+closed loop 307 test-005 physics_eleven: success
+closed loop 307 test-006 force_threshold: success
+closed loop 307 test-006 delta_model: success
+closed loop 307 test-006 residual_model: success
+closed loop 307 test-006 damage_branches: success
+closed loop 307 test-006 adaptive_verification: success
+closed loop 307 test-006 always_three_verification: success
+closed loop 307 test-006 physics_eleven: success
+closed loop 307 test-007 force_threshold: success
+closed loop 307 test-007 delta_model: success
+closed loop 307 test-007 residual_model: success
+closed loop 307 test-007 damage_branches: success
+closed loop 307 test-007 adaptive_verification: success
+closed loop 307 test-007 always_three_verification: success
+closed loop 307 test-007 physics_eleven: success
+closed loop 307 test-008 force_threshold: success
+closed loop 307 test-008 delta_model: success
+closed loop 307 test-008 residual_model: success
+closed loop 307 test-008 damage_branches: success
+closed loop 307 test-008 adaptive_verification: success
+closed loop 307 test-008 always_three_verification: success
+closed loop 307 test-008 physics_eleven: success
+closed loop 307 test-009 force_threshold: success
+closed loop 307 test-009 delta_model: success
+closed loop 307 test-009 residual_model: success
+closed loop 307 test-009 damage_branches: success
+closed loop 307 test-009 adaptive_verification: success
+closed loop 307 test-009 always_three_verification: success
+closed loop 307 test-009 physics_eleven: success
+closed loop 307 test-010 force_threshold: stopped
+closed loop 307 test-010 delta_model: success
+closed loop 307 test-010 residual_model: success
+closed loop 307 test-010 damage_branches: success
+closed loop 307 test-010 adaptive_verification: success
+closed loop 307 test-010 always_three_verification: success
+closed loop 307 test-010 physics_eleven: success
+closed loop 307 test-011 force_threshold: success
+closed loop 307 test-011 delta_model: success
+closed loop 307 test-011 residual_model: success
+closed loop 307 test-011 damage_branches: success
+closed loop 307 test-011 adaptive_verification: success
+closed loop 307 test-011 always_three_verification: success
+closed loop 307 test-011 physics_eleven: success
+teacher 401 train-000: success (10 actions)
+teacher 401 train-001: success (10 actions)
+teacher 401 train-002: success (8 actions)
+teacher 401 train-003: success (9 actions)
+teacher 401 train-004: success (9 actions)
+teacher 401 train-005: success (8 actions)
+teacher 401 train-006: success (9 actions)
+teacher 401 train-007: success (9 actions)
+teacher 401 train-008: success (9 actions)
+teacher 401 train-009: success (9 actions)
+teacher 401 train-010: success (8 actions)
+teacher 401 train-011: success (10 actions)
+teacher 401 train-012: success (9 actions)
+teacher 401 train-013: success (9 actions)
+teacher 401 train-014: success (9 actions)
+teacher 401 train-015: success (9 actions)
+teacher 401 calibration-000: success (11 actions)
+teacher 401 calibration-001: success (8 actions)
+teacher 401 calibration-002: success (9 actions)
+teacher 401 calibration-003: success (9 actions)
+teacher 401 calibration-004: success (9 actions)
+teacher 401 calibration-005: success (10 actions)
+teacher 401 calibration-006: success (8 actions)
+teacher 401 calibration-007: success (12 actions)
+Saving the dataset (0/1 shards):   0%|          | 0/854 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 854/854 [00:00<00:00, 93694.37 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 854/854 [00:00<00:00, 92827.52 examples/s]
+Saving the dataset (0/1 shards):   0%|          | 0/451 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 451/451 [00:00<00:00, 58313.48 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 451/451 [00:00<00:00, 57754.44 examples/s]
+teacher 401 test-000: success (8 actions)
+teacher 401 test-001: success (12 actions)
+teacher 401 test-002: success (9 actions)
+teacher 401 test-003: success (11 actions)
+teacher 401 test-004: success (9 actions)
+teacher 401 test-005: success (9 actions)
+teacher 401 test-006: success (8 actions)
+teacher 401 test-007: success (8 actions)
+teacher 401 test-008: success (10 actions)
+teacher 401 test-009: success (9 actions)
+teacher 401 test-010: success (9 actions)
+teacher 401 test-011: success (11 actions)
+drift 401: scoring held-out recursive windows
+closed loop 401 test-000 force_threshold: success
+closed loop 401 test-000 delta_model: success
+closed loop 401 test-000 residual_model: success
+closed loop 401 test-000 damage_branches: success
+closed loop 401 test-000 adaptive_verification: success
+closed loop 401 test-000 always_three_verification: success
+closed loop 401 test-000 physics_eleven: success
+closed loop 401 test-001 force_threshold: success
+closed loop 401 test-001 delta_model: success
+closed loop 401 test-001 residual_model: success
+closed loop 401 test-001 damage_branches: success
+closed loop 401 test-001 adaptive_verification: success
+closed loop 401 test-001 always_three_verification: success
+closed loop 401 test-001 physics_eleven: success
+closed loop 401 test-002 force_threshold: success
+closed loop 401 test-002 delta_model: success
+closed loop 401 test-002 residual_model: success
+closed loop 401 test-002 damage_branches: success
+closed loop 401 test-002 adaptive_verification: success
+closed loop 401 test-002 always_three_verification: success
+closed loop 401 test-002 physics_eleven: success
+closed loop 401 test-003 force_threshold: success
+closed loop 401 test-003 delta_model: success
+closed loop 401 test-003 residual_model: success
+closed loop 401 test-003 damage_branches: success
+closed loop 401 test-003 adaptive_verification: success
+closed loop 401 test-003 always_three_verification: success
+closed loop 401 test-003 physics_eleven: success
+closed loop 401 test-004 force_threshold: success
+closed loop 401 test-004 delta_model: success
+closed loop 401 test-004 residual_model: success
+closed loop 401 test-004 damage_branches: success
+closed loop 401 test-004 adaptive_verification: success
+closed loop 401 test-004 always_three_verification: success
+closed loop 401 test-004 physics_eleven: success
+closed loop 401 test-005 force_threshold: success
+closed loop 401 test-005 delta_model: success
+closed loop 401 test-005 residual_model: success
+closed loop 401 test-005 damage_branches: success
+closed loop 401 test-005 adaptive_verification: success
+closed loop 401 test-005 always_three_verification: success
+closed loop 401 test-005 physics_eleven: success
+closed loop 401 test-006 force_threshold: success
+closed loop 401 test-006 delta_model: success
+closed loop 401 test-006 residual_model: success
+closed loop 401 test-006 damage_branches: success
+closed loop 401 test-006 adaptive_verification: success
+closed loop 401 test-006 always_three_verification: success
+closed loop 401 test-006 physics_eleven: success
+closed loop 401 test-007 force_threshold: success
+closed loop 401 test-007 delta_model: success
+closed loop 401 test-007 residual_model: success
+closed loop 401 test-007 damage_branches: success
+closed loop 401 test-007 adaptive_verification: success
+closed loop 401 test-007 always_three_verification: success
+closed loop 401 test-007 physics_eleven: success
+closed loop 401 test-008 force_threshold: stopped
+closed loop 401 test-008 delta_model: force_violation
+closed loop 401 test-008 residual_model: force_violation
+closed loop 401 test-008 damage_branches: force_violation
+closed loop 401 test-008 adaptive_verification: stopped
+closed loop 401 test-008 always_three_verification: stopped
+closed loop 401 test-008 physics_eleven: success
+closed loop 401 test-009 force_threshold: success
+closed loop 401 test-009 delta_model: stopped
+closed loop 401 test-009 residual_model: force_violation
+closed loop 401 test-009 damage_branches: success
+closed loop 401 test-009 adaptive_verification: success
+closed loop 401 test-009 always_three_verification: success
+closed loop 401 test-009 physics_eleven: success
+closed loop 401 test-010 force_threshold: success
+closed loop 401 test-010 delta_model: force_violation
+closed loop 401 test-010 residual_model: success
+closed loop 401 test-010 damage_branches: success
+closed loop 401 test-010 adaptive_verification: success
+closed loop 401 test-010 always_three_verification: success
+closed loop 401 test-010 physics_eleven: success
+closed loop 401 test-011 force_threshold: success
+closed loop 401 test-011 delta_model: success
+closed loop 401 test-011 residual_model: success
+closed loop 401 test-011 damage_branches: success
+closed loop 401 test-011 adaptive_verification: success
+closed loop 401 test-011 always_three_verification: success
+closed loop 401 test-011 physics_eleven: success
+{
+  "force_threshold": {
+    "episodes": 24,
+    "success": 19,
+    "force_violation": 2,
+    "stopped": 3,
+    "timeout": 0,
+    "actions": 198,
+    "rollouts": 0,
+    "planning_physics_steps": 0,
+    "mean_decision_ms": 0.0006534121554307264,
+    "p95_decision_ms": 0.001631048507988452,
+    "verified_decisions": 0,
+    "decision_count": 198,
+    "trigger_counts": {
+      "upper_load": 0,
+      "predicted_attachment_change": 0,
+      "observed_damage": 0
+    }
+  },
+  "delta_model": {
+    "episodes": 24,
+    "success": 20,
+    "force_violation": 3,
+    "stopped": 1,
+    "timeout": 0,
+    "actions": 225,
+    "rollouts": 0,
+    "planning_physics_steps": 0,
+    "mean_decision_ms": 35.53961367035905,
+    "p95_decision_ms": 36.002857983112335,
+    "verified_decisions": 0,
+    "decision_count": 225,
+    "trigger_counts": {
+      "upper_load": 0,
+      "predicted_attachment_change": 0,
+      "observed_damage": 0
+    }
+  },
+  "residual_model": {
+    "episodes": 24,
+    "success": 21,
+    "force_violation": 3,
+    "stopped": 0,
+    "timeout": 0,
+    "actions": 227,
+    "rollouts": 0,
+    "planning_physics_steps": 0,
+    "mean_decision_ms": 5.30424653162712,
+    "p95_decision_ms": 5.60282040387392,
+    "verified_decisions": 0,
+    "decision_count": 227,
+    "trigger_counts": {
+      "upper_load": 0,
+      "predicted_attachment_change": 0,
+      "observed_damage": 0
+    }
+  },
+  "damage_branches": {
+    "episodes": 24,
+    "success": 21,
+    "force_violation": 3,
+    "stopped": 0,
+    "timeout": 0,
+    "actions": 210,
+    "rollouts": 0,
+    "planning_physics_steps": 0,
+    "mean_decision_ms": 18.080938669542473,
+    "p95_decision_ms": 28.53309998754412,
+    "verified_decisions": 0,
+    "decision_count": 210,
+    "trigger_counts": {
+      "upper_load": 0,
+      "predicted_attachment_change": 0,
+      "observed_damage": 0
+    }
+  },
+  "adaptive_verification": {
+    "episodes": 24,
+    "success": 23,
+    "force_violation": 0,
+    "stopped": 1,
+    "timeout": 0,
+    "actions": 223,
+    "rollouts": 588,
+    "planning_physics_steps": 17599,
+    "mean_decision_ms": 81.95595238399545,
+    "p95_decision_ms": 137.91323006153095,
+    "verified_decisions": 196,
+    "decision_count": 223,
+    "trigger_counts": {
+      "upper_load": 169,
+      "predicted_attachment_change": 124,
+      "observed_damage": 31
+    }
+  },
+  "always_three_verification": {
+    "episodes": 24,
+    "success": 23,
+    "force_violation": 0,
+    "stopped": 1,
+    "timeout": 0,
+    "actions": 223,
+    "rollouts": 669,
+    "planning_physics_steps": 20143,
+    "mean_decision_ms": 90.5252326396816,
+    "p95_decision_ms": 143.33045003004366,
+    "verified_decisions": 223,
+    "decision_count": 223,
+    "trigger_counts": {
+      "upper_load": 169,
+      "predicted_attachment_change": 124,
+      "observed_damage": 31
+    }
+  },
+  "physics_eleven": {
+    "episodes": 24,
+    "success": 24,
+    "force_violation": 0,
+    "stopped": 0,
+    "timeout": 0,
+    "actions": 224,
+    "rollouts": 2464,
+    "planning_physics_steps": 75095,
+    "mean_decision_ms": 304.6657617129053,
+    "p95_decision_ms": 607.6460110256448,
+    "verified_decisions": 224,
+    "decision_count": 224,
+    "trigger_counts": {
+      "upper_load": 0,
+      "predicted_attachment_change": 0,
+      "observed_damage": 0
+    }
+  }
+}

@@ -28,10 +28,13 @@ NAMES = {
     "damage_branches": "Damage branches",
     "force_threshold": "Force threshold",
     "adaptive_verification": "Adaptive verification",
+    "progressive_verification": "Progressive verification",
     "always_three_verification": "Always verify three",
     "physics_eleven": "Physics: eleven branches",
 }
 COLORS = ["#68707a", "#c59920", "#a44568", "#128a83"]
+MODE_COLORS = ["#7259a1", "#c59920", "#bc4356", "#3386b1"]
+MODE_NAMES = ["Neither", "Left only", "Right only", "Both"]
 
 
 def read_gzip(path):
@@ -75,7 +78,10 @@ def figures(summary, output, seeds):
     figure.suptitle(f"Held-out dynamics | task-averaged errors | seeds {seed_label}", fontsize=14)
     save_figure(figure, output / "damage-drift.png")
 
-    controllers = summary["controllers"]
+    planning_figure(summary["controllers"], output / "damage-planning.png")
+
+
+def planning_figure(controllers, destination):
     methods = list(controllers)
     figure, axes = plt.subplots(1, 3, figsize=(15, 5.5), layout="constrained")
     left = np.zeros(len(methods))
@@ -119,7 +125,7 @@ def figures(summary, output, seeds):
         "Actual closed-loop Rapier outcomes | all test tasks retained | no physical trials",
         fontsize=14,
     )
-    save_figure(figure, output / "damage-planning.png")
+    save_figure(figure, destination)
 
 
 def animation(run, output, manifest):
@@ -222,7 +228,7 @@ def animation(run, output, manifest):
             if index:
                 outline(
                     mode.observation,
-                    color="#bc4356",
+                    color=MODE_COLORS[mask],
                     alpha=max(0.15, mode.probability),
                     linestyle="--",
                     linewidth=1.2,
@@ -232,7 +238,9 @@ def animation(run, output, manifest):
         action = "initial" if index == 0 else episode["history"][index - 1]["action"]
         scene.set_title(
             f"Action {index}: {action} | actual t = {times[index]:.3f} s | {actual['outcome']}\n"
-            f"Actual attachments: {actual['connected']} | torn cells: {actual['torn_cells']}",
+            f"Left: {'attached' if actual['connected'][0] else 'detached'} | "
+            f"Right: {'attached' if actual['connected'][1] else 'detached'} | "
+            f"Torn cells: {actual['torn_cells']}",
             fontsize=11,
         )
         scene.legend(loc="upper left", fontsize=8)
@@ -246,13 +254,17 @@ def animation(run, output, manifest):
             label="Actual sampled attachment load",
         )
         if index:
-            for mode in belief:
+            for i, mode in enumerate(belief):
+                mask = int(mode.observation["connected"][0]) | (
+                    int(mode.observation["connected"][1]) << 1
+                )
                 load.scatter(
                     times[index],
                     mode.observation["force"],
-                    color="#bc4356",
+                    color=MODE_COLORS[mask],
                     alpha=max(0.15, mode.probability),
                     s=30,
+                    label="One-action forecast modes" if i == 0 else None,
                 )
         load.axhline(
             limit, color="#68707a", linestyle="--", label=f"Configured limit: {limit:.2f} N"
@@ -262,7 +274,7 @@ def animation(run, output, manifest):
                 times[cut], color="#c59920", linestyle=":", label="Hidden scheduled blade event"
             )
         load.set(
-            xlim=(0, max(times[-1], 0.1)),
+            xlim=(0, max(times[-1], 0.1) * 1.03),
             ylim=(
                 0,
                 max(limit, max(forces), max(m.observation["force"] for b in beliefs for m in b))
@@ -273,10 +285,10 @@ def animation(run, output, manifest):
         )
         load.legend(loc="upper left", fontsize=8)
         load.grid(alpha=0.15)
-        topology.bar(range(4), probabilities, color=COLORS)
+        topology.bar(range(4), probabilities, color=MODE_COLORS)
         topology.set(
             xticks=range(4),
-            xticklabels=["Neither", "Left only", "Right only", "Both"],
+            xticklabels=MODE_NAMES,
             ylim=(0, 1.17),
             ylabel="Forecast probability",
         )
@@ -299,6 +311,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--progressive", type=Path)
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError("Use a new visual evidence directory")
@@ -313,6 +326,16 @@ def main():
         args.output,
         manifest["config"]["seeds"],
     )
+    progressive_manifest = None
+    if args.progressive:
+        for name, digest in json.loads((args.progressive / "checksums.json").read_text()).items():
+            if binary_digest(args.progressive / name) != digest:
+                raise ValueError(f"Progressive evidence checksum mismatch: {name}")
+        planning_figure(
+            json.loads((args.progressive / "summary.json").read_text()),
+            args.output / "progressive-planning.png",
+        )
+        progressive_manifest = json.loads((args.progressive / "manifest.json").read_text())
     frames = animation(args.run, args.output, manifest)
     write_json(
         args.output / "manifest.json",
@@ -327,6 +350,7 @@ def main():
             ),
             "animations": {"damage-branches": frames},
             "physical_trials": 0,
+            "progressive_source_manifest": progressive_manifest,
         },
     )
     plots = "".join(
@@ -343,6 +367,14 @@ def main():
             ),
         ]
     )
+    if args.progressive:
+        plots += (
+            '<figure><a href="progressive-planning.png"><img src="progressive-planning.png" '
+            'alt="Progressive verification compared on fresh tasks with unchanged models"></a>'
+            "<figcaption>Fresh seeds 503/601, unchanged models 307/401. Progressive verification "
+            "widens an unsafe shortlist up to eleven branches, not a fixed-three budget. "
+            '<a href="progressive-planning.pdf">PDF</a></figcaption></figure>'
+        )
     (args.output / "index.html").write_text(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

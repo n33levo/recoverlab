@@ -239,3 +239,13 @@
   motion actions, natural tears, external cuts, and restores pass (6 Rust tests).
 - Preserved `damage-01`; amended the protocol to use fresh seeds 307/401 after
   correcting the worker, without changing any modeling or planner settings.
+- Corrected run: 168 episodes on 24 fresh tasks, plus teacher drift. Adaptive
+  verification completed 23/24 with zero observed violations; always-three
+  produced the same outcomes. Adaptive used 588 versus 669 physics branches.
+  Full eleven-branch planning completed 24/24. Branching alone had three
+  violations. Archived all outcomes rather than promoting the model as safer.
+- Independent replay verified 192 episodes/1,754 actions, 2,528 prediction rows,
+  and 641 executed verified first steps with no verifier mismatches. The original
+  run's 100 mismatches, including its false-safe outcome, remain archived.
+- Added a bounded widening fallback for failed shortlists. Frozen a separate
+  comparison on seeds 503/601 using the existing, unchanged 307/401 models.

@@ -41,7 +41,10 @@ prediction errors; it is never fed back as a physical branch.
   expose the scheduled future cut to any model or planner. Actual cut-crossing
   transitions are excluded from fitting: an unobserved external intervention is
   not an action-conditioned fracture mechanism.
-- 64 ExtraTrees, depth 16, minimum leaf 3, one CPU thread; no model-size search.
+- 64 trees per ExtraTrees regressor/classifier, depth 16, minimum leaf 3,
+  one CPU thread; no model-size search. The branch model has a classifier,
+  per-mask regressors, and a global fallback, so its total capacity is larger
+  than a single-regressor ablation. Measured latency includes that extra work.
 - Compare old normalized delta regression, command-following baseline,
   command-relative residual regression, and topology-conditioned residual
   branches. All learned variants receive the same fitting transitions.
@@ -110,3 +113,20 @@ the corrected worker. All model settings, thresholds, distributions, cut timing,
 baselines, and scoring remain unchanged. No tuning against first-run test results.
 Verify fork-versus-replay equivalence across natural and external tears, all five
 motion actions, and save/restore before collecting the replacement study.
+
+## Progressive search amendment
+
+The corrected run completed 23/24 tasks with adaptive verification, stopping on
+one task that full eleven-branch planning completed. A failed three-plan shortlist
+is not evidence that every action is unsafe. Add bounded search widening: after
+all three verified candidates violate the limit, check the next three ranked
+sequences, then the next three, then the last two, stopping at the first batch
+with a safe plan. Stop only after exhausting all eleven if none are safe.
+
+Freeze a separate planning comparison on new scenario seeds 503/601, twelve
+test tasks each, with the already fitted/calibrated models 307/401 respectively.
+No refitting, threshold changes, or test-informed model changes. Compare adaptive,
+progressive, always-three verification, and full eleven-branch physics. This
+tests a budget/fallback improvement, not a claim that widening itself is new.
+Preserve both earlier studies. Report widening frequency and variable worst-case
+budget, not a false fixed-three budget for the progressive controller.

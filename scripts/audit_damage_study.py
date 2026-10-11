@@ -189,7 +189,9 @@ def main():
         assert not result["verifier_mismatches"], "Physics verification differs from execution"
     args.output.parent.mkdir(parents=True, exist_ok=True)
     write_json(args.output, result)
-    print(json.dumps({k: v for k, v in result.items() if k != "load_coverage"}, indent=2))
+    compact = {k: v for k, v in result.items() if k not in ("load_coverage", "verifier_mismatches")}
+    compact["verifier_mismatch_count"] = len(result["verifier_mismatches"])
+    print(json.dumps(compact, indent=2))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,3279 @@
+{
+  "files_checksum_verified": 200,
+  "prediction_error_rows_verified": 2560,
+  "replayed_episodes": 192,
+  "replayed_actions": 1682,
+  "verified_first_steps": 628,
+  "verifier_mismatches": [
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 4.731473922729492,
+      "actual_force_n": 4.731473922729492,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 4.731473922729492,
+      "actual_force_n": 4.731473922729492,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "peel_left",
+      "predicted_force_n": 5.905912399291992,
+      "actual_force_n": 5.905908584594727,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "planner": "physics_eleven",
+      "step": 9,
+      "action": "pull",
+      "predicted_force_n": 9.043441772460938,
+      "actual_force_n": 12.59032154083252,
+      "predicted_outcome": "success",
+      "actual_outcome": "force_violation",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "adaptive_verification",
+      "step": 3,
+      "action": "pull",
+      "predicted_force_n": 6.869068622589111,
+      "actual_force_n": 6.866807460784912,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "adaptive_verification",
+      "step": 4,
+      "action": "pull",
+      "predicted_force_n": 6.886483669281006,
+      "actual_force_n": 6.886483669281006,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 5.050771713256836,
+      "actual_force_n": 5.081489562988281,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "always_three_verification",
+      "step": 3,
+      "action": "pull",
+      "predicted_force_n": 6.869068622589111,
+      "actual_force_n": 6.866807460784912,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "always_three_verification",
+      "step": 4,
+      "action": "pull",
+      "predicted_force_n": 6.886483669281006,
+      "actual_force_n": 6.886483669281006,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 5.050771713256836,
+      "actual_force_n": 5.081489562988281,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 3,
+      "action": "pull",
+      "predicted_force_n": 6.869068622589111,
+      "actual_force_n": 6.866807460784912,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 4,
+      "action": "peel_left",
+      "predicted_force_n": 6.314966201782227,
+      "actual_force_n": 6.314966201782227,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 4.252407073974609,
+      "actual_force_n": 4.2856597900390625,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 5.538355827331543,
+      "actual_force_n": 5.383498668670654,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 3.6513466835021973,
+      "actual_force_n": 3.6513466835021973,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "planner": "adaptive_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.6404011249542236,
+      "actual_force_n": 3.6403756141662598,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "planner": "always_three_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.6404011249542236,
+      "actual_force_n": 3.6403756141662598,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "adaptive_verification",
+      "step": 4,
+      "action": "peel_left",
+      "predicted_force_n": 7.939050674438477,
+      "actual_force_n": 8.352194786071777,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 5.495265960693359,
+      "actual_force_n": 5.509589672088623,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "adaptive_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.435239553451538,
+      "actual_force_n": 3.2943975925445557,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "adaptive_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 2.435119390487671,
+      "actual_force_n": 2.2755613327026367,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "always_three_verification",
+      "step": 4,
+      "action": "peel_left",
+      "predicted_force_n": 7.939050674438477,
+      "actual_force_n": 8.352194786071777,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 5.495265960693359,
+      "actual_force_n": 5.509589672088623,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "always_three_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.435239553451538,
+      "actual_force_n": 3.2943975925445557,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "always_three_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 2.435119390487671,
+      "actual_force_n": 2.2755613327026367,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "physics_eleven",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.5124094486236572,
+      "actual_force_n": 3.5126585960388184,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "physics_eleven",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 2.295154333114624,
+      "actual_force_n": 2.295111656188965,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "physics_eleven",
+      "step": 7,
+      "action": "peel_right",
+      "predicted_force_n": 3.857362747192383,
+      "actual_force_n": 3.857362747192383,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 4.134462356567383,
+      "actual_force_n": 4.134474277496338,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "planner": "physics_eleven",
+      "step": 9,
+      "action": "pull",
+      "predicted_force_n": 3.52313494682312,
+      "actual_force_n": 3.5233631134033203,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.4550349712371826,
+      "actual_force_n": 3.455092191696167,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.4550349712371826,
+      "actual_force_n": 3.455092191696167,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "planner": "adaptive_verification",
+      "step": 4,
+      "action": "pull",
+      "predicted_force_n": 3.1469929218292236,
+      "actual_force_n": 3.1469929218292236,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "planner": "adaptive_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 3.827768564224243,
+      "actual_force_n": 3.828571081161499,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "planner": "always_three_verification",
+      "step": 4,
+      "action": "pull",
+      "predicted_force_n": 3.1469929218292236,
+      "actual_force_n": 3.1469929218292236,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "planner": "always_three_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 3.827768564224243,
+      "actual_force_n": 3.828571081161499,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "planner": "physics_eleven",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.712087869644165,
+      "actual_force_n": 3.7469847202301025,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 1.7467389106750488,
+      "actual_force_n": 1.7467389106750488,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "planner": "adaptive_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 1.1878951787948608,
+      "actual_force_n": 1.1874797344207764,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "planner": "always_three_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 1.1878951787948608,
+      "actual_force_n": 1.1874797344207764,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.757659673690796,
+      "actual_force_n": 3.7576420307159424,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "adaptive_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 4.029306411743164,
+      "actual_force_n": 4.029306411743164,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "adaptive_verification",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 5.51565408706665,
+      "actual_force_n": 5.515635013580322,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.757659673690796,
+      "actual_force_n": 3.7576420307159424,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "always_three_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 4.029306411743164,
+      "actual_force_n": 4.029306411743164,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "always_three_verification",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 5.51565408706665,
+      "actual_force_n": 5.515635013580322,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "physics_eleven",
+      "step": 5,
+      "action": "peel_left",
+      "predicted_force_n": 4.794624328613281,
+      "actual_force_n": 4.727962970733643,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "physics_eleven",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.0281622409820557,
+      "actual_force_n": 3.0281622409820557,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "planner": "physics_eleven",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 1.4655295610427856,
+      "actual_force_n": 1.4655295610427856,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "peel_right",
+      "predicted_force_n": 3.550532341003418,
+      "actual_force_n": 3.5591351985931396,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "adaptive_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.6469109058380127,
+      "actual_force_n": 3.794604778289795,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "adaptive_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 2.637880802154541,
+      "actual_force_n": 2.636662483215332,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "peel_right",
+      "predicted_force_n": 3.550532341003418,
+      "actual_force_n": 3.5591351985931396,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "always_three_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.6469109058380127,
+      "actual_force_n": 3.794604778289795,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "always_three_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 2.637880802154541,
+      "actual_force_n": 2.636662483215332,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "physics_eleven",
+      "step": 5,
+      "action": "peel_right",
+      "predicted_force_n": 3.550532341003418,
+      "actual_force_n": 3.5591351985931396,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "physics_eleven",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.6469109058380127,
+      "actual_force_n": 3.794604778289795,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "planner": "physics_eleven",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 2.637880802154541,
+      "actual_force_n": 2.636662483215332,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 7.387114524841309,
+      "actual_force_n": 7.387195587158203,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "adaptive_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.9458680152893066,
+      "actual_force_n": 3.950817823410034,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "adaptive_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 5.357568740844727,
+      "actual_force_n": 5.357568740844727,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "adaptive_verification",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 21.74744987487793,
+      "actual_force_n": 21.74744987487793,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 7.387114524841309,
+      "actual_force_n": 7.387195587158203,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "always_three_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 3.9458680152893066,
+      "actual_force_n": 3.950817823410034,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "always_three_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 5.357568740844727,
+      "actual_force_n": 5.357568740844727,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "always_three_verification",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 21.74744987487793,
+      "actual_force_n": 21.74744987487793,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 4,
+      "action": "pull",
+      "predicted_force_n": 5.234078407287598,
+      "actual_force_n": 6.005428314208984,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 21.87383270263672,
+      "actual_force_n": 21.87383270263672,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 15.913495063781738,
+      "actual_force_n": 15.913495063781738,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 15.43714714050293,
+      "actual_force_n": 15.435558319091797,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 16.08320426940918,
+      "actual_force_n": 16.084062576293945,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 9.000588417053223,
+      "actual_force_n": 9.007149696350098,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "adaptive_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 8.798779487609863,
+      "actual_force_n": 8.742830276489258,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "adaptive_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 6.281277179718018,
+      "actual_force_n": 6.280215740203857,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "adaptive_verification",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 4.734182834625244,
+      "actual_force_n": 4.734182834625244,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 9.000588417053223,
+      "actual_force_n": 9.007149696350098,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "always_three_verification",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 8.798779487609863,
+      "actual_force_n": 8.742830276489258,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "always_three_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 6.281277179718018,
+      "actual_force_n": 6.280215740203857,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "planner": "always_three_verification",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 4.734182834625244,
+      "actual_force_n": 4.734182834625244,
+      "predicted_outcome": "success",
+      "actual_outcome": "success",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "adaptive_verification",
+      "step": 3,
+      "action": "pull",
+      "predicted_force_n": 7.0295634269714355,
+      "actual_force_n": 7.029546737670898,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.2718257904052734,
+      "actual_force_n": 3.2718257904052734,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "always_three_verification",
+      "step": 3,
+      "action": "pull",
+      "predicted_force_n": 7.0295634269714355,
+      "actual_force_n": 7.029546737670898,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.2718257904052734,
+      "actual_force_n": 3.2718257904052734,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "always_three_verification",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 3.8108747005462646,
+      "actual_force_n": 3.811089277267456,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "physics_eleven",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 4.908445835113525,
+      "actual_force_n": 4.908445835113525,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "physics_eleven",
+      "step": 7,
+      "action": "pull",
+      "predicted_force_n": 5.453286647796631,
+      "actual_force_n": 5.41439962387085,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 6.378388404846191,
+      "actual_force_n": 6.378388404846191,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 2.844630479812622,
+      "actual_force_n": 2.8446359634399414,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 2.844630479812622,
+      "actual_force_n": 2.8446359634399414,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "planner": "physics_eleven",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 2.8024234771728516,
+      "actual_force_n": 2.8654158115386963,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "planner": "adaptive_verification",
+      "step": 8,
+      "action": "peel_left",
+      "predicted_force_n": 3.276146173477173,
+      "actual_force_n": 3.276146173477173,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "planner": "adaptive_verification",
+      "step": 9,
+      "action": "pull",
+      "predicted_force_n": 3.2404885292053223,
+      "actual_force_n": 3.2404913902282715,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "planner": "always_three_verification",
+      "step": 8,
+      "action": "peel_left",
+      "predicted_force_n": 3.276146173477173,
+      "actual_force_n": 3.276146173477173,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "planner": "always_three_verification",
+      "step": 9,
+      "action": "pull",
+      "predicted_force_n": 3.2404885292053223,
+      "actual_force_n": 3.2404913902282715,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "peel_left",
+      "predicted_force_n": 3.276146173477173,
+      "actual_force_n": 3.276146173477173,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "planner": "physics_eleven",
+      "step": 9,
+      "action": "pull",
+      "predicted_force_n": 3.2404885292053223,
+      "actual_force_n": 3.2404913902282715,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "planner": "adaptive_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.5650453567504883,
+      "actual_force_n": 3.565054416656494,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "planner": "always_three_verification",
+      "step": 5,
+      "action": "pull",
+      "predicted_force_n": 3.5650453567504883,
+      "actual_force_n": 3.565054416656494,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "planner": "physics_eleven",
+      "step": 6,
+      "action": "pull",
+      "predicted_force_n": 7.434074401855469,
+      "actual_force_n": 7.434074401855469,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "planner": "physics_eleven",
+      "step": 8,
+      "action": "pull",
+      "predicted_force_n": 1.3296573162078857,
+      "actual_force_n": 1.3296573162078857,
+      "predicted_outcome": "running",
+      "actual_outcome": "running",
+      "crossing_external_cut": false
+    }
+  ],
+  "paired_success_counts": {
+    "delta_model": {
+      "both_success": 19,
+      "adaptive_only_success": 3,
+      "baseline_only_success": 0,
+      "neither_success": 2
+    },
+    "residual_model": {
+      "both_success": 20,
+      "adaptive_only_success": 2,
+      "baseline_only_success": 0,
+      "neither_success": 2
+    },
+    "damage_branches": {
+      "both_success": 18,
+      "adaptive_only_success": 4,
+      "baseline_only_success": 0,
+      "neither_success": 2
+    },
+    "always_three_verification": {
+      "both_success": 22,
+      "adaptive_only_success": 0,
+      "baseline_only_success": 0,
+      "neither_success": 2
+    },
+    "physics_eleven": {
+      "both_success": 21,
+      "adaptive_only_success": 1,
+      "baseline_only_success": 2,
+      "neither_success": 0
+    }
+  },
+  "load_coverage": [
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 1,
+      "upper_load_ratio": 1.2116366304495112,
+      "actual_load_ratio": 0.325188510348044,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 2,
+      "upper_load_ratio": 1.3108089263767644,
+      "actual_load_ratio": 0.6870153811833527,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 3,
+      "upper_load_ratio": 1.4378700983018637,
+      "actual_load_ratio": 0.859275990731985,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 4,
+      "upper_load_ratio": 1.536130171546572,
+      "actual_load_ratio": 0.9693332398970121,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 5,
+      "upper_load_ratio": 1.4452725978961112,
+      "actual_load_ratio": 0.9124151855496274,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 6,
+      "upper_load_ratio": 1.402919633227227,
+      "actual_load_ratio": 0.9221668019951281,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 7,
+      "upper_load_ratio": 1.3004770517544113,
+      "actual_load_ratio": 0.4126010444421637,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 8,
+      "upper_load_ratio": 1.3148619548519977,
+      "actual_load_ratio": 0.5305304607261613,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-000",
+      "step": 9,
+      "upper_load_ratio": 1.181329116112792,
+      "actual_load_ratio": 1.1309943240861644,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 1,
+      "upper_load_ratio": 1.0534843764953628,
+      "actual_load_ratio": 0.15632078552085737,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 2,
+      "upper_load_ratio": 1.132679729061228,
+      "actual_load_ratio": 0.2190538012138292,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 3,
+      "upper_load_ratio": 1.2701412675601371,
+      "actual_load_ratio": 0.38755279777626017,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 4,
+      "upper_load_ratio": 1.2972969647760866,
+      "actual_load_ratio": 0.48797236800128624,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 5,
+      "upper_load_ratio": 1.3040832762154155,
+      "actual_load_ratio": 0.5787103839550559,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 6,
+      "upper_load_ratio": 1.3217069359536178,
+      "actual_load_ratio": 0.6531708108893736,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 7,
+      "upper_load_ratio": 1.3158018008696917,
+      "actual_load_ratio": 0.654462449358079,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 8,
+      "upper_load_ratio": 1.2762894593776797,
+      "actual_load_ratio": 0.40335926902503627,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 9,
+      "upper_load_ratio": 1.229369262619231,
+      "actual_load_ratio": 0.35938131145910374,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 10,
+      "upper_load_ratio": 1.2020668162409016,
+      "actual_load_ratio": 0.35298236378110315,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-001",
+      "step": 11,
+      "upper_load_ratio": 1.2857032685891192,
+      "actual_load_ratio": 0.3554843412682405,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 1,
+      "upper_load_ratio": 1.2491185569752292,
+      "actual_load_ratio": 0.2297268253532038,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 2,
+      "upper_load_ratio": 1.3367357691687827,
+      "actual_load_ratio": 0.27412073959476946,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 3,
+      "upper_load_ratio": 1.206609662084787,
+      "actual_load_ratio": 0.33481852604638207,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 4,
+      "upper_load_ratio": 1.2493764768272113,
+      "actual_load_ratio": 0.3079113092639067,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 5,
+      "upper_load_ratio": 1.1933669919861734,
+      "actual_load_ratio": 0.20896439899206196,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 6,
+      "upper_load_ratio": 1.2195319557865756,
+      "actual_load_ratio": 0.2176530518770033,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 7,
+      "upper_load_ratio": 1.0754623325241046,
+      "actual_load_ratio": 0.2624939026630192,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 8,
+      "upper_load_ratio": 1.1387671618937982,
+      "actual_load_ratio": 0.17803593906429535,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-002",
+      "step": 9,
+      "upper_load_ratio": 1.1086787078793412,
+      "actual_load_ratio": 0.06971067351335415,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 1,
+      "upper_load_ratio": 1.1634969617211026,
+      "actual_load_ratio": 0.12604805384023143,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 2,
+      "upper_load_ratio": 1.261712569395453,
+      "actual_load_ratio": 0.24615689925893688,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 3,
+      "upper_load_ratio": 1.3473039545306662,
+      "actual_load_ratio": 0.324574873383521,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 4,
+      "upper_load_ratio": 1.3995957311385316,
+      "actual_load_ratio": 0.32987886946795325,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 5,
+      "upper_load_ratio": 1.3832479914234819,
+      "actual_load_ratio": 0.33195906378916573,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 6,
+      "upper_load_ratio": 1.104420989434108,
+      "actual_load_ratio": 0.17149182161055732,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 7,
+      "upper_load_ratio": 1.048061501401271,
+      "actual_load_ratio": 0.1409280729871853,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-003",
+      "step": 8,
+      "upper_load_ratio": 1.0337283154585748,
+      "actual_load_ratio": 0.03248778392615575,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 1,
+      "upper_load_ratio": 1.1660979269274738,
+      "actual_load_ratio": 0.32473837965313185,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 2,
+      "upper_load_ratio": 1.3232125093781963,
+      "actual_load_ratio": 0.581041229745748,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 3,
+      "upper_load_ratio": 1.423083805822261,
+      "actual_load_ratio": 0.4707840342380891,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 4,
+      "upper_load_ratio": 1.3964113913985186,
+      "actual_load_ratio": 0.5608131479116595,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 5,
+      "upper_load_ratio": 1.4346821511598093,
+      "actual_load_ratio": 0.6164808016288303,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 6,
+      "upper_load_ratio": 1.4186548498940084,
+      "actual_load_ratio": 0.6559188206485568,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 7,
+      "upper_load_ratio": 1.3984880298486029,
+      "actual_load_ratio": 0.6108821375204323,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 8,
+      "upper_load_ratio": 1.336109832007061,
+      "actual_load_ratio": 0.4677400348505851,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 9,
+      "upper_load_ratio": 1.2934589835054309,
+      "actual_load_ratio": 0.4411042544751472,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 10,
+      "upper_load_ratio": 1.327461909591986,
+      "actual_load_ratio": 0.477961585238143,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-004",
+      "step": 11,
+      "upper_load_ratio": 1.316341206160386,
+      "actual_load_ratio": 0.41641072665841794,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 1,
+      "upper_load_ratio": 1.0340638834134885,
+      "actual_load_ratio": 0.11919159328084901,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 2,
+      "upper_load_ratio": 1.0890172376730847,
+      "actual_load_ratio": 0.15694581730005377,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 3,
+      "upper_load_ratio": 1.192327781986212,
+      "actual_load_ratio": 0.294345959277827,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 4,
+      "upper_load_ratio": 1.3106166710061076,
+      "actual_load_ratio": 0.36498724541717553,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 5,
+      "upper_load_ratio": 1.3453652805262988,
+      "actual_load_ratio": 0.38384735089669003,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 6,
+      "upper_load_ratio": 1.2792528348948524,
+      "actual_load_ratio": 0.39409793461619713,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 7,
+      "upper_load_ratio": 1.231977761486507,
+      "actual_load_ratio": 0.3950980151060792,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 8,
+      "upper_load_ratio": 1.243569737329626,
+      "actual_load_ratio": 0.26503704590886046,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 9,
+      "upper_load_ratio": 1.1384925263708192,
+      "actual_load_ratio": 0.2666000729696595,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-005",
+      "step": 10,
+      "upper_load_ratio": 1.2047465007981195,
+      "actual_load_ratio": 0.28989073099836576,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 1,
+      "upper_load_ratio": 1.4037697993078313,
+      "actual_load_ratio": 0.3058605462001754,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 2,
+      "upper_load_ratio": 1.4171379270913913,
+      "actual_load_ratio": 0.5740308998843049,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 3,
+      "upper_load_ratio": 1.443131032848782,
+      "actual_load_ratio": 0.6859022882105628,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 4,
+      "upper_load_ratio": 1.473970858218049,
+      "actual_load_ratio": 0.7144102425637141,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 5,
+      "upper_load_ratio": 1.4105985730363555,
+      "actual_load_ratio": 0.3393094733599435,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 6,
+      "upper_load_ratio": 1.160634210199777,
+      "actual_load_ratio": 0.22169906527265007,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 7,
+      "upper_load_ratio": 1.2528869752241285,
+      "actual_load_ratio": 0.372606584592102,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 8,
+      "upper_load_ratio": 1.270160430563861,
+      "actual_load_ratio": 0.3993745054812643,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-006",
+      "step": 9,
+      "upper_load_ratio": 1.265479790004204,
+      "actual_load_ratio": 0.34034348906349565,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 1,
+      "upper_load_ratio": 1.2580559403339473,
+      "actual_load_ratio": 0.17621186566789682,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 2,
+      "upper_load_ratio": 1.33946934559842,
+      "actual_load_ratio": 0.2154887669646781,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 3,
+      "upper_load_ratio": 1.3417351954275534,
+      "actual_load_ratio": 0.2690772373302013,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 4,
+      "upper_load_ratio": 1.294487484786341,
+      "actual_load_ratio": 0.3270724781301317,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 5,
+      "upper_load_ratio": 1.2327457216397435,
+      "actual_load_ratio": 0.29786796241190455,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 6,
+      "upper_load_ratio": 1.319936196974717,
+      "actual_load_ratio": 0.3005566899249533,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 7,
+      "upper_load_ratio": 1.0460074724551276,
+      "actual_load_ratio": 0.09567516071937407,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 8,
+      "upper_load_ratio": 1.0230050405826179,
+      "actual_load_ratio": 0.12027531142390342,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-007",
+      "step": 9,
+      "upper_load_ratio": 1.0289656054845373,
+      "actual_load_ratio": 0.04640238517396658,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 1,
+      "upper_load_ratio": 1.1615083055206685,
+      "actual_load_ratio": 0.14245796826847829,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 2,
+      "upper_load_ratio": 1.3631735435279042,
+      "actual_load_ratio": 0.3108682225943838,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 3,
+      "upper_load_ratio": 1.3087869389842584,
+      "actual_load_ratio": 0.3540336216620257,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 4,
+      "upper_load_ratio": 1.4255617194506165,
+      "actual_load_ratio": 0.40628332034944104,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 5,
+      "upper_load_ratio": 1.3246441138755976,
+      "actual_load_ratio": 0.17414778136780135,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 6,
+      "upper_load_ratio": 1.1182004530324021,
+      "actual_load_ratio": 0.07923364681129907,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 7,
+      "upper_load_ratio": 1.0805759088286861,
+      "actual_load_ratio": 0.13415256921502,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-008",
+      "step": 8,
+      "upper_load_ratio": 1.0867746423296467,
+      "actual_load_ratio": 0.08118279860617887,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 1,
+      "upper_load_ratio": 1.1122272789496943,
+      "actual_load_ratio": 0.1806515310962234,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 2,
+      "upper_load_ratio": 1.2914736106467413,
+      "actual_load_ratio": 0.28337839173138873,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 3,
+      "upper_load_ratio": 1.2320325702447135,
+      "actual_load_ratio": 0.24997539574316713,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 4,
+      "upper_load_ratio": 1.2556998925930891,
+      "actual_load_ratio": 0.32871968933420287,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 5,
+      "upper_load_ratio": 1.310482893252129,
+      "actual_load_ratio": 0.4070911395031719,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 6,
+      "upper_load_ratio": 1.1584669466335433,
+      "actual_load_ratio": 0.18704086875753442,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 7,
+      "upper_load_ratio": 1.0693303391080138,
+      "actual_load_ratio": 0.06957942407264679,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 8,
+      "upper_load_ratio": 1.0540033173512828,
+      "actual_load_ratio": 0.0492732665856406,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-009",
+      "step": 9,
+      "upper_load_ratio": 1.0467873871859876,
+      "actual_load_ratio": 0.008462112748512876,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 1,
+      "upper_load_ratio": 1.2136848626992773,
+      "actual_load_ratio": 0.3127851660242739,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 2,
+      "upper_load_ratio": 1.4076086364042253,
+      "actual_load_ratio": 0.6847969227408314,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 3,
+      "upper_load_ratio": 1.4820649727910684,
+      "actual_load_ratio": 0.8108543483215004,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 4,
+      "upper_load_ratio": 1.4781785011152313,
+      "actual_load_ratio": 0.787127399771121,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 5,
+      "upper_load_ratio": 1.4511893669005742,
+      "actual_load_ratio": 0.45391518364845324,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 6,
+      "upper_load_ratio": 1.1974494807727405,
+      "actual_load_ratio": 0.290723262479231,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 7,
+      "upper_load_ratio": 1.0897351206554937,
+      "actual_load_ratio": 0.14070036587865858,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 8,
+      "upper_load_ratio": 1.0724390363995766,
+      "actual_load_ratio": 0.13281252932747123,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-010",
+      "step": 9,
+      "upper_load_ratio": 1.0950753364031507,
+      "actual_load_ratio": 0.07846900551523554,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 1,
+      "upper_load_ratio": 1.2136848626992773,
+      "actual_load_ratio": 0.34784390747881927,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 2,
+      "upper_load_ratio": 1.355177336899533,
+      "actual_load_ratio": 0.7206254566173953,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 3,
+      "upper_load_ratio": 1.3630581263682469,
+      "actual_load_ratio": 0.7231515770872153,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 4,
+      "upper_load_ratio": 1.3242697301541333,
+      "actual_load_ratio": 0.7640130757883736,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 5,
+      "upper_load_ratio": 1.216794952397119,
+      "actual_load_ratio": 0.26795226667509786,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 6,
+      "upper_load_ratio": 1.1147132300889548,
+      "actual_load_ratio": 0.13782813346197662,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 7,
+      "upper_load_ratio": 1.1153437273560085,
+      "actual_load_ratio": 0.043673690287873365,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 8,
+      "upper_load_ratio": 1.0531588006643782,
+      "actual_load_ratio": 0.03055949367696459,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 211,
+      "scenario_id": "test-011",
+      "step": 9,
+      "upper_load_ratio": 1.0649240944813185,
+      "actual_load_ratio": 0.010385477403792054,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 1,
+      "upper_load_ratio": 0.5039514770174136,
+      "actual_load_ratio": 0.13324050399003073,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 2,
+      "upper_load_ratio": 0.663408059181985,
+      "actual_load_ratio": 0.22428482622508183,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 3,
+      "upper_load_ratio": 0.7576458715598975,
+      "actual_load_ratio": 0.36845061737490625,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 4,
+      "upper_load_ratio": 0.8264466006419886,
+      "actual_load_ratio": 0.4297355452609541,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 5,
+      "upper_load_ratio": 0.853794534169357,
+      "actual_load_ratio": 0.4709691218484985,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 6,
+      "upper_load_ratio": 0.9111723429660015,
+      "actual_load_ratio": 0.38663393683990455,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 7,
+      "upper_load_ratio": 0.5974330353272382,
+      "actual_load_ratio": 0.24435756154172145,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 8,
+      "upper_load_ratio": 0.606801323250711,
+      "actual_load_ratio": 0.2819756636436198,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 9,
+      "upper_load_ratio": 0.5956396684223091,
+      "actual_load_ratio": 0.3739207326187781,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-000",
+      "step": 10,
+      "upper_load_ratio": 0.6545219592363805,
+      "actual_load_ratio": 0.3906262843732453,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 1,
+      "upper_load_ratio": 0.6678958994820402,
+      "actual_load_ratio": 0.20108715963513213,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 2,
+      "upper_load_ratio": 0.7717933420347756,
+      "actual_load_ratio": 0.4348086724524391,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 3,
+      "upper_load_ratio": 0.9581219415755476,
+      "actual_load_ratio": 0.594656348585086,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 4,
+      "upper_load_ratio": 0.8967113163720255,
+      "actual_load_ratio": 0.5027237456760728,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 5,
+      "upper_load_ratio": 0.8378862353976027,
+      "actual_load_ratio": 0.21132790486816666,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 6,
+      "upper_load_ratio": 0.6134711862047734,
+      "actual_load_ratio": 0.2253091925015085,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 7,
+      "upper_load_ratio": 0.6300208143405706,
+      "actual_load_ratio": 0.15655498522299596,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-001",
+      "step": 8,
+      "upper_load_ratio": 0.580999814972868,
+      "actual_load_ratio": 0.23828522086683301,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 1,
+      "upper_load_ratio": 0.6135606405789051,
+      "actual_load_ratio": 0.11909012853416702,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 2,
+      "upper_load_ratio": 0.7670955896068826,
+      "actual_load_ratio": 0.21722744540786362,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 3,
+      "upper_load_ratio": 0.6777527579402131,
+      "actual_load_ratio": 0.23509848313136156,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 4,
+      "upper_load_ratio": 0.6053289334066475,
+      "actual_load_ratio": 0.25119910146473917,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 5,
+      "upper_load_ratio": 0.5899913383639697,
+      "actual_load_ratio": 0.9149534109818299,
+      "covered": false,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 6,
+      "upper_load_ratio": 0.6794984297872733,
+      "actual_load_ratio": 0.6656403926639938,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 7,
+      "upper_load_ratio": 0.7034416834742638,
+      "actual_load_ratio": 0.6456489325146757,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-002",
+      "step": 8,
+      "upper_load_ratio": 0.6936346342103519,
+      "actual_load_ratio": 0.6727750054909868,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 1,
+      "upper_load_ratio": 0.6203846833651573,
+      "actual_load_ratio": 0.1460098680802621,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 2,
+      "upper_load_ratio": 0.7719111111527656,
+      "actual_load_ratio": 0.31425657687373354,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 3,
+      "upper_load_ratio": 0.7757278382957761,
+      "actual_load_ratio": 0.4278472671772426,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 4,
+      "upper_load_ratio": 0.8398032026177459,
+      "actual_load_ratio": 0.34421603301796116,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 5,
+      "upper_load_ratio": 0.7911273793686106,
+      "actual_load_ratio": 0.3668883843280461,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 6,
+      "upper_load_ratio": 0.7742719282462129,
+      "actual_load_ratio": 0.161738989272077,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 7,
+      "upper_load_ratio": 0.549935809402095,
+      "actual_load_ratio": 0.10471836582171523,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 8,
+      "upper_load_ratio": 0.5781423129270501,
+      "actual_load_ratio": 0.08561872846276088,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-003",
+      "step": 9,
+      "upper_load_ratio": 0.5793601659861367,
+      "actual_load_ratio": 0.0714621263975813,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 1,
+      "upper_load_ratio": 0.7523270768446224,
+      "actual_load_ratio": 0.2787534004032445,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 2,
+      "upper_load_ratio": 0.7762841387050963,
+      "actual_load_ratio": 0.34864732793625197,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 3,
+      "upper_load_ratio": 0.7983376410591823,
+      "actual_load_ratio": 0.38063753751126067,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 4,
+      "upper_load_ratio": 0.7011844719153973,
+      "actual_load_ratio": 0.3446762215747322,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 5,
+      "upper_load_ratio": 0.6932279045617344,
+      "actual_load_ratio": 0.3894611519085192,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 6,
+      "upper_load_ratio": 0.6022751825525627,
+      "actual_load_ratio": 0.26275513043162185,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 7,
+      "upper_load_ratio": 0.6617878514407697,
+      "actual_load_ratio": 0.2898394577774138,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 8,
+      "upper_load_ratio": 0.6613086117203104,
+      "actual_load_ratio": 0.3414429604722618,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-004",
+      "step": 9,
+      "upper_load_ratio": 0.729218559362449,
+      "actual_load_ratio": 0.34082355436086303,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 1,
+      "upper_load_ratio": 0.7594572372446298,
+      "actual_load_ratio": 0.23240260494652443,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 2,
+      "upper_load_ratio": 0.7222362579234703,
+      "actual_load_ratio": 0.26813694414584355,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 3,
+      "upper_load_ratio": 0.7980828250517749,
+      "actual_load_ratio": 0.3389375912673398,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 4,
+      "upper_load_ratio": 0.7505732355336587,
+      "actual_load_ratio": 0.3490224834560993,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 5,
+      "upper_load_ratio": 0.7563538276038588,
+      "actual_load_ratio": 0.31355974646535056,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 6,
+      "upper_load_ratio": 0.5699106976020651,
+      "actual_load_ratio": 0.19878392141389153,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 7,
+      "upper_load_ratio": 0.5260441286827316,
+      "actual_load_ratio": 0.16744510198389195,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 8,
+      "upper_load_ratio": 0.5219895266471535,
+      "actual_load_ratio": 0.034065863312289245,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-005",
+      "step": 9,
+      "upper_load_ratio": 0.5181650297246273,
+      "actual_load_ratio": 0.05653079262128533,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 1,
+      "upper_load_ratio": 0.5135835820754948,
+      "actual_load_ratio": 0.1500591468086942,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 2,
+      "upper_load_ratio": 0.7090376828987313,
+      "actual_load_ratio": 0.16024461913458465,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 3,
+      "upper_load_ratio": 0.7468472391825964,
+      "actual_load_ratio": 0.3090785558706168,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 4,
+      "upper_load_ratio": 0.7586299405954945,
+      "actual_load_ratio": 0.4195177420691685,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 5,
+      "upper_load_ratio": 0.8498344396156656,
+      "actual_load_ratio": 0.4740519172531072,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 6,
+      "upper_load_ratio": 0.9021532561212271,
+      "actual_load_ratio": 0.5239357944194507,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 7,
+      "upper_load_ratio": 0.9159762707067346,
+      "actual_load_ratio": 0.5868988409142551,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 8,
+      "upper_load_ratio": 0.7206546566049514,
+      "actual_load_ratio": 0.2803974845973027,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 9,
+      "upper_load_ratio": 0.6234359739450005,
+      "actual_load_ratio": 0.2386569502010935,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 10,
+      "upper_load_ratio": 0.6298195249644829,
+      "actual_load_ratio": 0.24694066092188957,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-006",
+      "step": 11,
+      "upper_load_ratio": 0.6460415504731472,
+      "actual_load_ratio": 0.2813335716496772,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 1,
+      "upper_load_ratio": 0.5776201167226467,
+      "actual_load_ratio": 0.260457972268537,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 2,
+      "upper_load_ratio": 0.8279605116440323,
+      "actual_load_ratio": 0.5783453885705749,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 3,
+      "upper_load_ratio": 0.9600039293983943,
+      "actual_load_ratio": 0.7536272630676041,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 4,
+      "upper_load_ratio": 0.8924218989060257,
+      "actual_load_ratio": 0.6137659429709373,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 5,
+      "upper_load_ratio": 0.8851449923594441,
+      "actual_load_ratio": 0.72401477951204,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 6,
+      "upper_load_ratio": 0.9963739883632051,
+      "actual_load_ratio": 0.6962423560479383,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 7,
+      "upper_load_ratio": 1.005660225677119,
+      "actual_load_ratio": 0.7060749842181604,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 8,
+      "upper_load_ratio": 1.0999311163880625,
+      "actual_load_ratio": 0.8281685958258841,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 9,
+      "upper_load_ratio": 0.9587921314094684,
+      "actual_load_ratio": 0.36573667759749806,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 10,
+      "upper_load_ratio": 0.8161906666855689,
+      "actual_load_ratio": 0.6100393657507578,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 11,
+      "upper_load_ratio": 0.9015771734100797,
+      "actual_load_ratio": 0.5423621167181484,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 12,
+      "upper_load_ratio": 0.8797838006711122,
+      "actual_load_ratio": 0.5515725820053297,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-007",
+      "step": 13,
+      "upper_load_ratio": 0.753274706805058,
+      "actual_load_ratio": 0.3191511870111846,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 1,
+      "upper_load_ratio": 0.490052471122983,
+      "actual_load_ratio": 0.11079879191762161,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 2,
+      "upper_load_ratio": 0.6637630886960533,
+      "actual_load_ratio": 0.11240935683563066,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 3,
+      "upper_load_ratio": 0.6696659661844953,
+      "actual_load_ratio": 0.19510128313394887,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 4,
+      "upper_load_ratio": 0.6565838542125835,
+      "actual_load_ratio": 0.24907282621343035,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 5,
+      "upper_load_ratio": 0.7503159932575016,
+      "actual_load_ratio": 0.2651213970148108,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 6,
+      "upper_load_ratio": 0.5461921409424273,
+      "actual_load_ratio": 0.1309059878118169,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 7,
+      "upper_load_ratio": 0.5332282516396232,
+      "actual_load_ratio": 0.12321317684860975,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 8,
+      "upper_load_ratio": 0.5804632971767054,
+      "actual_load_ratio": 0.17169937277759184,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 9,
+      "upper_load_ratio": 0.5329755650918442,
+      "actual_load_ratio": 0.16983074311450821,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-008",
+      "step": 10,
+      "upper_load_ratio": 0.5613316021288851,
+      "actual_load_ratio": 0.17258768628443547,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 1,
+      "upper_load_ratio": 0.7943905388248675,
+      "actual_load_ratio": 0.3174026813221293,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 2,
+      "upper_load_ratio": 0.8274675786474611,
+      "actual_load_ratio": 0.38736193726031315,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 3,
+      "upper_load_ratio": 0.9206242888627566,
+      "actual_load_ratio": 0.48142847015906204,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 4,
+      "upper_load_ratio": 0.8164199313389116,
+      "actual_load_ratio": 0.5784083616199529,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 5,
+      "upper_load_ratio": 0.9023099862338003,
+      "actual_load_ratio": 0.6087279357089452,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 6,
+      "upper_load_ratio": 0.8826785101189933,
+      "actual_load_ratio": 0.6133082005115156,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 7,
+      "upper_load_ratio": 0.6447819908942907,
+      "actual_load_ratio": 0.2631126705566522,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 8,
+      "upper_load_ratio": 0.5759427687870221,
+      "actual_load_ratio": 0.10969620316106761,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-009",
+      "step": 9,
+      "upper_load_ratio": 0.586404062316655,
+      "actual_load_ratio": 0.049445944370264436,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 1,
+      "upper_load_ratio": 0.6361800767937049,
+      "actual_load_ratio": 0.1474822005791902,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 2,
+      "upper_load_ratio": 0.7777674126058918,
+      "actual_load_ratio": 0.30549111551923086,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 3,
+      "upper_load_ratio": 0.7189026582056575,
+      "actual_load_ratio": 0.449113072418325,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 4,
+      "upper_load_ratio": 0.739813391884599,
+      "actual_load_ratio": 0.4794546536484629,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 5,
+      "upper_load_ratio": 0.7023960710356522,
+      "actual_load_ratio": 0.5039657774040387,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 6,
+      "upper_load_ratio": 0.6509712907259343,
+      "actual_load_ratio": 0.15097674787592247,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 7,
+      "upper_load_ratio": 0.6009973076862658,
+      "actual_load_ratio": 0.2099010848733531,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 8,
+      "upper_load_ratio": 0.6269681845739634,
+      "actual_load_ratio": 0.23286643762479292,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-010",
+      "step": 9,
+      "upper_load_ratio": 0.6171881955094812,
+      "actual_load_ratio": 0.24495780576344708,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 1,
+      "upper_load_ratio": 0.48965299250990424,
+      "actual_load_ratio": 0.1192585670860083,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 2,
+      "upper_load_ratio": 0.6625912048305942,
+      "actual_load_ratio": 0.17695866141492397,
+      "covered": true,
+      "crossing_external_cut": true
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 3,
+      "upper_load_ratio": 0.8590234100850913,
+      "actual_load_ratio": 0.30728344990197054,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 4,
+      "upper_load_ratio": 0.8723264907101673,
+      "actual_load_ratio": 0.38210400683009266,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 5,
+      "upper_load_ratio": 0.9418591800562551,
+      "actual_load_ratio": 0.4570392354182778,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 6,
+      "upper_load_ratio": 0.9609840336207249,
+      "actual_load_ratio": 0.500956084613143,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 7,
+      "upper_load_ratio": 0.8525928140559726,
+      "actual_load_ratio": 0.4927435139832401,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 8,
+      "upper_load_ratio": 0.8260424105382045,
+      "actual_load_ratio": 0.23600619852519977,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 9,
+      "upper_load_ratio": 0.7524143350149397,
+      "actual_load_ratio": 0.2742264496784766,
+      "covered": true,
+      "crossing_external_cut": false
+    },
+    {
+      "seed": 257,
+      "scenario_id": "test-011",
+      "step": 10,
+      "upper_load_ratio": 0.7638129486606051,
+      "actual_load_ratio": 0.2980857916248174,
+      "covered": true,
+      "crossing_external_cut": false
+    }
+  ],
+  "load_coverage_fraction": 0.995575221238938,
+  "physical_trials": 0
+}
