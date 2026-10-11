@@ -1,0 +1,86 @@
+{
+  "progressive_verification": {
+    "episodes": 24,
+    "success": 23,
+    "force_violation": 0,
+    "stopped": 1,
+    "timeout": 0,
+    "actions": 203,
+    "rollouts": 572,
+    "planning_physics_steps": 16983,
+    "mean_decision_ms": 90.62453737170459,
+    "p95_decision_ms": 158.20073704235253,
+    "verified_decisions": 186,
+    "decision_count": 203,
+    "trigger_counts": {
+      "upper_load": 164,
+      "predicted_attachment_change": 127,
+      "observed_damage": 34
+    },
+    "first_action_guards": 0,
+    "unsafe_actions_blocked": 0
+  },
+  "guarded_old_shared": {
+    "episodes": 24,
+    "success": 23,
+    "force_violation": 0,
+    "stopped": 1,
+    "timeout": 0,
+    "actions": 203,
+    "rollouts": 589,
+    "planning_physics_steps": 14579,
+    "mean_decision_ms": 80.2089252412833,
+    "p95_decision_ms": 137.15917137451456,
+    "verified_decisions": 203,
+    "decision_count": 203,
+    "trigger_counts": {
+      "upper_load": 164,
+      "predicted_attachment_change": 127,
+      "observed_damage": 34
+    },
+    "first_action_guards": 17,
+    "unsafe_actions_blocked": 0
+  },
+  "guarded_anchored_shared": {
+    "episodes": 24,
+    "success": 23,
+    "force_violation": 0,
+    "stopped": 1,
+    "timeout": 0,
+    "actions": 207,
+    "rollouts": 617,
+    "planning_physics_steps": 15206,
+    "mean_decision_ms": 86.57062001490362,
+    "p95_decision_ms": 144.28571658208963,
+    "verified_decisions": 207,
+    "decision_count": 207,
+    "trigger_counts": {
+      "upper_load": 181,
+      "predicted_attachment_change": 129,
+      "observed_damage": 35
+    },
+    "first_action_guards": 9,
+    "unsafe_actions_blocked": 0
+  },
+  "shared_physics_eleven": {
+    "episodes": 24,
+    "success": 23,
+    "force_violation": 0,
+    "stopped": 1,
+    "timeout": 0,
+    "actions": 212,
+    "rollouts": 2332,
+    "planning_physics_steps": 50585,
+    "mean_decision_ms": 204.32747008700696,
+    "p95_decision_ms": 371.9849525019526,
+    "verified_decisions": 212,
+    "decision_count": 212,
+    "trigger_counts": {
+      "upper_load": 0,
+      "predicted_attachment_change": 0,
+      "observed_damage": 0
+    },
+    "first_action_guards": 0,
+    "unsafe_actions_blocked": 0
+  }
+}

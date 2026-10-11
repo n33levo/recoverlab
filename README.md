@@ -36,6 +36,15 @@ recorded outcomes are preserved, but those branches must not be assumed faithful
 to execution. See [the model design](docs/WORLD_MODEL_DESIGN.md) for the tested
 scope and the stronger recovery-viability research question.
 
+The [latest optimization and model comparison](docs/ANCHORED_MODEL_RESULTS.md)
+adds exact shared-prefix planning and an executed-gripper response model.
+Shared full search preserves all 48 tested action/state paths while lowering mean
+decision latency 28.5%. A separate 24-task action-guard comparison checks every
+decision with 11.5% lower mean latency than original progressive verification.
+Forecast gains are modest; model-only force violations and unsolved tasks remain
+recorded. The preferred configuration is guarded original-model shared verification,
+not unguarded anchored control.
+
 The first frozen experiment completed 180 controller episodes on 18 held-out
 scenarios. It did not show an advantage for exact-connectivity filtering:
 ordinary retrieval completed 18/18 scenarios at budget three, versus 17/18 for

@@ -14,6 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.collections import PolyCollection
+from render_damage_results import planning_figure
 
 from recoverlab.capture import save_animation, save_figure
 from recoverlab.damage_model import Mode
@@ -31,6 +32,8 @@ NAMES = {
     "shared_physics_eleven": "Exact shared full search",
     "progressive_verification": "Old progressive",
     "anchored_progressive": "Anchored progressive",
+    "guarded_old_shared": "Guarded old model + shared",
+    "guarded_anchored_shared": "Guarded anchored + shared",
 }
 COLORS = ["#68707a", "#c59920", "#a44568", "#3386b1", "#128a83"]
 
@@ -278,6 +281,7 @@ def main():
     parser.add_argument("run", type=Path)
     parser.add_argument("--parent", type=Path, default=Path("runs/damage-02"))
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--guarded", type=Path)
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError("Visual evidence is immutable")
@@ -288,6 +292,16 @@ def main():
     episodes = load(args.run / "episodes.json.gz")
     args.output.mkdir(parents=True)
     figures(summary, episodes, args.output)
+    guarded_manifest = None
+    if args.guarded:
+        for name, digest in json.loads((args.guarded / "checksums.json").read_text()).items():
+            assert binary_digest(args.guarded / name) == digest, name
+        planning_figure(
+            json.loads((args.guarded / "summary.json").read_text()),
+            args.output / "guarded-planning.png",
+            names=NAMES,
+        )
+        guarded_manifest = json.loads((args.guarded / "manifest.json").read_text())
     frames = animation(args.run, args.parent, args.output, manifest, episodes)
     write_json(
         args.output / "manifest.json",
@@ -301,8 +315,20 @@ def main():
                 subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT)
             ),
             "physical_trials": 0,
+            "guarded_source_manifest": guarded_manifest,
         },
     )
+    guarded_plot = ""
+    if args.guarded:
+        guarded_plot = (
+            '<h2>Independent guard evaluation</h2><figure><a href="guarded-planning.png">'
+            '<img src="guarded-planning.png" alt="Exact first-action guard on 24 new '
+            'configurations, compared with unchanged progressive and full shared search"></a>'
+            "<figcaption>Fresh seeds 1103/1217; unchanged fitted models and thresholds. "
+            "Every moving action in guarded planners receives an exact physics check. "
+            "Worst case: one guard plus eleven fallback candidates, not a fixed-three budget. "
+            '<a href="guarded-planning.pdf">PDF</a></figcaption></figure>'
+        )
     plots = "".join(
         f'<figure><a href="{name}.png"><img src="{name}.png" '
         f'alt="{html.escape(label)}"></a><figcaption>{html.escape(label)} | '
@@ -325,6 +351,7 @@ def main():
             ),
         ]
     )
+    plots += guarded_plot
     (args.output / "index.html").write_text(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

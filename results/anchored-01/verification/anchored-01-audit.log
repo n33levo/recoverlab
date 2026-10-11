@@ -1,0 +1,12 @@
+{
+  "tasks": 48,
+  "replayed_episodes": 288,
+  "replayed_actions": 2666,
+  "checked_prediction_rows": 6480,
+  "reproduced_prediction_rows": 6480,
+  "shared_decisions": 456,
+  "compared_candidates": 5016,
+  "verified_first_steps": 1733,
+  "verifier_mismatches": 0,
+  "physical_trials": 0
+}

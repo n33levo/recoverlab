@@ -303,3 +303,21 @@
   shared-prefix batching for ordinary verification. Unsafe choices trigger ranked
   widening or refusal. Frozen a separate 24-task protocol (1103/1217) before
   evaluating the guard; no model refit or threshold adjustment is involved.
+- The exact guard blocks the retained optimistic 0.794-versus-1.067 load-ratio
+  failure in a real-worker regression. Models are not required for this source
+  test; the failed frozen decision is injected and checked against actual physics.
+- Fresh guard comparison: 96 episodes on 24 new tasks. All four controllers
+  complete 23/24, with zero observed force violations and one stop. Guarded
+  original-model verification checks all 203 decisions, including 17 previously
+  unchecked actions, with 14.2% fewer solver ticks and 11.5% lower mean latency.
+  Guarded anchored control is slower than guarded original; do not call it best.
+  No unsafe proposals were blocked in this fresh set; the known failure is a
+  separate regression. Worst-case logical budget is twelve, not three.
+- Independent guard audit regenerated all 825 decisions, replayed all 825 actions,
+  and checked 804 verified first steps without mismatch. Archived all 96 episodes
+  and retained model/source/worker hashes. No remote or physical test was created.
+- Final source verification: 148 Python tests, six release Rust tests, strict
+  Clippy, Ruff, both formatters, and whitespace checks pass. Full command
+  transcripts are retained with the compact results. The preferred tested
+  controller is guarded original-model shared verification, not model-only or
+  unguarded anchored control. None of the stopped tasks is called recovered.

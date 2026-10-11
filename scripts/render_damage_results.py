@@ -81,7 +81,8 @@ def figures(summary, output, seeds):
     planning_figure(summary["controllers"], output / "damage-planning.png")
 
 
-def planning_figure(controllers, destination):
+def planning_figure(controllers, destination, *, names=None):
+    names = NAMES if names is None else names
     methods = list(controllers)
     figure, axes = plt.subplots(1, 3, figsize=(15, 5.5), layout="constrained")
     left = np.zeros(len(methods))
@@ -103,8 +104,8 @@ def planning_figure(controllers, destination):
         left += counts
     axes[0].set(
         yticks=range(len(methods)),
-        yticklabels=[NAMES[m] for m in methods],
-        xlabel="Test tasks (24 per controller)",
+        yticklabels=[names[m] for m in methods],
+        xlabel=f"Test tasks ({controllers[methods[0]]['episodes']} per controller)",
     )
     axes[0].invert_yaxis()
     for axis, field, label in [
