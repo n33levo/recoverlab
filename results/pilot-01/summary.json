@@ -1,0 +1,166 @@
+{
+  "controllers": {
+    "force_threshold": {
+      "n": 3,
+      "success": 2,
+      "force_violation": 0,
+      "stopped": 1,
+      "timeout": 0,
+      "success_rate": 0.6666666666666666,
+      "mean_episode_ms": 152.8325004813572,
+      "mean_planning_ms": 0.008152642597754797,
+      "mean_rollouts": 0.0,
+      "mean_planning_physics_steps": 0.0,
+      "incompatible_returned": 0
+    },
+    "simulator": {
+      "n": 3,
+      "success": 3,
+      "force_violation": 0,
+      "stopped": 0,
+      "timeout": 0,
+      "success_rate": 1.0,
+      "mean_episode_ms": 1119.2681803368032,
+      "mean_planning_ms": 958.9751802074412,
+      "mean_rollouts": 32.0,
+      "mean_planning_physics_steps": 965.3333333333334,
+      "incompatible_returned": 0
+    },
+    "learned": {
+      "n": 3,
+      "success": 3,
+      "force_violation": 0,
+      "stopped": 0,
+      "timeout": 0,
+      "success_rate": 1.0,
+      "mean_episode_ms": 1057.7576391709347,
+      "mean_planning_ms": 902.6023051701486,
+      "mean_rollouts": 24.0,
+      "mean_planning_physics_steps": 730.3333333333334,
+      "incompatible_returned": 0
+    },
+    "retrieval": {
+      "n": 3,
+      "success": 3,
+      "force_violation": 0,
+      "stopped": 0,
+      "timeout": 0,
+      "success_rate": 1.0,
+      "mean_episode_ms": 1234.301570026825,
+      "mean_planning_ms": 1063.7173486563067,
+      "mean_rollouts": 25.0,
+      "mean_planning_physics_steps": 773.3333333333334,
+      "incompatible_returned": 36
+    },
+    "compatible_retrieval": {
+      "n": 3,
+      "success": 3,
+      "force_violation": 0,
+      "stopped": 0,
+      "timeout": 0,
+      "success_rate": 1.0,
+      "mean_episode_ms": 1252.2633754027386,
+      "mean_planning_ms": 1080.8009857622285,
+      "mean_rollouts": 25.0,
+      "mean_planning_physics_steps": 778.6666666666666,
+      "incompatible_returned": 0
+    }
+  },
+  "model": {
+    "n_transitions": 249,
+    "model_mae": [
+      0.09569087089231297,
+      0.0036166301020453357,
+      0.08927899096385543,
+      0.06685701137884874,
+      0.37183525769745635
+    ],
+    "persistence_mae": [
+      0.09291317746330854,
+      0.03277861696469736,
+      0.04819277108433735,
+      0.0642570281124498,
+      0.5261044176706827
+    ],
+    "targets": [
+      "force_ratio",
+      "delta_y",
+      "left_connected",
+      "right_connected",
+      "new_tear"
+    ],
+    "force_margin": 0.7542883163123038,
+    "force_upper_bound_coverage": 0.9919678714859438
+  },
+  "training_transitions": 490,
+  "memory_continuations": 45,
+  "evaluation_provenance": {
+    "config": {
+      "seed": 17,
+      "counts": {
+        "train": 6,
+        "calibration": 2,
+        "test": 3
+      },
+      "lengths": {
+        "train": [
+          0.65,
+          0.75,
+          0.85
+        ],
+        "calibration": [
+          0.7,
+          0.8
+        ],
+        "test": [
+          0.6,
+          0.9
+        ]
+      },
+      "force_limits": [
+        18.0,
+        30.0
+      ],
+      "planning_budget": 3
+    },
+    "worker_sha256": "293aa2f37495e234eeacf18c1a5b361a016ed6ff18d57deb54f35b4e78c86696",
+    "source_sha256": "a834a16bbf152535680b2c7da5c8bf21c3ce796d4188a1c7c519e2efd0483724",
+    "git_commit": "cbf043cba6c9f73f8785e15411c46a2c5071af2a",
+    "git_dirty": true,
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.13",
+    "versions": {
+      "datasets": "5.1.1.dev0",
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.0",
+      "scikit-learn": "1.9.1"
+    },
+    "faiss": {
+      "version": "1.15.1",
+      "compile_options": "OPTIMIZE DD ARM_NEON "
+    },
+    "sources": {
+      "rapier": {
+        "repository": "n33levo/rapier",
+        "revision": "064479a957b701c0ed1b906a92cbef1a8261f222",
+        "sha256": null,
+        "archive_sha256": "cc2acc79966b47f6e0f9c7ef382a0a251183448c9ee9f4d93a22fabe0a8d8455"
+      },
+      "datasets": {
+        "repository": "n33levo/datasets",
+        "revision": "bf62b636cd1ef26a35d11d2ff37c87ae8ebe81bc",
+        "sha256": null,
+        "archive_sha256": "17c972564eadedd30cdbe0eab9d64bacf5973237d6ac8e06db088b5cd00f9b3d"
+      },
+      "faiss": {
+        "repository": "n33levo/faiss",
+        "revision": "d34988ea59a005033405163e91767e75732146f7",
+        "sha256": null,
+        "archive_sha256": "8f2d7a51424e3056a78103bb1125e637593865a0104dedd5eff409e6dd819def",
+        "extension_sha256": "9e3c8db1fbd0e0fde7128f822d0853d6f8b5c95149f9a9267b31ff9fe730009e",
+        "build": "reused module"
+      }
+    }
+  }
+}

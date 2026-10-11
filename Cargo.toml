@@ -1,0 +1,18 @@
+[package]
+name = "recoverlab-sim"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+rapier3d = { path = ".deps/rapier/crates/rapier3d", features = ["serde-serialize", "enhanced-determinism"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+bincode = "1"
+
+[[bin]]
+name = "recoverlab-sim"
+path = "sim/main.rs"
+
+[profile.dev]
+opt-level = 1

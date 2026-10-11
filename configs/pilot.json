@@ -1,0 +1,7 @@
+{
+  "seed": 17,
+  "counts": {"train": 6, "calibration": 2, "test": 3},
+  "lengths": {"train": [0.65, 0.75, 0.85], "calibration": [0.7, 0.8], "test": [0.6, 0.9]},
+  "force_limits": [18.0, 30.0],
+  "planning_budget": 3
+}
