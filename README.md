@@ -42,3 +42,5 @@ python3.12 scripts/bootstrap.py
 Open the replay HTML directly in a browser. Completed runs cannot be overwritten.
 Large datasets, models and build files stay local. Compact results and checks are
 in `results/`; the experiment history is in [the work log](docs/WORK_LOG.md).
+
+[Setup, cutting-data downloads and tests](docs/RUNNING.md)
