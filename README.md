@@ -44,3 +44,5 @@ Large datasets, models and build files stay local. Compact results and checks ar
 in `results/`; the experiment history is in [the work log](docs/WORK_LOG.md).
 
 [Setup, cutting-data downloads and tests](docs/RUNNING.md)
+
+[Data and software notices](NOTICE.md)
