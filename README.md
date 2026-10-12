@@ -8,6 +8,9 @@ Rust runs the Rapier simulation. Python handles training, retrieval, planning an
 evaluation. A second experiment checks whether recorded cutting forces still
 match an expected recipe.
 
+![Recorded recovery trajectory and model forecasts](docs/media/recovery-rollout.gif)
+Recorded simulation with forecast overlays, not a physical robot trial.
+
 **What's Here**
 - A solid-fracture simulator and replay viewer.
 - A 22-variable dynamics model, damage-aware forecasts and physics-checked plans.
@@ -46,3 +49,5 @@ in `results/`; the experiment history is in [the work log](docs/WORK_LOG.md).
 [Setup, cutting-data downloads and tests](docs/RUNNING.md)
 
 [Data and software notices](NOTICE.md)
+
+[Labeled replays and comparison plot](docs/media/README.md)

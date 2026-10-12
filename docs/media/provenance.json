@@ -1,0 +1,22 @@
+{
+  "recovery-rollout.gif": {
+    "sha256": "e047d0a848d1da390fd43d46c985d4614323afa008b556b6d36b9f17acb04a5e",
+    "original_file": "anchored-rollout.gif",
+    "receipt": "results/guarded-01/verification/render-SHA256SUMS",
+    "render_commit": "610889b9c64c237442e7d2bdd37d95c751d443c1",
+    "frames": 10
+  },
+  "cutting-replay.gif": {
+    "sha256": "a4de3244b69bc7a94548ba3d46820ca65af2c4e2c34f1383984b747ec676e514",
+    "original_file": "external-replay.gif",
+    "receipt": "results/external-monitor-02/verification/render-SHA256SUMS",
+    "render_commit": "db48c032429752bb6b64247fd8e6621035484500",
+    "frames": 20
+  },
+  "cutting-comparison.png": {
+    "sha256": "c0b8365763dc8d1b217cb83b1553283eaaa518674ca903d3e9ac39e9ecf9ae5c",
+    "original_file": "external-operating-points.png",
+    "receipt": "results/external-monitor-02/verification/render-SHA256SUMS",
+    "render_commit": "db48c032429752bb6b64247fd8e6621035484500"
+  }
+}

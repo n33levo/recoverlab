@@ -448,3 +448,17 @@
   passes without changing the environment; no fresh full bootstrap or Rust build
   was needed/rerun. Original and corrected numerical evidence, source-quality
   correction, missed detections and false alarms remain recorded. No remote.
+
+## Private Repository Preparation
+
+- Shortened the overview and collected setup/test commands in `docs/RUNNING.md`.
+  Kept the results, missed detections and platform limits unchanged.
+- Added source notices, credential ignore rules and publication checks. The
+  original workbook, local data caches, models and build outputs remain excluded.
+- Copied two labeled replays and the complete physical-comparison plot into
+  `docs/media/`. Their hashes match the saved render receipts; frame and animation
+  checks pass. No new visuals or benchmark outcomes were fabricated.
+- Before upload: 178 Python tests and six Rust tests pass. Clippy, Rust formatting,
+  Ruff and whitespace checks pass. History and decompressed tracked-file secret
+  scans report no findings. Preserve the original commit history and add five
+  separate, substantive preparation commits for the private backup.
